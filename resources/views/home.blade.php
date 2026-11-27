@@ -1,6 +1,12 @@
-@extends('layouts.app')
+<x-layouts.app title="Home">
+    @push('styles')
+        @vite('resources/css/pages/home.css')
+    @endpush
 
-@section('content')
+    @push('scripts')
+        @vite('resources/js/pages/home.js')
+    @endpush
+
     <!-- Hero -->
     <section class="hero-section relative mt-36 px-12">
         <div class="relative z-1 flex gap-12">
@@ -195,6 +201,18 @@
         </div>
     </section>
 
+    <!-- CULTURE -->
+    <section class="culture-video-section relative py-32 px-12 w-full">
+        <div class="eyebrow">Culture</div>
+        <h2 class="letter-reveal relative z-10 text-6xl font-bold font-display leading-none tracking-widest mb-12">お知らせ</h2>
+        <div class="w-full max-w-7xl mx-auto flex justify-center">
+            <div class="w-full aspect-video">
+                <div style="padding:56.25% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/1244543895?h=de158572cd&amp;autopause=0&amp;autoplay=0&amp;muted=1&amp;playsinline=1&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="wi2will様　001"></iframe></div>
+                <script src="https://player.vimeo.com/api/player.js"></script>
+            </div>
+        </div>
+    </section>
+
     <!-- SERVICES -->
     <section id="services" class="bg-[#e85d04] relative py-32 px-12 w-full">
         <div class="w-full max-w-7xl mx-auto">
@@ -238,4 +256,4 @@
             </div>
         </div>
     </section>
-@endsection
+</x-layouts.app>

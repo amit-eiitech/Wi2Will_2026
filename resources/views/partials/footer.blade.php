@@ -12,22 +12,19 @@
                     〒550-0005<br>大阪市西区西本町3-1-43<br>西本町ソーラービル701B号<br>06-4256-5245
                 </p>
 
-                <div class="flex items-center gap-4 mt-6">
-                    <a href="https://facebook.com" class="size-9 rounded-full" target="_blank">
-                        <img src="{{ asset('images/svgs/facebook.svg') }}" alt="">
+                <div class="flex items-center gap-3 mt-6">
+                    <a href="https://www.instagram.com/wi2will?igsh=MWtwdDh2ZDB5NTBoag%3D%3D" class="size-10 p-1.5 bg-black rounded-full" target="_blank">
+                        <img src="{{ asset('images/svgs/instagram.svg') }}" alt="">
                     </a>
-                    <a href="https://x.com" class="size-9 bg-black p-2 rounded-full" target="_blank">
-                        <img src="{{ asset('images/svgs/x_dark.svg') }}" alt="">
-                    </a>
-                    <a href="https://linkedin.com" class="size-9 bg-white rounded-full overflow-hidden" target="_blank">
-                        <img src="{{ asset('images/svgs/linkedin.svg') }}" alt="">
+                    <a href="https://x.com/wi2will?s=21" class="size-10 p-2 bg-black rounded-full" target="_blank">
+                        <img src="{{ asset('images/svgs/x.svg') }}" alt="">
                     </a>
                 </div>
             </div>
         </div>
 
         <div class="flex gap-4">
-
+            <nav class=""></nav>
         </div>
     </div>
 </footer>

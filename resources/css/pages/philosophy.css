@@ -1,0 +1,60 @@
+@import 'tailwindcss';
+@import '../theme.css';
+
+@source '../../views/philosophy.blade.php';
+
+.philosophy-section {
+    @apply relative;
+}
+
+.philosophy-container {
+    @apply w-full max-w-7xl;
+}
+
+.philosophy-row {
+    @apply relative flex flex-col md:flex-row items-center gap-12 py-12;
+}
+
+.philosophy-content {
+    @apply w-full md:w-2/5 bg-white;
+}
+
+.philosophy-media {
+    @apply w-full md:w-3/5 aspect-3/2 p-12;
+}
+
+.philosophy-title {
+    @apply text-7xl font-bold text-brand-orange;
+}
+
+.philosophy-subtitle {
+    @apply text-2xl;
+}
+
+.philosophy-copy {
+    @apply text-gray-600;
+}
+
+.philosophy-image {
+    @apply w-full h-full object-cover rounded-2xl;
+}
+
+/* Desktop: one pinned stage, all rows stacked on top of each other */
+@media (min-width: 768px) {
+    .philosophy-section {
+        height: 100vh;
+        overflow: hidden;
+        padding-top: 0;
+    }
+
+    .philosophy-container {
+        position: relative;
+        height: 100%;
+    }
+
+    .philosophy-row {
+        position: absolute;
+        inset: 0;
+        padding: 0;
+    }
+}

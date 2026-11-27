@@ -1,0 +1,9 @@
+@theme {
+    --color-brand-yellow: #FFCA3A;
+    --color-brand-orange: #F2733F;
+    --color-brand-navy: #29264F;
+    --color-brand-cream: #F5F3E8;
+
+    --font-display: 'Archivo', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-jp: 'Montserrat', 'Noto Sans JP', sans-serif;
+}
