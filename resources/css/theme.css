@@ -4,6 +4,18 @@
     --color-brand-navy: #29264F;
     --color-brand-cream: #F5F3E8;
 
-    --font-display: 'Archivo', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-    --font-jp: 'Montserrat', 'Noto Sans JP', sans-serif;
+    --background-image-brand-gradient: linear-gradient(to right,
+            var(--color-brand-yellow) 0%,
+            var(--color-brand-yellow) 50%,
+            var(--color-brand-orange) 50%,
+            var(--color-brand-orange) 100%);
+
+    --font-display: 'Archivo',
+        'Inter',
+        -apple-system,
+        BlinkMacSystemFont,
+        sans-serif;
+    --font-jp: 'Montserrat',
+        'Noto Sans JP',
+        sans-serif;
 }

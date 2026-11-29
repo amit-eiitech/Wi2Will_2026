@@ -4,11 +4,11 @@
 @source '../../views/home.blade.php';
 
 .eyebrow {
-    @apply relative flex items-center italic ps-24 tracking-[0.2rem] mb-6;
+    @apply relative flex items-center italic ps-30 tracking-[0.2rem] mb-6;
 }
 
 .eyebrow::before {
-    @apply absolute left-0 top-1/2 -translate-y-px w-20 h-[1.5px] bg-linear-to-r from-yellow-100 via-yellow-400 to-orange-600 rounded-full;
+    @apply absolute left-0 top-1/2 -translate-y-1/2 w-24 h-[3px] bg-brand-gradient;
     content: '';
 }
 

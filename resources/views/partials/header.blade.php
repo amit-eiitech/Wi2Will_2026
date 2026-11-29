@@ -8,16 +8,11 @@
         <!-- Desktop Navigation (lg and above) -->
         <nav aria-label="メインナビゲーション" class="hidden lg:flex items-center gap-3">
             <ul class="nav-pill-container m-0">
+                <li><a href="{{ route('home') }}" class="nav-pill-btn">ホーム</a></li>
                 <li><a href="{{ route('philosophy') }}" class="nav-pill-btn">理念</a></li>
                 <li><a href="{{ route('business') }}" class="nav-pill-btn">事業内容</a></li>
                 <li><a href="{{ route('company-profile') }}" class="nav-pill-btn">会社概要</a></li>
                 <li><a href="{{ route('recruit') }}" class="nav-pill-btn">採用情報</a></li>
-                <li>
-                    <a href="#english" class="nav-pill-btn">
-                        <x-lucide-globe class="size-3.5 mt-0.5 text-gray-500" />
-                        English
-                    </a>
-                </li>
             </ul>
 
             <a href="{{ route('contact') }}" class="nav-pill-btn-cta">お問い合わせ</a>

@@ -3,12 +3,8 @@
 
 @source '../../views/philosophy.blade.php';
 
-.philosophy-section {
-    @apply relative;
-}
-
 .philosophy-container {
-    @apply w-full max-w-7xl;
+    @apply relative;
 }
 
 .philosophy-row {
@@ -16,7 +12,16 @@
 }
 
 .philosophy-content {
-    @apply w-full md:w-2/5 bg-white;
+    @apply relative w-full md:w-2/5 bg-white;
+}
+
+.philosophy-number {
+    @apply relative pt-1 text-4xl font-black;
+}
+
+.philosophy-number::before {
+    @apply absolute left-0 top-0 h-1.5 w-[calc(100%-4px)] ms-0.5 bg-orange-500;
+    content: '';
 }
 
 .philosophy-media {
@@ -24,15 +29,15 @@
 }
 
 .philosophy-title {
-    @apply text-7xl font-bold text-brand-orange;
+    @apply text-7xl font-bold leading-none mb-6;
 }
 
 .philosophy-subtitle {
-    @apply text-2xl;
+    @apply text-2xl mb-8;
 }
 
 .philosophy-copy {
-    @apply text-gray-600;
+    @apply mb-4;
 }
 
 .philosophy-image {

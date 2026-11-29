@@ -33,7 +33,7 @@
     @stack('scripts')
 
     @env('local')
-        <script>
+        {{-- <script>
             window.addEventListener('beforeunload', () => {
                 sessionStorage.setItem('dev_scroll_y', String(window.scrollY));
             });
@@ -48,7 +48,7 @@
                     sessionStorage.removeItem('dev_scroll_y');
                 }
             });
-        </script>
+        </script> --}}
     @endenv
 </body>
 

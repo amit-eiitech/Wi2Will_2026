@@ -9,6 +9,7 @@ export default defineConfig({
                 "resources/css/app.css",
                 "resources/css/pages/home.css",
                 "resources/css/pages/philosophy.css",
+                "resources/css/pages/business.css",
                 "resources/js/app.js",
                 "resources/js/pages/home.js",
                 "resources/js/pages/philosophy.js",

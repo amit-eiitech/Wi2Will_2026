@@ -125,3 +125,7 @@ body {
 .mobile-cta-btn {
     @apply flex items-center justify-between w-full px-6 py-4 rounded-full bg-brand-orange text-white font-bold text-base tracking-wider shadow-lg transition-transform duration-200 active:scale-95;
 }
+
+/* ========================================
+ FOOTER
+===========================================*/

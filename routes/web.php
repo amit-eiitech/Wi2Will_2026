@@ -37,3 +37,7 @@ Route::get('/news/{slug}', function (string $slug) {
     $news = News::where('slug', $slug)->firstOrFail();
     return view('news.show', compact('news'));
 })->name('news.show');
+
+Route::get('/privacy-policy', function () {
+    return view('privacy-policy');
+})->name('privacy-policy');
