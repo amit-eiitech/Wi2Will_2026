@@ -6,7 +6,7 @@
     <section class="relative pt-32 pb-12">
         <div class="relative w-full max-w-7xl mx-auto flex items-center gap-12">
             <img class="max-h-80" src="{{ asset('images/character.jpg') }}" alt="">
-            <h1 class="text-6xl font-medium">私たちの理念</h1>
+            <h1 class="text-6xl font-bold">私たちの理念</h1>
         </div>
     </section>
 
@@ -51,20 +51,26 @@
     </section>
 
     <!-- PHILOSOPHY -->
-    <section class="relative py-20">
-        <img class="absolute -right-40 bottom-10 z-0 opacity-10 w-[50vw]" src="{{ asset('images/arrow-1-filled.svg') }}" alt="">
+    <section class="philosophy bg-white">
+        <img class="absolute right-0 top-0 translate-y-1/3 z-0 opacity-10 w-[50vw]" src="{{ asset('images/arrow-1-filled.svg') }}" alt="">
 
-        <div class=" w-full max-w-7xl mx-auto">
-            <h2 class="letter-reveal relative z-10 text-6xl font-bold font-display leading-none tracking-widest mb-12">事業紹介</h2>
+        <div class="philosophy-inner w-full max-w-7xl mx-auto">
+
+            <h2 class="letter-reveal relative text-6xl font-bold font-display leading-none tracking-widest mb-12">私たちの価値観</h2>
 
             <div class="philosophy-section">
                 <div class="philosophy-container">
                     <!-- 1. CHALLENGE -->
                     <div class="philosophy-row">
                         <div class="philosophy-content">
-                            <span class="philosophy-number">01</span>
-                            <h3 class="philosophy-title">challeng<span class="text-orange-500">E</span></h3>
-                            <h4 class="philosophy-subtitle">可能性を信じ、まず一歩踏み出そう。</h4>
+                            <h3>
+                                <span class="philosophy-label">
+                                    <span class="philosophy-number">01</span>
+                                    <span class="philosophy-name">challengE</span>
+                                </span>
+                                <span class="philosophy-title block">挑戦</span>
+                            </h3>
+                            <p class="philosophy-copy">可能性を信じ、まず一歩踏み出そう。</p>
                             <p class="philosophy-copy">失敗を恐れず、新しいことに挑戦する。</p>
                             <p class="philosophy-copy">現状に満足せず、自ら考え、行動し、成長し続ける。</p>
                         </div>
@@ -76,9 +82,14 @@
                     <!-- 2. INTEGRITY -->
                     <div class="philosophy-row">
                         <div class="philosophy-content">
-                            <span class="philosophy-number">02</span>
-                            <h3 class="philosophy-title">integrit<span class="text-orange-500">Y</span></h3>
-                            <h4 class="philosophy-subtitle">人にも仕事にも、まっすぐ向き合おう。</h4>
+                            <h3>
+                                <span class="philosophy-label">
+                                    <span class="philosophy-number">02</span>
+                                    <span class="philosophy-name">integritY</span>
+                                </span>
+                                <span class="philosophy-title block">誠実</span>
+                            </h3>
+                            <p class="philosophy-copy">人にも仕事にも、まっすぐ向き合おう。</p>
                             <p class="philosophy-copy">約束を守り、嘘やごまかしのない仕事をする。</p>
                             <p class="philosophy-copy">相手の立場を考え、責任を持った行動を積み重ねる。</p>
                         </div>
@@ -90,9 +101,14 @@
                     <!-- 3. PASSION -->
                     <div class="philosophy-row">
                         <div class="philosophy-content">
-                            <span class="philosophy-number">03</span>
-                            <h3 class="philosophy-title">passio<span class="text-orange-500">N</span></h3>
-                            <h4 class="philosophy-subtitle">仕事に想いを込め、本気で取り組む。</h4>
+                            <h3>
+                                <span class="philosophy-label">
+                                    <span class="philosophy-number">03</span>
+                                    <span class="philosophy-name">passioN</span>
+                                </span>
+                                <span class="philosophy-title block">情熱</span>
+                            </h3>
+                            <p class="philosophy-copy">仕事に想いを込め、本気で取り組む。</p>
                             <p class="philosophy-copy">「どうしたらもっと良くなるか」を考え、一歩先まで行動する。</p>
                             <p class="philosophy-copy">その情熱が、人を動かし、新しい価値を生み出す。</p>
                         </div>
@@ -104,9 +120,14 @@
                     <!-- 4. GRATITUDE -->
                     <div class="philosophy-row">
                         <div class="philosophy-content">
-                            <span class="philosophy-number">04</span>
-                            <h3 class="philosophy-title">gratitud<span class="text-orange-500">E</span></h3>
-                            <h4 class="philosophy-subtitle">すべての出会いと支えに、感謝を忘れない。</h4>
+                            <h3>
+                                <span class="philosophy-label">
+                                    <span class="philosophy-number">04</span>
+                                    <span class="philosophy-name">gratitudE</span>
+                                </span>
+                                <span class="philosophy-title block">感謝</span>
+                            </h3>
+                            <p class="philosophy-copy">すべての出会いと支えに、感謝を忘れない。</p>
                             <p class="philosophy-copy">仕事は一人では成り立たない。</p>
                             <p class="philosophy-copy">仲間、お客様、取引先、関わるすべての人への「ありがとう」を大切にする。</p>
                         </div>
@@ -118,9 +139,14 @@
                     <!-- 5. IMPRESSION -->
                     <div class="philosophy-row">
                         <div class="philosophy-content">
-                            <span class="philosophy-number">05</span>
-                            <h3 class="philosophy-title">impressio<span class="text-orange-500">N</span></h3>
-                            <h4 class="philosophy-subtitle">期待を超え、心を動かす仕事をしよう。</h4>
+                            <h3>
+                                <span class="philosophy-label">
+                                    <span class="philosophy-number">05</span>
+                                    <span class="philosophy-name">impressioN</span>
+                                </span>
+                                <span class="philosophy-title block">感動</span>
+                            </h3>
+                            <p class="philosophy-copy">期待を超え、心を動かす仕事をしよう。</p>
                             <p class="philosophy-copy">言われたことをするだけで終わらず、相手の期待の一歩先へ。</p>
                             <p class="philosophy-copy">小さな気づきと行動を積み重ね、すべての人に感動を届ける。</p>
                         </div>

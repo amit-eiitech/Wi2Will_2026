@@ -8,7 +8,7 @@
 }
 
 .eyebrow::before {
-    @apply absolute left-0 top-1/2 -translate-y-1/2 w-24 h-[3px] bg-brand-gradient;
+    @apply absolute left-0 top-1/2 -translate-y-1/2 w-24 h-0.75 bg-brand-gradient;
     content: '';
 }
 
@@ -70,7 +70,7 @@
 }
 
 .business-images img {
-    @apply block w-95 object-cover max-w-none rounded-lg mr-2.5;
+    @apply block bg-orange-100 w-95 aspect-3/2 object-cover max-w-none rounded-lg mr-2.5;
     flex: 0 0 auto;
     height: var(--business-image-height);
 }

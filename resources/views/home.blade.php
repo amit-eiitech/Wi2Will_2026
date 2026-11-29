@@ -3,21 +3,17 @@
         @vite('resources/css/pages/home.css')
     @endpush
 
-    @push('scripts')
-        {{-- @vite('resources/js/pages/home.js') --}}
-    @endpush
-
     <!-- Hero -->
     <section class="hero-section relative min-h-screen flex justify-center items-center overflow-hidden">
         <!-- Background video -->
         <video class="absolute inset-0 w-full h-full object-cover" src="https://media.istockphoto.com/id/2186098531/ja/%E3%83%93%E3%83%87%E3%82%AA/%E6%8B%B3%E3%83%9D%E3%83%B3%E3%83%97%E3%82%92%E3%81%99%E3%82%8B%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%9E%E3%83%B3.mp4?s=mp4-640x640-is&k=20&c=SKq2KvTsb_NkY2CYr4aB7joqLyWUpJKoBel4y52czJ4=" alt=""autoplay muted loop></video>
 
         <div class="absolute right-0 bottom-0 pr-20 pb-24 z-1 max-w-7xl mx-auto">
-            <div class="text-white text-shadow">
-                <div class="text-orange-500 tracking-[0.2em]">WITH INNOVATION</div>
-                <h1 class="text-7xl font-bold leading-snug">可能性を信じ、<br>未来を彩る。</h1>
-                <h2 class="text text-3xl font-semibold text-orange-500 mt-8">人を想い、期待を超え、すべての人に感動を。</h2>
-                <p class="text-lg leading-relaxed max-w-xl mt-6">人と企業をつなぎ、一人ひとりの可能性を広げる。ウィズウィルは、人材と企業の成長を支え、新しい価値を生み出します。</p>
+            <div class="text-white">
+                {{-- <div class="text-orange-500 tracking-[0.2em]">WITH INNOVATION</div> --}}
+                <h1 class="text-[5.5rem] font-bold leading-snug text-shadow-lg">可能性を信じ、<br>未来を彩る。</h1>
+                <h2 class="text text-3xl font-semibold text-orange-500 mt-8 text-shadow-md">人を想い、期待を超え、すべての人に感動を。</h2>
+                <p class="text-lg leading-relaxed max-w-xl mt-6 text-shadow-md">人と企業をつなぎ、一人ひとりの可能性を広げる。ウィズウィルは、人材と企業の成長を支え、新しい価値を生み出します。</p>
 
                 <!-- CTA -->
                 <a href="#contact" class="btn-primary mt-12">
@@ -73,14 +69,14 @@
                 <div class="business-rows flex flex-col gap-40 max-w-[75vw] ms-auto">
 
                     <!-- 01 STAFFING & RECRUITMENT SERVICES -->
-                    <div class="business-row flex-row-reverse" data-direction="left" data-speed="300">
+                    <div class="business-row flex-row-reverse" data-direction="right" data-speed="300">
                         <div class="business-marquee">
                             <div class="business-track">
                                 <div class="business-images">
-                                    <img src="{{ asset('images/car-1.jpg') }}" alt="" />
-                                    <img src="{{ asset('images/car-2.jpg') }}" alt="" />
-                                    <img src="{{ asset('images/car-3.jpg') }}" alt="" />
-                                    <img src="{{ asset('images/car-4.jpg') }}" alt="" />
+                                    <img src="https://placehold.co/600x400/F2733F/FFFFFF/png" alt="" />
+                                    <img src="https://placehold.co/600x400/F2733F/FFFFFF/png" alt="" />
+                                    <img src="https://placehold.co/600x400/FFCA3A/FFFFFF/png" alt="" />
+                                    <img src="https://placehold.co/600x400/F2733F/FFFFFF/png" alt="" />
                                 </div>
                             </div>
                         </div>
@@ -104,10 +100,11 @@
                         <div class="business-marquee">
                             <div class="business-track">
                                 <div class="business-images">
-                                    <img src="{{ asset('images/car-1.jpg') }}" alt="" />
-                                    <img src="{{ asset('images/car-2.jpg') }}" alt="" />
-                                    <img src="{{ asset('images/car-3.jpg') }}" alt="" />
-                                    <img src="{{ asset('images/car-4.jpg') }}" alt="" />
+                                    <img src="{{ asset('images/business/b-mobile-1.jpg') }}" alt="" />
+                                    <img src="{{ asset('images/business/b-mobile-2.jpg') }}" alt="" />
+                                    <img src="{{ asset('images/business/b-mobile-3.jpg') }}" alt="" />
+                                    <img src="{{ asset('images/business/b-mobile-4.jpg') }}" alt="" />
+                                    <img src="{{ asset('images/business/b-mobile-5.jpg') }}" alt="" />
                                 </div>
                             </div>
                         </div>
@@ -131,10 +128,10 @@
                         <div class="business-marquee">
                             <div class="business-track">
                                 <div class="business-images">
-                                    <img src="{{ asset('images/car-5.jpg') }}" alt="" />
-                                    <img src="{{ asset('images/car-6.jpg') }}" alt="" />
-                                    <img src="{{ asset('images/car-7.jpg') }}" alt="" />
-                                    <img src="{{ asset('images/car-8.jpg') }}" alt="" />
+                                    <img src="{{ asset('images/business/b-promotion-1.jpg') }}" alt="" />
+                                    <img src="{{ asset('images/business/b-promotion-2.jpg') }}" alt="" />
+                                    <img src="{{ asset('images/business/b-promotion-3.jpg') }}" alt="" />
+                                    <img src="{{ asset('images/business/b-promotion-4.jpg') }}" alt="" />
                                 </div>
                             </div>
                         </div>
@@ -158,10 +155,11 @@
                         <div class="business-marquee">
                             <div class="business-track">
                                 <div class="business-images">
-                                    <img src="{{ asset('images/car-1.jpg') }}" alt="" />
-                                    <img src="{{ asset('images/car-2.jpg') }}" alt="" />
-                                    <img src="{{ asset('images/car-3.jpg') }}" alt="" />
-                                    <img src="{{ asset('images/car-4.jpg') }}" alt="" />
+                                    <img src="{{ asset('images/business/b-training-1.jpg') }}" alt="" />
+                                    <img src="{{ asset('images/business/b-training-2.jpg') }}" alt="" />
+                                    <img src="{{ asset('images/business/b-training-3.jpg') }}" alt="" />
+                                    <img src="{{ asset('images/business/b-training-4.jpg') }}" alt="" />
+                                    <img src="{{ asset('images/business/b-training-5.jpg') }}" alt="" />
                                 </div>
                             </div>
                         </div>
@@ -180,15 +178,14 @@
                         </div>
                     </div>
 
-                    <!-- 05 ENGINEERING SERVICESR -->
+                    <!-- 05 ENGINEERING SERVICES -->
                     <div class="business-row flex-row-reverse" data-direction="right" data-speed="300">
                         <div class="business-marquee">
                             <div class="business-track">
                                 <div class="business-images">
-                                    <img src="{{ asset('images/car-5.jpg') }}" alt="" />
-                                    <img src="{{ asset('images/car-6.jpg') }}" alt="" />
-                                    <img src="{{ asset('images/car-7.jpg') }}" alt="" />
-                                    <img src="{{ asset('images/car-8.jpg') }}" alt="" />
+                                    <img src="{{ asset('images/business/b-engg-1.jpg') }}" alt="" />
+                                    <img src="{{ asset('images/business/b-engg-2.jpg') }}" alt="" />
+                                    <img src="{{ asset('images/business/b-engg-3.jpg') }}" alt="" />
                                 </div>
                             </div>
                         </div>
@@ -274,6 +271,10 @@
             </div>
         </div>
     </section>
+
+    @push('scripts')
+        @vite('resources/js/pages/home.js')
+    @endpush
 </x-layouts.app>
 
 

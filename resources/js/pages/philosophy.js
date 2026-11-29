@@ -1,9 +1,10 @@
 gsap.registerPlugin(ScrollTrigger);
 
 document.addEventListener("DOMContentLoaded", () => {
+    const stage = document.querySelector(".philosophy");
     const section = document.querySelector(".philosophy-section");
     const rows = gsap.utils.toArray(".philosophy-row");
-    if (!section || !rows.length) return;
+    if (!stage || !section || !rows.length) return;
 
     const mm = gsap.matchMedia();
 
@@ -22,7 +23,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const tl = gsap.timeline({
             defaults: { ease: "none" },
             scrollTrigger: {
-                trigger: section,
+                trigger: stage,
                 start: "top top",
                 end: () => "+=" + window.innerHeight * rows.length,
                 pin: true,
