@@ -17,31 +17,31 @@
             <nav class="grow mt-6">
                 <ul class="flex flex-row flex-wrap gap-2">
                     <li class="flex-1">
-                        <a class="block px-4 tracking-widest" href="">
+                        <a class="block px-4 tracking-widest" href="{{ route('philosophy') }}">
                             <span class="block">理念</span>
                             <span class="text-xs text-orange-600">- PHILOSOPHY</span>
                         </a>
                     </li>
                     <li class="flex-1">
-                        <a class="block px-4 tracking-widest" href="">
+                        <a class="block px-4 tracking-widest" href="{{ route('business') }}">
                             <span class="block">事業内容</span>
                             <span class="text-xs text-orange-600">- BUSINESS</span>
                         </a>
                     </li>
                     <li class="flex-1">
-                        <a class="block px-4 tracking-widest" href="">
+                        <a class="block px-4 tracking-widest" href="{{ route('company-profile') }}">
                             <span class="block">会社概要</span>
                             <span class="text-xs text-orange-600">- COMPANY</span>
                         </a>
                     </li>
                     <li class="flex-1">
-                        <a class="block px-4 tracking-widest" href="">
+                        <a class="block px-4 tracking-widest" href="{{ route('recruit') }}">
                             <span class="block">採用情報</span>
                             <span class="text-xs text-orange-600">- RECRUIT</span>
                         </a>
                     </li>
                     <li class="flex-1">
-                        <a class="block px-4 tracking-widest" href="">
+                        <a class="block px-4 tracking-widest" href="{{ route('contact') }}">
                             <span class="block">採用情報</span>
                             <span class="text-xs text-orange-600">- CONTACT</span>
                         </a>

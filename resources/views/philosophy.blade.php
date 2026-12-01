@@ -3,26 +3,35 @@
         @vite('resources/css/pages/philosophy.css')
     @endpush
 
-    <section class="relative pt-32 pb-12">
+    <section class="relative pt-32 pb-20">
         <div class="relative w-full max-w-7xl mx-auto flex items-center gap-12">
-            <img class="max-h-80" src="{{ asset('images/character.jpg') }}" alt="">
-            <h1 class="text-6xl font-bold">私たちの理念</h1>
+            <div class="h-80">
+                <img class="h-full object-contain reveal-opacity" src="{{ asset('images/character.jpg') }}" alt="">
+            </div>
+            <h1 class="letter-reveal text-6xl font-bold">私たちの理念</h1>
         </div>
     </section>
 
+    <!-- INTRO -->
     <section class="py-20">
         <div class="w-full max-w-7xl mx-auto flex gap-12">
-            <div class="w-1/2">
+            <div class="w-1/2 reveal-up-stagger" data-reveal-delay="0.2">
                 <h2 class="text-3xl leading-tight">人の可能性を信じ、挑戦を支え、未来を彩る。</h2>
                 <p class="leading-loose mt-12">私たちは、人と企業、それぞれが持つ可能性を大切にしています。 人と人、人と企業をつなぎ、新しい挑戦と成長の機会を生み出す。一つひとつの出会いを大切にし、期待を超えるサービスを通じて、すべての人に感動を届けることを目指します。</p>
+
+                <a class="btn-primary mt-12" href="#values">
+                    <span class="icon"><x-lucide-chevron-right /></span>
+                    詳しく見る
+                </a>
             </div>
         </div>
     </section>
 
+    <!-- PURPOSE, MISSION, VISION -->
     <section class="py-20">
         <div class="w-full max-w-7xl mx-auto flex rounded-3xl overflow-hidden">
             <!-- PURPOSE -->
-            <div class="flex-1 bg-orange-400 py-16 px-12">
+            <div class="flex-1 bg-orange-400 py-16 px-12 reveal-up-stagger" data-reveal-delay="0.2">
                 <h3 class="text-3xl font-bold">
                     <span class="block text-white/40 tracking-[0.2em] mb-8">purpose</span>
                     人の可能性を信じ挑戦を支え、未来を彩る
@@ -31,7 +40,7 @@
             </div>
 
             <!-- MISSION -->
-            <div class="flex-1 bg-brand-yellow py-16 px-12">
+            <div class="flex-1 bg-brand-yellow py-16 px-12 reveal-up-stagger" data-reveal-delay="0.4">
                 <h3 class="text-3xl font-bold">
                     <span class="block text-gray-900/40 tracking-[0.2em] mb-8">mission</span>
                     人を想い、期待を超え、<br>すべての人に感動を。
@@ -40,7 +49,7 @@
             </div>
 
             <!-- VISION -->
-            <div class="flex-1 bg-brand-cream py-16 px-12">
+            <div class="flex-1 bg-brand-cream py-16 px-12 reveal-up-stagger" data-reveal-delay="0.6">
                 <h3 class="text-3xl font-bold">
                     <span class="block text-gray-900/40 tracking-[0.2em] mb-8">vision</span>
                     挑戦する人が輝き、可能性が広がり続ける社会へ。
@@ -50,12 +59,13 @@
         </div>
     </section>
 
-    <!-- PHILOSOPHY -->
-    <section class="philosophy bg-white">
+    <!-- VALUES -->
+    <section id="values" class="philosophy bg-white">
         <img class="absolute right-0 top-0 translate-y-1/3 z-0 opacity-10 w-[50vw]" src="{{ asset('images/arrow-1-filled.svg') }}" alt="">
 
         <div class="philosophy-inner w-full max-w-7xl mx-auto">
 
+            <span class="eyebrow">OUR VALUES</span>
             <h2 class="letter-reveal relative text-6xl font-bold font-display leading-none tracking-widest mb-12">私たちの価値観</h2>
 
             <div class="philosophy-section">
@@ -66,7 +76,7 @@
                             <h3>
                                 <span class="philosophy-label">
                                     <span class="philosophy-number">01</span>
-                                    <span class="philosophy-name">challengE</span>
+                                    <span class="philosophy-name">challeng<span class="text-orange-500">E</span></span>
                                 </span>
                                 <span class="philosophy-title block">挑戦</span>
                             </h3>
@@ -85,7 +95,7 @@
                             <h3>
                                 <span class="philosophy-label">
                                     <span class="philosophy-number">02</span>
-                                    <span class="philosophy-name">integritY</span>
+                                    <span class="philosophy-name">integrit<span class="text-orange-500">Y</span></span>
                                 </span>
                                 <span class="philosophy-title block">誠実</span>
                             </h3>
@@ -104,7 +114,7 @@
                             <h3>
                                 <span class="philosophy-label">
                                     <span class="philosophy-number">03</span>
-                                    <span class="philosophy-name">passioN</span>
+                                    <span class="philosophy-name">passio<span class="text-orange-500">N</span></span>
                                 </span>
                                 <span class="philosophy-title block">情熱</span>
                             </h3>
@@ -123,7 +133,7 @@
                             <h3>
                                 <span class="philosophy-label">
                                     <span class="philosophy-number">04</span>
-                                    <span class="philosophy-name">gratitudE</span>
+                                    <span class="philosophy-name">gratitud<span class="text-orange-500">E</span></span>
                                 </span>
                                 <span class="philosophy-title block">感謝</span>
                             </h3>
@@ -142,7 +152,7 @@
                             <h3>
                                 <span class="philosophy-label">
                                     <span class="philosophy-number">05</span>
-                                    <span class="philosophy-name">impressioN</span>
+                                    <span class="philosophy-name">impressio<span class="text-orange-500">N</span></span>
                                 </span>
                                 <span class="philosophy-title block">感動</span>
                             </h3>
@@ -159,8 +169,7 @@
         </div>
     </section>
 
-    <section class="py-20 bg-orange-500">
-    </section>
+    @include('partials.cta')
 
     @push('scripts')
         @vite('resources/js/pages/philosophy.js')

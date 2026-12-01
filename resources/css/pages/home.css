@@ -3,48 +3,19 @@
 
 @source '../../views/home.blade.php';
 
-.eyebrow {
-    @apply relative flex items-center italic ps-30 tracking-[0.2rem] mb-6;
+.culture-video-section {
+    @apply bg-orange-400 text-white;
 }
 
-.eyebrow::before {
-    @apply absolute left-0 top-1/2 -translate-y-1/2 w-24 h-0.75 bg-brand-gradient;
-    content: '';
+.bg-dotted {
+    background-image: radial-gradient(circle, rgb(232 93 4 / 50%) 1.5px, transparent 1px);
+    background-size: 32px 32px;
 }
 
-.btn-primary {
-    @apply inline-flex items-center gap-3 font-medium tracking-wide transition-colors duration-300 hover:text-brand-orange;
-}
-
-.btn-primary .icon {
-    @apply shrink-0 inline-flex items-center justify-center size-13 bg-linear-to-br from-yellow-400 to-orange-600 text-white rounded-full align-middle overflow-hidden;
-}
-
-.btn-primary .icon svg {
-    @apply size-5;
-    transform: translateX(0);
-}
-
-.btn-primary:hover .icon svg {
-    animation: icon-slide 850ms cubic-bezier(0.2, 0.1, 0.2, 1) forwards;
-}
-
-@keyframes icon-slide {
-    0% {
-        transform: translateX(0);
-    }
-
-    40% {
-        transform: translateX(180%);
-    }
-
-    41% {
-        transform: translateX(-180%);
-    }
-
-    100% {
-        transform: translateX(0);
-    }
+.hero-section {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
 }
 
 .business-section {

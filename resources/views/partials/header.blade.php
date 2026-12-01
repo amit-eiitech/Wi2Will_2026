@@ -15,7 +15,7 @@
                 <li><a href="{{ route('recruit') }}" class="nav-pill-btn">採用情報</a></li>
             </ul>
 
-            <a href="{{ route('contact') }}" class="nav-pill-btn-cta">お問い合わせ</a>
+            <a href="{{ route('contact') }}" class="btn-pill">お問い合わせ</a>
         </nav>
 
         <!-- Mobile Menu Trigger Button (below lg) -->

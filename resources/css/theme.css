@@ -5,9 +5,11 @@
     --color-brand-cream: #F5F3E8;
 
     --background-image-brand-gradient: linear-gradient(to right,
-            var(--color-brand-yellow) 0%,
-            var(--color-brand-yellow) 50%,
-            var(--color-brand-orange) 50%,
+            var(--color-brand-cream) 0%,
+            var(--color-brand-cream) 20%,
+            var(--color-brand-yellow) 60%,
+            var(--color-brand-yellow) 60%,
+            var(--color-brand-orange) 60%,
             var(--color-brand-orange) 100%);
 
     --font-display: 'Archivo',

@@ -43,8 +43,8 @@ function animateLetterReveal() {
             },
             opacity: 1,
             y: 0,
-            duration: 0.5,
-            stagger: 0.05,
+            duration: 0.8,
+            stagger: 0.08,
             ease: "power3.out",
         });
     });
@@ -57,10 +57,12 @@ function animateRevealText() {
 
     gsap.set(elements, {
         opacity: 0,
-        y: 28,
+        y: 60,
     });
 
     elements.forEach((element) => {
+        const delay = Number.parseFloat(element.dataset.revealDelay) || 0;
+
         gsap.to(element, {
             scrollTrigger: {
                 trigger: element,
@@ -70,7 +72,67 @@ function animateRevealText() {
             opacity: 1,
             y: 0,
             duration: 0.8,
+            delay,
             ease: "power3.out",
+        });
+    });
+}
+
+function animateStaggeredRevealText() {
+    const containers = gsap.utils.toArray(".reveal-up-stagger");
+
+    if (!containers.length) return;
+
+    containers.forEach((container) => {
+        const children = Array.from(container.children);
+
+        if (!children.length) return;
+
+        const delay = Number.parseFloat(container.dataset.revealDelay) || 0;
+
+        gsap.set(children, {
+            opacity: 0,
+            y: 60,
+        });
+
+        gsap.to(children, {
+            scrollTrigger: {
+                trigger: container,
+                start: "top 88%",
+                toggleActions: "play none none reverse",
+            },
+            opacity: 1,
+            y: 0,
+            duration: 0.8,
+            delay,
+            stagger: 0.15,
+            ease: "power3.out",
+        });
+    });
+}
+
+function animateOpacityReveal() {
+    const elements = gsap.utils.toArray(".reveal-opacity");
+
+    if (!elements.length) return;
+
+    gsap.set(elements, {
+        opacity: 0,
+    });
+
+    elements.forEach((element) => {
+        const delay = Number.parseFloat(element.dataset.revealDelay) || 0;
+
+        gsap.to(element, {
+            scrollTrigger: {
+                trigger: element,
+                start: "top 88%",
+                toggleActions: "play none none reverse",
+            },
+            opacity: 1,
+            duration: 0.3,
+            delay,
+            ease: "power1.out",
         });
     });
 }
@@ -103,4 +165,6 @@ document.addEventListener("DOMContentLoaded", () => {
     initNavbarScrollEffect();
     animateLetterReveal();
     animateRevealText();
+    animateStaggeredRevealText();
+    animateOpacityReveal();
 });

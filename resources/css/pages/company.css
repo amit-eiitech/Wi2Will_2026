@@ -2,3 +2,19 @@
 @import '../theme.css';
 
 @source '../../views/company-profile.blade.php';
+
+.company-table {
+    @apply tracking-wider;
+}
+
+.company-table tr {
+    @apply border-b border-orange-200;
+}
+
+.company-table td {
+    @apply px-6 py-6 text-left;
+}
+
+.company-table tr th {
+    @apply w-60 text-left ps-2 pe-6 text-orange-500 font-medium;
+}
