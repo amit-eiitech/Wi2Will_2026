@@ -27,6 +27,10 @@
 
     @include('partials.footer')
 
+    <button id="scroll-to-top" class="scroll-to-top-button" type="button" aria-label="ページ上部へ戻る" aria-hidden="true" tabindex="-1">
+        <x-lucide-chevrons-up class="size-5" aria-hidden="true" />
+    </button>
+
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 

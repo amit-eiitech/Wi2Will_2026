@@ -1,6 +1,6 @@
-<footer class="relative overflow-hidden bg-linear-to-r from-gray-300 to-gray-200 pt-16 pb-12">
+<footer class="site-footer ">
     {{-- <img class="absolute -left-10 -top-10 z-0 opacity-20 w-[25vw]" src="{{ asset('images/arrow-1-filled.svg') }}" alt=""> --}}
-    <img class="absolute -right-10 -bottom-1/2 z-0 opacity-20 grayscale w-[55vw]" src="{{ asset('images/arrow-1-filled.svg') }}" alt="">
+    <img class="absolute -left-1/3 top-0 z-0 opacity-10 w-[55vw]" src="{{ asset('images/arrow-1-filled.svg') }}" alt="">
 
     <div class="relative w-full max-w-5xl mx-auto flex">
         <div class="w-1/3">

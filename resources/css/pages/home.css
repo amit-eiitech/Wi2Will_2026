@@ -3,14 +3,47 @@
 
 @source '../../views/home.blade.php';
 
-.culture-video-section {
-    @apply bg-orange-400 text-white;
+.home-loader {
+    @apply fixed inset-0 z-9999 flex items-center justify-center bg-brand-cream;
+    transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+.home-loader.is-complete {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.home-loader-content {
+    @apply flex flex-col items-center gap-3 select-none;
+}
+
+.home-loader-label {
+    @apply text-xs tracking-[0.35em] font-medium text-gray-900/60 uppercase;
+}
+
+.home-loader-count {
+    @apply font-display text-6xl md:text-7xl tracking-tight text-orange-500;
+    font-variant-numeric: tabular-nums;
+}
+
+/* .culture-video-section {
+    @apply bg-linear-to-br from-orange-400 to-orange-500 text-white;
 }
 
 .bg-dotted {
-    background-image: radial-gradient(circle, rgb(232 93 4 / 50%) 1.5px, transparent 1px);
+    background-image: radial-gradient(circle, rgb(232 93 4 / 50%) 9px, transparent 1px);
     background-size: 32px 32px;
+} */
+
+.culture-video-section {
+    @apply text-white;
+    background-image:
+        radial-gradient(circle, rgb(232 93 4 / 50%) 9px, transparent 1px),
+        linear-gradient(to bottom right, var(--color-orange-400), var(--color-orange-500));
+    background-size: 36px 36px, 100% 100%;
 }
+
 
 .hero-section {
     position: relative;
@@ -23,7 +56,32 @@
 }
 
 .business-row {
-    @apply relative w-full overflow-hidden flex items-center gap-12;
+    @apply relative w-full overflow-hidden flex flex-wrap-reverse lg:flex-nowrap items-center gap-12 border-b border-orange-200 py-24;
+}
+
+.business-row-content {
+    @apply w-140;
+}
+
+.business-row-label {
+    @apply text-xl tracking-[0.2em] text-orange-500 mb-3;
+}
+
+/* .business-row-label::before {
+    @apply absolute -top-1 left-0 w-6 h-0.75 bg-orange-400;
+    content: "";
+} */
+
+.business-row-title {
+    @apply mb-4 text-3xl font-bold;
+}
+
+.business-row-copy {
+    @apply mb-4 text-base leading-loose;
+}
+
+.business-row:first-child {
+    @apply border-t
 }
 
 .business-marquee {

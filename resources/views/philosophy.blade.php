@@ -32,8 +32,8 @@
         <div class="w-full max-w-7xl mx-auto flex rounded-3xl overflow-hidden">
             <!-- PURPOSE -->
             <div class="flex-1 bg-orange-400 py-16 px-12 reveal-up-stagger" data-reveal-delay="0.2">
+                <div class="text-3xl font-bold text-white/40 tracking-[0.2em] mb-8" aria-hidden="true">purpose</div>
                 <h3 class="text-3xl font-bold">
-                    <span class="block text-white/40 tracking-[0.2em] mb-8">purpose</span>
                     人の可能性を信じ挑戦を支え、未来を彩る
                 </h3>
                 <p class="leading-loose mt-10">私たちが存在する理由。</p>
@@ -41,8 +41,8 @@
 
             <!-- MISSION -->
             <div class="flex-1 bg-brand-yellow py-16 px-12 reveal-up-stagger" data-reveal-delay="0.4">
+                <div class="text-3xl font-bold text-gray-900/40 tracking-[0.2em] mb-8" aria-hidden="true">mission</div>
                 <h3 class="text-3xl font-bold">
-                    <span class="block text-gray-900/40 tracking-[0.2em] mb-8">mission</span>
                     人を想い、期待を超え、<br>すべての人に感動を。
                 </h3>
                 <p class="leading-loose mt-10">人と企業、それぞれが持つ可能性をつなぎ、新しい挑戦と成長の機会を生み出す。私たちは、ただ人と仕事をつなぐだけではなく、期待を超える仕事とサービスを通じて、新しい価値と感動を届け続けます。</p>
@@ -50,8 +50,8 @@
 
             <!-- VISION -->
             <div class="flex-1 bg-brand-cream py-16 px-12 reveal-up-stagger" data-reveal-delay="0.6">
+                <div class="text-3xl font-bold text-gray-900/40 tracking-[0.2em] mb-8" aria-hidden="true">vision</div>
                 <h3 class="text-3xl font-bold">
-                    <span class="block text-gray-900/40 tracking-[0.2em] mb-8">vision</span>
                     挑戦する人が輝き、可能性が広がり続ける社会へ。
                 </h3>
                 <p class="leading-loose mt-10">一人ひとりが自分の可能性を信じ、挑戦できる社会へ。人と企業をつなぎ、新しい仕事や経験、出会いを生み出すことで、成長するきっかけをつくります。挑戦が成長につながり、成長が新たな感動を生み、その感動が次の可能性へつながっていく。私たちは、そんな未来を目指します。</p>

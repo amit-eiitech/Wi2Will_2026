@@ -71,7 +71,7 @@ function animateRevealText() {
             },
             opacity: 1,
             y: 0,
-            duration: 0.8,
+            duration: 1,
             delay,
             ease: "power3.out",
         });
@@ -157,12 +157,40 @@ function initNavbarScrollEffect() {
     handleScroll();
 }
 
+function initScrollToTopButton() {
+    const button = document.getElementById("scroll-to-top");
+
+    if (!button) return;
+
+    const toggleButton = () => {
+        const isVisible = window.scrollY > 300;
+
+        button.classList.toggle("is-visible", isVisible);
+        button.setAttribute("aria-hidden", String(!isVisible));
+        button.tabIndex = isVisible ? 0 : -1;
+    };
+
+    button.addEventListener("click", () => {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth",
+        });
+    });
+
+    window.addEventListener("scroll", toggleButton, {
+        passive: true,
+    });
+
+    toggleButton();
+}
+
 document.addEventListener("DOMContentLoaded", () => {
     if (typeof lucide !== "undefined") {
         lucide.createIcons();
     }
 
     initNavbarScrollEffect();
+    initScrollToTopButton();
     animateLetterReveal();
     animateRevealText();
     animateStaggeredRevealText();

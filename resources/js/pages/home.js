@@ -1,6 +1,98 @@
 gsap.registerPlugin(ScrollTrigger);
 
 const marqueeDistance = 33.333;
+const minimumLoaderDuration = 3000;
+
+function waitForHeroVideo(video) {
+    if (!video || video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA) {
+        return Promise.resolve();
+    }
+
+    return new Promise((resolve) => {
+        const handleLoadedData = () => {
+            video.removeEventListener("error", handleError);
+            resolve();
+        };
+
+        const handleError = () => {
+            video.removeEventListener("loadeddata", handleLoadedData);
+            console.error("The home hero video failed to load.", video.error);
+            resolve();
+        };
+
+        video.addEventListener("loadeddata", handleLoadedData, { once: true });
+        video.addEventListener("error", handleError, { once: true });
+    });
+}
+
+function initHomeLoader() {
+    const loader = document.querySelector(".home-loader");
+    const countdown = loader?.querySelector("[data-home-loader-count]");
+
+    if (!loader || !countdown) return;
+
+    const heroVideo = document.querySelector(".hero-section video");
+    const rootElement = document.documentElement;
+    const body = document.body;
+    const previousRootOverflow = rootElement.style.overflow;
+    const previousBodyPosition = body.style.position;
+    const previousBodyTop = body.style.top;
+    const previousBodyLeft = body.style.left;
+    const previousBodyWidth = body.style.width;
+    const scrollX = window.scrollX;
+    const scrollY = window.scrollY;
+    const startTime = performance.now();
+
+    rootElement.style.overflow = "hidden";
+    body.style.position = "fixed";
+    body.style.top = `-${scrollY}px`;
+    body.style.left = `-${scrollX}px`;
+    body.style.width = "100%";
+
+    let videoLoaded = !heroVideo || heroVideo.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA;
+    const videoPromise = waitForHeroVideo(heroVideo).then(() => {
+        videoLoaded = true;
+    });
+
+    const minimumDuration = new Promise((resolve) => {
+        const updateCountdown = () => {
+            const elapsed = performance.now() - startTime;
+            const progress = Math.min(1, elapsed / minimumLoaderDuration);
+            const maxPercentage = videoLoaded ? 100 : 99;
+            const percentage = Math.min(maxPercentage, Math.floor(progress * 100));
+
+            countdown.textContent = `${percentage}%`;
+
+            if (elapsed >= minimumLoaderDuration) {
+                resolve();
+                return;
+            }
+
+            window.requestAnimationFrame(updateCountdown);
+        };
+
+        window.requestAnimationFrame(updateCountdown);
+    });
+
+    Promise.all([minimumDuration, videoPromise]).then(() => {
+        countdown.textContent = "100%";
+        loader.classList.add("is-complete");
+
+        if (heroVideo) {
+            heroVideo.play().catch(() => {});
+        }
+
+        window.setTimeout(() => {
+            loader.hidden = true;
+            rootElement.style.overflow = previousRootOverflow;
+            body.style.position = previousBodyPosition;
+            body.style.top = previousBodyTop;
+            body.style.left = previousBodyLeft;
+            body.style.width = previousBodyWidth;
+            window.scrollTo(scrollX, scrollY);
+        }, 500);
+    });
+}
 
 function initConceptMarquees() {
     gsap.fromTo(
@@ -214,6 +306,7 @@ function initBusinessMarquees() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
+    initHomeLoader();
     initConceptMarquees();
     animateAboutOrbit();
     animateHeroArrows();
