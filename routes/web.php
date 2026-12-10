@@ -1,7 +1,9 @@
 <?php
 
+use App\Models\JobPost;
 use App\Models\News;
 use Illuminate\Support\Facades\Route;
+use Illuminate\Support\Str;
 
 Route::get('/', function () {
     $latestNews =  News::published()
@@ -26,15 +28,44 @@ Route::get('/company-profile', function () {
 })->name('company-profile');
 
 Route::get('/recruit', function () {
-    return view('recruit');
+    $jobPosts = JobPost::published()
+        ->orderByDesc('published_at')
+        ->orderByDesc('id')
+        ->get();
+
+    return view('recruit', compact('jobPosts'));
 })->name('recruit');
+
+Route::get('/recruit/jobs/{slug}', function (string $slug) {
+    $jobPost = JobPost::published()
+        ->where('slug', $slug)
+        ->firstOrFail();
+    $applicationUrl = $jobPost->application_url
+        ? Str::sanitizeUrl($jobPost->application_url)
+        : null;
+
+    return view('recruit.jobs.show', compact('jobPost', 'applicationUrl'));
+})->name('recruit.jobs.show');
 
 Route::get('/contact', function () {
     return view('contact');
 })->name('contact');
 
+Route::get('/news', function () {
+    $newsItems = News::published()
+        ->orderByDesc('published_at')
+        ->orderByDesc('id')
+        ->paginate(10)
+        ->withQueryString();
+
+    return view('news.index', compact('newsItems'));
+})->name('news.index');
+
 Route::get('/news/{slug}', function (string $slug) {
-    $news = News::where('slug', $slug)->firstOrFail();
+    $news = News::published()
+        ->where('slug', $slug)
+        ->firstOrFail();
+
     return view('news.show', compact('news'));
 })->name('news.show');
 

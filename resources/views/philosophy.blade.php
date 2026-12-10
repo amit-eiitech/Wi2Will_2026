@@ -3,12 +3,20 @@
         @vite('resources/css/pages/philosophy.css')
     @endpush
 
-    <section class="relative pt-32 pb-20">
-        <div class="relative w-full max-w-7xl mx-auto flex items-center gap-12">
-            <div class="h-80">
-                <img class="h-full object-contain reveal-opacity" src="{{ asset('images/character.jpg') }}" alt="">
+    <!-- PAGE HEADER -->
+    <section class="relative pt-32 pb-20 bg-brand-cream/90">
+        <div class="relative mx-auto flex w-full max-w-7xl flex-col items-center gap-8 px-6 lg:flex-row lg:gap-12">
+            <h1 class="h1 letter-reveal w-full lg:w-1/2">私たちの理念</h1>
+
+            <div class="reveal-opacity w-full md:w-3/4 lg:w-1/2" data-reveal-delay="0.2">
+                <div class="arrow-image-composition">
+                    <img class="arrow-image-decoration arrow-image-decoration-before" src="{{ asset('images/arrow-2.svg') }}" alt="" aria-hidden="true">
+                    <div class="arrow-image-mask" style="--arrow-image-mask: url('{{ asset('images/arrow-2.svg') }}')">
+                        <img class="h-full w-full object-cover grayscale-100" src="{{ asset('images/employee-2.jpg') }}" alt="">
+                    </div>
+                    <img class="arrow-image-decoration arrow-image-decoration-after" src="{{ asset('images/arrow-2.svg') }}" alt="" aria-hidden="true">
+                </div>
             </div>
-            <h1 class="letter-reveal text-6xl font-bold">私たちの理念</h1>
         </div>
     </section>
 
@@ -16,8 +24,10 @@
     <section class="py-20">
         <div class="w-full max-w-7xl mx-auto flex gap-12">
             <div class="w-1/2 reveal-up-stagger" data-reveal-delay="0.2">
-                <h2 class="text-3xl leading-tight">人の可能性を信じ、挑戦を支え、未来を彩る。</h2>
-                <p class="leading-loose mt-12">私たちは、人と企業、それぞれが持つ可能性を大切にしています。 人と人、人と企業をつなぎ、新しい挑戦と成長の機会を生み出す。一つひとつの出会いを大切にし、期待を超えるサービスを通じて、すべての人に感動を届けることを目指します。</p>
+                <h2 class="text-3xl font-semibold">人の可能性を信じ、挑戦を支え、未来を彩る。</h2>
+                <p class="text-lg leading-loose mt-12">
+                    私たちは、人と企業、それぞれが持つ可能性を大切にしています。 人と人、人と企業をつなぎ、新しい挑戦と成長の機会を生み出す。一つひとつの出会いを大切にし、期待を超えるサービスを通じて、すべての人に感動を届けることを目指します。
+                </p>
 
                 <a class="btn-primary mt-12" href="#values">
                     <span class="icon"><x-lucide-chevron-right /></span>
@@ -32,7 +42,7 @@
         <div class="w-full max-w-7xl mx-auto flex rounded-3xl overflow-hidden">
             <!-- PURPOSE -->
             <div class="flex-1 bg-orange-400 py-16 px-12 reveal-up-stagger" data-reveal-delay="0.2">
-                <div class="text-3xl font-bold text-white/40 tracking-[0.2em] mb-8" aria-hidden="true">purpose</div>
+                <div class="text-3xl font-display text-white/40 tracking-[0.2em] mb-8" aria-hidden="true">purpose</div>
                 <h3 class="text-3xl font-bold">
                     人の可能性を信じ挑戦を支え、未来を彩る
                 </h3>
@@ -40,19 +50,19 @@
             </div>
 
             <!-- MISSION -->
-            <div class="flex-1 bg-brand-yellow py-16 px-12 reveal-up-stagger" data-reveal-delay="0.4">
-                <div class="text-3xl font-bold text-gray-900/40 tracking-[0.2em] mb-8" aria-hidden="true">mission</div>
+            <div class="flex-1 bg-brand-yellow py-16 px-10 reveal-up-stagger" data-reveal-delay="0.4">
+                <div class="text-3xl font-display text-gray-900/40 tracking-[0.2em] mb-8" aria-hidden="true">mission</div>
                 <h3 class="text-3xl font-bold">
-                    人を想い、期待を超え、<br>すべての人に感動を。
+                    人を想い、期待を超え、<br>すべての人に感動を
                 </h3>
                 <p class="leading-loose mt-10">人と企業、それぞれが持つ可能性をつなぎ、新しい挑戦と成長の機会を生み出す。私たちは、ただ人と仕事をつなぐだけではなく、期待を超える仕事とサービスを通じて、新しい価値と感動を届け続けます。</p>
             </div>
 
             <!-- VISION -->
             <div class="flex-1 bg-brand-cream py-16 px-12 reveal-up-stagger" data-reveal-delay="0.6">
-                <div class="text-3xl font-bold text-gray-900/40 tracking-[0.2em] mb-8" aria-hidden="true">vision</div>
+                <div class="text-3xl font-display text-gray-900/40 tracking-[0.2em] mb-8" aria-hidden="true">vision</div>
                 <h3 class="text-3xl font-bold">
-                    挑戦する人が輝き、可能性が広がり続ける社会へ。
+                    挑戦する人が輝き、可能性が広がり続ける社会へ
                 </h3>
                 <p class="leading-loose mt-10">一人ひとりが自分の可能性を信じ、挑戦できる社会へ。人と企業をつなぎ、新しい仕事や経験、出会いを生み出すことで、成長するきっかけをつくります。挑戦が成長につながり、成長が新たな感動を生み、その感動が次の可能性へつながっていく。私たちは、そんな未来を目指します。</p>
             </div>
@@ -65,8 +75,8 @@
 
         <div class="philosophy-inner w-full max-w-7xl mx-auto">
 
-            <span class="eyebrow">OUR VALUES</span>
-            <h2 class="letter-reveal relative text-6xl font-bold font-display leading-none tracking-widest mb-12">私たちの価値観</h2>
+            <span class="eyebrow">OUR PHILOSOPHY</span>
+            <h2 class="h2 letter-reveal mb-12">理念</h2>
 
             <div class="philosophy-section">
                 <div class="philosophy-container">

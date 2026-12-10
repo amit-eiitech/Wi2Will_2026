@@ -1,7 +1,7 @@
 gsap.registerPlugin(ScrollTrigger);
 
 const marqueeDistance = 33.333;
-const minimumLoaderDuration = 3000;
+const minimumLoaderDuration = 1000;
 
 function waitForHeroVideo(video) {
     if (!video || video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA) {
@@ -32,24 +32,11 @@ function initHomeLoader() {
     if (!loader || !countdown) return;
 
     const heroVideo = document.querySelector(".hero-section video");
-    const rootElement = document.documentElement;
-    const body = document.body;
-    const previousRootOverflow = rootElement.style.overflow;
-    const previousBodyPosition = body.style.position;
-    const previousBodyTop = body.style.top;
-    const previousBodyLeft = body.style.left;
-    const previousBodyWidth = body.style.width;
-    const scrollX = window.scrollX;
-    const scrollY = window.scrollY;
     const startTime = performance.now();
 
-    rootElement.style.overflow = "hidden";
-    body.style.position = "fixed";
-    body.style.top = `-${scrollY}px`;
-    body.style.left = `-${scrollX}px`;
-    body.style.width = "100%";
-
-    let videoLoaded = !heroVideo || heroVideo.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA;
+    let videoLoaded =
+        !heroVideo ||
+        heroVideo.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA;
     const videoPromise = waitForHeroVideo(heroVideo).then(() => {
         videoLoaded = true;
     });
@@ -59,7 +46,10 @@ function initHomeLoader() {
             const elapsed = performance.now() - startTime;
             const progress = Math.min(1, elapsed / minimumLoaderDuration);
             const maxPercentage = videoLoaded ? 100 : 99;
-            const percentage = Math.min(maxPercentage, Math.floor(progress * 100));
+            const percentage = Math.min(
+                maxPercentage,
+                Math.floor(progress * 100),
+            );
 
             countdown.textContent = `${percentage}%`;
 
@@ -84,12 +74,7 @@ function initHomeLoader() {
 
         window.setTimeout(() => {
             loader.hidden = true;
-            rootElement.style.overflow = previousRootOverflow;
-            body.style.position = previousBodyPosition;
-            body.style.top = previousBodyTop;
-            body.style.left = previousBodyLeft;
-            body.style.width = previousBodyWidth;
-            window.scrollTo(scrollX, scrollY);
+            window.dispatchEvent(new CustomEvent("home:loader-complete"));
         }, 500);
     });
 }
@@ -185,23 +170,26 @@ function initCultureVideo() {
         console.error("Unable to play the culture video.", error);
     };
 
-    const observer = new IntersectionObserver(([entry]) => {
-        isVisible = entry.isIntersecting;
+    const observer = new IntersectionObserver(
+        ([entry]) => {
+            isVisible = entry.isIntersecting;
 
-        if (isVisible) {
-            hasEntered = true;
-            player
-                .setMuted(true)
-                .then(() => (isVisible ? player.play() : Promise.resolve()))
-                .catch(handlePlaybackError);
+            if (isVisible) {
+                hasEntered = true;
+                player
+                    .setMuted(true)
+                    .then(() => (isVisible ? player.play() : Promise.resolve()))
+                    .catch(handlePlaybackError);
 
-            return;
-        }
+                return;
+            }
 
-        if (hasEntered) {
-            player.pause().catch(handlePlaybackError);
-        }
-    }, { threshold: 0.25 });
+            if (hasEntered) {
+                player.pause().catch(handlePlaybackError);
+            }
+        },
+        { threshold: 0.25 },
+    );
 
     observer.observe(iframe);
 }
@@ -275,7 +263,9 @@ function initBusinessMarquees() {
         row._rebuildMarquee = createMarquee;
     });
 
-    const images = Array.from(document.querySelectorAll(".business-images img"));
+    const images = Array.from(
+        document.querySelectorAll(".business-images img"),
+    );
 
     Promise.all(
         images.map((img) => {

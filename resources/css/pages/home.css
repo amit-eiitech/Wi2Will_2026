@@ -4,7 +4,7 @@
 @source '../../views/home.blade.php';
 
 .home-loader {
-    @apply fixed inset-0 z-9999 flex items-center justify-center bg-brand-cream;
+    @apply absolute inset-0 z-9999 flex items-center justify-center bg-brand-cream;
     transition: opacity 0.5s ease, visibility 0.5s ease;
 }
 
@@ -12,6 +12,10 @@
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
+}
+
+.home-loader[hidden] {
+    display: none;
 }
 
 .home-loader-content {
@@ -27,21 +31,12 @@
     font-variant-numeric: tabular-nums;
 }
 
-/* .culture-video-section {
-    @apply bg-linear-to-br from-orange-400 to-orange-500 text-white;
-}
-
-.bg-dotted {
-    background-image: radial-gradient(circle, rgb(232 93 4 / 50%) 9px, transparent 1px);
-    background-size: 32px 32px;
-} */
-
 .culture-video-section {
     @apply text-white;
-    background-image:
+    /* background-image:
         radial-gradient(circle, rgb(232 93 4 / 50%) 9px, transparent 1px),
         linear-gradient(to bottom right, var(--color-orange-400), var(--color-orange-500));
-    background-size: 36px 36px, 100% 100%;
+    background-size: 36px 36px, 100% 100%; */
 }
 
 
@@ -49,6 +44,11 @@
     position: relative;
     overflow: hidden;
     isolation: isolate;
+}
+
+.hero-section .reveal-up,
+.hero-section .reveal-up-stagger > * {
+    opacity: 0;
 }
 
 .business-section {
@@ -64,13 +64,8 @@
 }
 
 .business-row-label {
-    @apply text-xl tracking-[0.2em] text-orange-500 mb-3;
+    @apply font-display text-xl tracking-[0.2em] text-orange-500 mb-3;
 }
-
-/* .business-row-label::before {
-    @apply absolute -top-1 left-0 w-6 h-0.75 bg-orange-400;
-    content: "";
-} */
 
 .business-row-title {
     @apply mb-4 text-3xl font-bold;
@@ -135,29 +130,4 @@
 
 .concept-marquee span {
     @apply inline-block px-10;
-}
-
-.marker-underline {
-    position: relative;
-    display: inline-block;
-    z-index: 1;
-}
-
-.marker-underline::after {
-    content: '';
-    position: absolute;
-    left: -5%;
-    bottom: 2px;
-    width: 110%;
-    height: 12px;
-    background: repeating-linear-gradient(-45deg,
-            #FFD700,
-            #FFD700 4px,
-            transparent 4px,
-            transparent 8px);
-    z-index: -1;
-}
-
-.circle-num {
-    @apply inline-flex items-center justify-center size-12 bg-yellow-300 rounded-full font-bold text-xl;
 }

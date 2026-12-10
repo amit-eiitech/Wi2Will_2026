@@ -8,13 +8,22 @@
         <!-- Desktop Navigation (lg and above) -->
         <nav aria-label="メインナビゲーション" class="hidden lg:flex items-center gap-3">
             <ul class="nav-pill-container m-0">
-                <li><a href="{{ route('home') }}" class="nav-pill-btn">ホーム</a></li>
-                <li><a href="{{ route('philosophy') }}" class="nav-pill-btn">理念</a></li>
-                <li><a href="{{ route('business') }}" class="nav-pill-btn">事業内容</a></li>
-                <li><a href="{{ route('company-profile') }}" class="nav-pill-btn">会社概要</a></li>
-                <li><a href="{{ route('recruit') }}" class="nav-pill-btn">採用情報</a></li>
+                <li><a href="{{ route('home') }}" @class(['nav-pill-btn', 'is-active' => request()->routeIs('home')])>ホーム</a></li>
+                <li><a href="{{ route('philosophy') }}" @class([
+                    'nav-pill-btn',
+                    'is-active' => request()->routeIs('philosophy'),
+                ])>理念</a></li>
+                <li><a href="{{ route('business') }}" @class([
+                    'nav-pill-btn',
+                    'is-active' => request()->routeIs('business'),
+                ])>事業内容</a></li>
+                <li><a href="{{ route('company-profile') }}" @class([
+                    'nav-pill-btn',
+                    'is-active' => request()->routeIs('company-profile'),
+                ])>会社概要</a></li>
             </ul>
 
+            <a href="{{ route('recruit') }}" class="btn-pill-yellow">採用情報</a>
             <a href="{{ route('contact') }}" class="btn-pill">お問い合わせ</a>
         </nav>
 

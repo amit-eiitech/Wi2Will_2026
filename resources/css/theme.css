@@ -12,12 +12,15 @@
             var(--color-brand-orange) 60%,
             var(--color-brand-orange) 100%);
 
-    --font-display: 'Archivo',
-        'Inter',
+    --font-display: 'Inter', "Montserrat", 'Archivo', 'Noto Sans JP',
         -apple-system,
         BlinkMacSystemFont,
         sans-serif;
-    --font-jp: 'Montserrat',
+
+    --font-sans: 'Zen Kaku Gothic Antique',
         'Noto Sans JP',
         sans-serif;
+
+    --font-serif: 'Noto Serif JP',
+        serif;
 }

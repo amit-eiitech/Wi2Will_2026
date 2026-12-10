@@ -57,7 +57,7 @@ function animateRevealText() {
 
     gsap.set(elements, {
         opacity: 0,
-        y: 60,
+        y: 15,
     });
 
     elements.forEach((element) => {
@@ -92,7 +92,7 @@ function animateStaggeredRevealText() {
 
         gsap.set(children, {
             opacity: 0,
-            y: 60,
+            y: 15,
         });
 
         gsap.to(children, {
@@ -130,7 +130,7 @@ function animateOpacityReveal() {
                 toggleActions: "play none none reverse",
             },
             opacity: 1,
-            duration: 0.3,
+            duration: 0.8,
             delay,
             ease: "power1.out",
         });
@@ -191,8 +191,27 @@ document.addEventListener("DOMContentLoaded", () => {
 
     initNavbarScrollEffect();
     initScrollToTopButton();
-    animateLetterReveal();
-    animateRevealText();
-    animateStaggeredRevealText();
-    animateOpacityReveal();
+
+    const initPageRevealAnimations = () => {
+        animateLetterReveal();
+        animateRevealText();
+        animateStaggeredRevealText();
+        animateOpacityReveal();
+
+        requestAnimationFrame(() => {
+            ScrollTrigger.refresh();
+        });
+    };
+
+    const homeLoader = document.querySelector(".home-loader");
+
+    if (homeLoader && !homeLoader.hidden) {
+        window.addEventListener(
+            "home:loader-complete",
+            initPageRevealAnimations,
+            { once: true },
+        );
+    } else {
+        initPageRevealAnimations();
+    }
 });

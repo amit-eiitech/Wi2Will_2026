@@ -3,6 +3,21 @@
 
 @source '../../views/company-profile.blade.php';
 
+.company-arrow-image-mask {
+    @apply absolute right-0 top-0 left-auto z-0 w-[20vw] -translate-x-1/2 -translate-y-1/2 overflow-hidden;
+    aspect-ratio: 244.714 / 223.656;
+    -webkit-mask-image: var(--arrow-image-mask);
+    -webkit-mask-position: center;
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-size: 100% 100%;
+    mask-image: var(--arrow-image-mask);
+    mask-mode: alpha;
+    mask-position: center;
+    mask-repeat: no-repeat;
+    mask-size: 100% 100%;
+    mask-border: 1px solid black;
+}
+
 .company-table {
     @apply tracking-wider;
 }

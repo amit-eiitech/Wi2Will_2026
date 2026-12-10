@@ -1,0 +1,24 @@
+@import 'tailwindcss';
+@import '../theme.css';
+
+@source '../../views/recruit.blade.php';
+
+.job-page-title {
+    @apply text-4xl lg:text-5xl font-serif font-semibold tracking-widest leading-snug;
+}
+
+.job-description {
+    @apply text-lg;
+}
+
+.job-description>*+* {
+    @apply mt-4;
+}
+
+.job-description ul {
+    @apply list-disc pl-6;
+}
+
+.job-description ol {
+    @apply list-decimal pl-6;
+}

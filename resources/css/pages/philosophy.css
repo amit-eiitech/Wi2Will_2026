@@ -29,11 +29,11 @@
 }
 
 .philosophy-label {
-    @apply flex items-end gap-4 mb-6;
+    @apply font-display flex items-end gap-4 mb-6;
 }
 
 .philosophy-name {
-    @apply text-2xl font-bold tracking-[0.2em] whitespace-nowrap;
+    @apply text-2xl font-semibold tracking-[0.2em] whitespace-nowrap;
 }
 
 .philosophy-media {

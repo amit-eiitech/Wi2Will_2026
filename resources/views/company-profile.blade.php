@@ -4,19 +4,24 @@
     @endpush
 
     <!-- PAGE HEADER -->
-    <section class="relative pt-32 pb-20">
-        <div class="w-full max-w-5xl mx-auto px-6">
-            <h1 class="letter-reveal text-6xl font-bold">会社概要</h1>
-            <h2 class="text-2xl mt-12 max-w-xl reveal-up">私たちウィズウィルについて、会社情報や事業内容をご紹介します。</h2>
+    <section class="relative pt-32 pb-20 bg-brand-cream">
+        <div class="relative mx-auto flex w-full max-w-7xl flex-col items-center gap-8 px-6 lg:flex-row lg:gap-12">
+            <h1 class="h1 letter-reveal w-full lg:w-1/2">会社概要</h1>
+
+            <div class="reveal-opacity w-full md:w-3/4 lg:w-1/2">
+                <div class="arrow-image-composition">
+                    <img class="arrow-image-decoration arrow-image-decoration-before" src="{{ asset('images/arrow-2.svg') }}" alt="" aria-hidden="true">
+                    <div class="arrow-image-mask" style="--arrow-image-mask: url('{{ asset('images/arrow-2.svg') }}')">
+                        <img class="h-full w-full object-cover grayscale-100" src="{{ asset('images/office.png') }}" alt="">
+                    </div>
+                    <img class="arrow-image-decoration arrow-image-decoration-after" src="{{ asset('images/arrow-2.svg') }}" alt="" aria-hidden="true">
+                </div>
+            </div>
         </div>
     </section>
 
     <!-- COMPANY PROFILE -->
-    <section class="relative py-20 bg-brand-cream/50 bg-dotted">
-
-        <img class="absolute w-[20vw] h-auto right-0 top-0 -translate-x-1/2 -translate-y-1/2 z-0 reveal-opacity" data-reveal-delay="0.3" src="{{ asset('images/office.png') }}" alt="">
-        <img class="absolute w-[20vw] h-auto left-0 bottom-0 translate-x-[55%] translate-y-[0%] z-0 opacity-5" src="{{ asset('images/character.jpg') }}" alt="">
-
+    <section class="relative py-20">
         <div class="relative w-full max-w-5xl mx-auto px-6">
             <table class="company-table w-full" data-reveal-delay="0.3">
                 <tbody class="reveal-up-stagger">
@@ -79,6 +84,6 @@
         </div>
     </section>
 
-    @include('partials.cta')
+    @include('partials.cta', ['videoUrl' => 'https://www.pexels.com/download/video/8102827/'])
 
 </x-layouts.app>

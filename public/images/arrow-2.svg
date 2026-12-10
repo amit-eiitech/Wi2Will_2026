@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="244.714" height="223.656" viewBox="0 0 244.714 223.656">
+  <defs>
+    <linearGradient id="linear-gradient-1" x1="-284.451" y1="111.828" x2="248.753" y2="111.828" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#facc15" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#facc15"/>
+      <stop offset="1" stop-color="#ea580c"/>
+    </linearGradient>
+  </defs>
+  <title>Artboard 1</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M63.968 102.535 L3.216 24.429 C-4.516 14.486 2.568 0 15.164 0 L154.371 0 C159.042 0 163.451 2.156 166.319 5.843 L241.525 102.535 C245.776 108.001 245.776 115.655 241.525 121.121 L166.319 217.813 C163.451 221.5 159.042 223.656 154.371 223.656 L15.164 223.656 C2.568 223.656 -4.516 209.17 3.216 199.227 L63.968 121.121 C68.219 115.655 68.219 108.001 63.968 102.535 Z" fill="url(#linear-gradient-1)"/>
+  </g>
+</svg>
