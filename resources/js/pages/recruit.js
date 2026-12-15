@@ -47,4 +47,41 @@ function initRecruitMarquee() {
     reducedMotion.addEventListener("change", fillTrack);
 }
 
-document.addEventListener("DOMContentLoaded", initRecruitMarquee);
+function initChartReveal() {
+    const charts = gsap.utils.toArray(".recruit-chart-reveal > div");
+
+    if (!charts.length) return;
+
+    gsap.matchMedia().add("(prefers-reduced-motion: no-preference)", () => {
+        const revealed = new WeakSet();
+
+        gsap.set(charts, { opacity: 0, scale: 0.6 });
+
+        const reveal = (batch) => {
+            const pending = batch.filter((chart) => !revealed.has(chart));
+
+            if (!pending.length) return;
+
+            pending.forEach((chart) => revealed.add(chart));
+
+            gsap.to(pending, {
+                opacity: 1,
+                scale: 1,
+                duration: 0.8,
+                stagger: 0.12,
+                ease: "elastic.out(1, 0.45)",
+            });
+        };
+
+        ScrollTrigger.batch(charts, {
+            start: "top 90%",
+            onEnter: reveal,
+            onEnterBack: reveal,
+        });
+    });
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+    initRecruitMarquee();
+    initChartReveal();
+});

@@ -41,8 +41,8 @@
                     </li>
                     <li class="flex-1">
                         <a class="block px-4 tracking-widest" href="{{ route('contact') }}">
-                            <span class="block">採用情報</span>
-                            <span class="text-xs text-orange-600">- CONTACT</span>
+                            <span class="block">お問い合わせ</span>
+                            <span class="font-display text-xs text-orange-600">- CONTACT</span>
                         </a>
                     </li>
                 </ul>
@@ -51,7 +51,7 @@
             <a href="{{ route('privacy-policy') }}" class="block py-1.5 px-2 text-sm">プライバシーポリシー</a>
 
             <div class="flex justify-between border-t border-gray-400/50 pt-3">
-                <div class="text-xs tracking-[0.25em] text-gray-600 px-2">©WI2WILL</div>
+                <div class="font-display text-xs tracking-[0.25em] text-gray-600 px-2">©WI2WILL</div>
                 <div class="flex items-center gap-5">
                     <a href="https://www.instagram.com/wi2will?igsh=MWtwdDh2ZDB5NTBoag%3D%3D" class="size-10 p-1.5 bg-black rounded-full opacity-80 transition-opacity duration-300 hover:opacity-100" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
                         <img src="{{ asset('images/svgs/instagram.svg') }}" alt="Instagram">

@@ -4,7 +4,7 @@
     @endpush
 
     <!-- HERO SECTION -->
-    <section class="hero-section relative min-h-[95vh] bg-black flex justify-center items-center overflow-hidden">
+    <section class="hero-section relative flex min-h-screen flex-col overflow-hidden bg-black pt-28 sm:pt-32">
         <div class="home-loader" role="status" aria-label="Loading hero video">
             <div class="home-loader-content">
                 <span class="home-loader-label" aria-hidden="true">WI2WILL</span>
@@ -20,26 +20,28 @@
         <div class="absolute inset-0 bg-linear-to-br from-black/5 to-black/40"></div>
 
         <!-- Hero content -->
-        <div class="absolute bottom-0 right-0 z-1 text-white w-[90%] max-w-3xl pb-12 px-6 sm:pb-24 lg:px-12">
-            <!-- Main Heading -->
-            <h1 class="reveal-up text-[6rem] font-serif font-bold text-shadow-md" data-reveal-delay="0.2">
-                可能性を信じ、未来を彩る。
-            </h1>
-            <div class="reveal-up-stagger pl-2" data-reveal-delay="0.4">
-                <h2 class="text text-xl sm:text-2xl xl:text-3xl font-semibold mt-5 sm:mt-8">人を想い、期待を超え、すべての<br>人に感動を。</h2>
-                <p class="text-sm sm:text-base md:text-lg leading-relaxed max-w-md mt-4 sm:mt-6 text-shadow-md">
-                    人と企業をつなぎ、一人ひとりの可能性を広げる。<br class="hidden sm:block">ウィズウィルは、人材と企業の成長を支え、新しい価値を生み出します。
-                </p>
+        <div class="relative z-1 flex justify-end w-full sm:w-[90%] mt-auto ml-auto">
+            <div class="px-6 pb-8 lg:pb-12 text-white sm:pb-12 lg:px-12">
+                <!-- Main Heading -->
+                <h1 class="reveal-up text-[clamp(2.75rem,min(6vw,10vh),6rem)] leading-[1.1] font-bold text-shadow-md" data-reveal-delay="0.2">
+                    可能性を信じ、<br>未来を彩る。
+                </h1>
+                <div class="reveal-up-stagger pl-2" data-reveal-delay="0.4">
+                    <h2 class="text-lg sm:text-xl lg:text-2xl font-semibold mt-4 sm:mt-5 lg:mt-6">人を想い、期待を超え、すべての<br>人に感動を。</h2>
+                    <p class="hero-description text-sm md:text-base leading-relaxed max-w-md mt-4 lg:mt-5 text-shadow-md">
+                        人と企業をつなぎ、一人ひとりの可能性を広げる。<br class="hidden sm:block">ウィズウィルは、人材と企業の成長を支え、新しい価値を生み出します。
+                    </p>
 
-                <!-- CTA -->
-                <a href="#about" class="btn-primary mt-6 sm:mt-8">
-                    <span class="icon"><x-lucide-chevron-right /></span>
-                    事業紹介を見る
-                </a>
+                    <!-- CTA -->
+                    <a href="#about" class="hero-cta btn-primary mt-6 lg:mt-8">
+                        <span class="icon"><x-lucide-chevron-right /></span>
+                        事業紹介を見る
+                    </a>
+                </div>
             </div>
         </div>
 
-        <div class="absolute left-0 bottom-5 flex flex-col justify-center gap-2">
+        <div class="absolute left-0 bottom-5 z-10 hidden flex-col justify-center gap-2 xl:flex">
             <div class="bg-black/90 p-4 rounded-r flex gap-3 justify-around opacity-70 transition-opacity duration-300 hover:opacity-100">
                 <a href="https://www.instagram.com/wi2will?igsh=MWtwdDh2ZDB5NTBoag%3D%3D" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
                     <img class="size-6" src="{{ asset('images/svgs/instagram.svg') }}" alt="Instagram">
@@ -66,35 +68,60 @@
     </section>
 
     <!-- ABOUT SECTION -->
-    <section id="about" class="relative py-20 xl:py-32 w-full bg-brand-cream/70">
-        <div class="relative z-5 w-full max-w-7xl mx-auto flex flex-wrap lg:flex-nowrap gap-12 px-6">
-            <div class="lg:w-1/2">
+    <section id="about" class="relative flex min-h-screen w-full items-center py-20 xl:py-48">
+        <div class="relative z-5 w-full max-w-7xl mx-auto flex items-center flex-wrap lg:flex-nowrap gap-12 px-6">
+
+            {{-- Left Side --}}
+            <div class="lg:w-1/2" data-reveal-group>
                 <!-- Main Heading -->
-                <div class="eyebrow">ABOUT US</div>
+                <div class="eyebrow reveal-up">ABOUT US</div>
                 <h2 class="h2 letter-reveal mb-8">私たちについて</h2>
 
-                <div class="max-w-md reveal-up-stagger">
+                <div class="reveal-up-stagger">
                     <h3 class="text-2xl font-bold leading-relaxed mb-12">人と企業の可能性をつなぎ、新しい価値を創造する。</h3>
-                    <a href="{{ route('philosophy') }}" class="btn-primary">
+
+                    <div class="max-w-lg space-y-6 lg:text-lg" data-reveal-delay="0.2">
+                        <p>ウィズウィルは、人材サービスを軸に、人材派遣・人材支援、研修・教育、営業支援、プロモーション支援など、幅広い<br>サービスを展開しています。</p>
+                        <p>企業が抱える課題と、働く一人ひとりの可能性。その両方に向き合い、現場のニーズに合わせた柔軟なサポートを<br>提供します。</p>
+                        <p>単に人と仕事をつなぐだけではなく、現場を理解し、一歩先の提案と行動で新しい価値を生み出していきます。</p>
+                    </div>
+
+                    <a href="{{ route('philosophy') }}" class="btn-primary mt-12">
                         <span class="icon"><x-lucide-chevron-right /></span>
                         詳しく見る
                     </a>
                 </div>
             </div>
 
-            <div class="lg:w-1/2 relative flex justify-center items-center">
-                <div class="space-y-6 lg:text-lg" data-reveal-delay="0.2">
-                    <p class="leading-loose">ウィズウィルは、人材サービスを軸に、人材派遣・人材支援、研修・教育、営業支援、プロモーション支援など、幅広いサービスを展開しています。</p>
-                    <p class="leading-loose">企業が抱える課題と、働く一人ひとりの可能性。その両方に向き合い、現場のニーズに合わせた柔軟なサポートを提供します。</p>
-                    <p class="leading-loose">単に人と仕事をつなぐだけではなく、現場を理解し、一歩先の提案と行動で新しい価値を生み出していきます。</p>
+            {{-- Right Side --}}
+            <div class="relative mx-auto w-full max-w-xl lg:w-1/2" aria-hidden="true">
+                <div class="about-collage grid aspect-square grid-cols-12 grid-rows-12 gap-3 md:gap-4">
+                    <div class="col-span-7 row-span-8 overflow-hidden rounded-full bg-orange-warm">
+                        <img class="h-full w-full object-cover" src="{{ asset('images/images-89.png') }}" alt="">
+                    </div>
+
+                    <div class="col-start-10 col-span-3 row-span-3 rounded-full bg-yellow-bright"></div>
+
+                    <div class="col-start-8 col-span-5 row-start-4 row-span-5 overflow-hidden rounded-full bg-yellow-gold">
+                        <img class="h-full w-full object-cover" src="{{ asset('images/images-107.png') }}" alt="">
+                    </div>
+
+                    <div class="col-start-2 col-span-3 row-start-9 row-span-4 rounded-full bg-brand-indigo"></div>
+
+                    <div class="col-start-6 col-span-4 row-start-9 row-span-4 overflow-hidden rounded-full bg-yellow-bright">
+                        <img class="h-full w-full object-cover" src="{{ asset('images/images-109.png') }}" alt="">
+                    </div>
+
+                    <div class="col-start-11 col-span-2 row-start-10 row-span-2 rounded-full bg-brand-orange"></div>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- BUSINESS SECTION -->
-    <section id="business" class="relative py-32">
-        <div class="w-full max-w-7xl mx-auto px-6">
+    <section id="business" class="relative bg-white">
+        {{-- <div class="business-background" aria-hidden="true"></div> --}}
+        <div class="relative w-full max-w-7xl mx-auto px-6 py-48">
             <div class="mx-auto mb-12">
                 <div class="eyebrow">BUSINESS</div>
                 <h2 class="h2 letter-reveal">事業紹介</h2>
@@ -230,7 +257,7 @@
     </section>
 
     <!-- CULTURE SECTION -->
-    <section class="culture-video-section bg-linear-to-b from-orange-400 to-orange-500 relative py-32">
+    <section class="culture-video-section bg-linear-to-b from-brand-orange to-orange-light relative py-32">
         <svg class="pointer-events-none absolute inset-x-0 top-0 z-0 h-[clamp(3rem,9vw,4.5rem)] w-full -scale-y-100" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
             <path class="fill-white" d="M0 0 Q500 200 1000 0 L1000 100 L0 100 Z" />
         </svg>
@@ -265,8 +292,8 @@
             <div class="flex:w-3/5 reveal-up-stagger">
                 @forelse ($latestNews as $news)
                     <a href="{{ route('news.show', $news->slug) }}" class="flex gap-4 items-center border-b border-gray-200 py-6 transition-colors duration-300 hover:bg-brand-cream/50 group">
-                        <span class="font-display w-30 text-sm px-3">{{ $news->published_at->format('Y-m-d') }}</span>
-                        <span class="grow">{{ $news->title }}</span>
+                        <span class="shrink-0 whitespace-nowrap text-sm px-3">{{ $news->published_at->format('Y 年 m 月 d 日') }}</span>
+                        <span class="min-w-0 grow">{{ $news->title }}</span>
                         <span class="px-3">
                             <x-lucide-chevrons-right class="size-5 text-olive-400 transition-all duration-300 group-hover:text-brand-orange group-hover:translate-x-0.5" />
                         </span>
@@ -343,4 +370,4 @@
 
 
 {{-- <img class="absolute z-0 top-0 right-[10vw] w-[15vw] opacity-10" src="src/assets/images/graphic-1.svg" alt="" /> --}}
-{{-- <div class="absolute z-1 right-30 bottom-0 text-[clamp(9rem,12vw,12rem)] text-outlined max-w-4xl font-black font-display leading-none pointer-events-none">WHAT'S WI2WILL</div> --}}
+{{-- <div class="absolute z-1 right-30 bottom-0 text-[clamp(9rem,12vw,12rem)] text-outlined max-w-4xl font-black leading-none pointer-events-none">WHAT'S WI2WILL</div> --}}

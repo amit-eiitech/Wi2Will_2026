@@ -26,10 +26,10 @@
                 <h2 class="h2 letter-reveal">人の力で、ビジネスに新しい可能性を。</h2>
                 <p class="leading-loose mt-12">私たちウィズウィルは、人と企業、それぞれが持つ可能性を大切にしています。企業ごとに異なる課題やニーズに寄り添い、必要な人材の提供から現場での実践的なサポートまで、柔軟に対応し、一人ひとりの力を最大限に活かすことで、人と企業の双方にとって価値ある出会いと成長を生み出します。</p>
 
-                <a class="btn-primary mt-12" href="#business-grid">
+                {{-- <a class="btn-primary mt-12" href="#business-grid">
                     <span class="icon"><x-lucide-chevron-right /></span>
                     詳しく見る
-                </a>
+                </a> --}}
             </div>
         </div>
 

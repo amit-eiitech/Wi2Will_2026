@@ -12,8 +12,8 @@
                 @forelse ($newsItems as $news)
                     <a href="{{ route('news.show', $news->slug) }}" class="grid grid-cols-[1fr_auto] items-center gap-4 bg-brand-cream/50 px-4 py-6 rounded-lg transition-colors duration-300 hover:bg-brand-cream group">
                         <div class="min-w-0">
-                            <time datetime="{{ $news->published_at->toIso8601String() }}" class="font-display text-sm bg-amber-300  px-2.5 p-1.5">
-                                {{ $news->published_at->format('Y-m-d') }}
+                            <time datetime="{{ $news->published_at->toIso8601String() }}" class="text-sm bg-amber-300  px-2.5 p-1.5">
+                                {{ $news->published_at->format('Y 年 m 月 d 日') }}
                             </time>
                             <h2 class="text-xl mt-3">{{ $news->title }}</h2>
                             @if ($news->excerpt)

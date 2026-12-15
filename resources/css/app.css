@@ -6,7 +6,7 @@
 @source '../../storage/framework/views/*.php';
 
 body {
-    @apply text-gray-900 max-w-screen overflow-x-hidden font-sans;
+    @apply text-gray-900 max-w-screen overflow-x-hidden font-primary;
 }
 
 [x-cloak] {
@@ -14,11 +14,11 @@ body {
 }
 
 .h1 {
-    @apply text-7xl font-serif font-medium tracking-widest leading-snug;
+    @apply text-6xl font-semibold leading-snug;
 }
 
 .h2 {
-    @apply text-5xl lg:text-6xl font-serif font-medium tracking-widest leading-snug;
+    @apply text-4xl lg:text-5xl font-semibold leading-snug;
 }
 
 .arrow-image-composition {
@@ -129,7 +129,7 @@ body {
 =============================== */
 /* Circular Toggle Button */
 .mobile-toggle-btn {
-    @apply relative z-50 flex flex-col items-center justify-center gap-1.5 size-12 rounded-full bg-white text-brand-navy shadow-md transition-all duration-300;
+    @apply relative z-50 flex flex-col items-center justify-center gap-1.5 size-12 rounded-full bg-white shadow-md transition-all duration-300;
 }
 
 .mobile-toggle-btn.is-open {
@@ -182,7 +182,7 @@ body {
 }
 
 .mobile-nav-num {
-    @apply font-display text-sm font-bold text-brand-orange tracking-wider;
+    @apply text-sm font-bold text-brand-orange tracking-wider;
 }
 
 .mobile-nav-text {
@@ -212,7 +212,7 @@ body {
 }
 
 .btn-primary {
-    @apply inline-flex items-center gap-3 font-display font-medium tracking-tight transition-colors duration-300 hover:text-orange-500;
+    @apply inline-flex items-center gap-3 font-medium tracking-tight transition-colors duration-300 hover:text-orange-500;
 }
 
 .btn-primary .icon {
@@ -248,7 +248,7 @@ body {
 
 .btn-pill,
 .btn-pill-yellow {
-    @apply inline-block font-display font-medium text-sm tracking-wider px-6 py-3.5 rounded-full cursor-pointer transition-colors duration-300 active:scale-95;
+    @apply inline-block font-medium text-sm tracking-wider px-6 py-3.5 rounded-full cursor-pointer transition-colors duration-300 active:scale-95;
 }
 
 .btn-pill {
@@ -269,7 +269,7 @@ body {
 }
 
 .link {
-    @apply inline-flex items-center gap-2 font-display text-orange-500 hover:text-orange-600 transition-all duration-300 hover:gap-3;
+    @apply inline-flex items-center gap-2 text-orange-500 hover:text-orange-600 transition-all duration-300 hover:gap-3;
 }
 
 .site-footer {

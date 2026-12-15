@@ -17,7 +17,7 @@
 }
 
 .business-grid-number {
-    @apply block text-7xl font-display font-semibold text-orange-500 mb-6;
+    @apply block text-7xl font-semibold text-orange-500 mb-6;
 }
 
 .business-grid-title {

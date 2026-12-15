@@ -3,6 +3,33 @@
     --color-brand-orange: #F2733F;
     --color-brand-navy: #29264F;
     --color-brand-cream: #F5F3E8;
+    /* --color-text: #2e2c93; */
+
+    /* Brand colors */
+    --color-brand-orange: #FF751F;
+    --color-brand-indigo: #2E2C93;
+
+    /* Supporting oranges */
+    --color-orange-warm: #F79E3F;
+    --color-orange-light: #FAA44F;
+
+    /* Yellow palette */
+    --color-yellow-gold: #FAD68F;
+    --color-yellow-bright: #FDCE71;
+
+    /* Backgrounds */
+    --color-background: #FBF9F5;
+    --color-background-white: #FFFFFF;
+    --color-background-highlight: #FFF0D6;
+
+    /* Typography */
+    --color-text: #2E2C2E;
+    --color-text-muted: #666666;
+    --color-heading: #2E2C93;
+
+    /* Borders */
+    --color-border: #F0E8DD;
+
 
     --background-image-brand-gradient: linear-gradient(to right,
             var(--color-brand-cream) 0%,
@@ -12,15 +39,11 @@
             var(--color-brand-orange) 60%,
             var(--color-brand-orange) 100%);
 
-    --font-display: 'Inter', "Montserrat", 'Archivo', 'Noto Sans JP',
-        -apple-system,
-        BlinkMacSystemFont,
+    --font-primary: "Zen Kaku Gothic New",
+        "Hiragino Kaku Gothic ProN",
+        "Yu Gothic",
+        "Meiryo",
         sans-serif;
 
-    --font-sans: 'Zen Kaku Gothic Antique',
-        'Noto Sans JP',
-        sans-serif;
-
-    --font-serif: 'Noto Serif JP',
-        serif;
+    --font-display: "Poppins", sans-serif;
 }

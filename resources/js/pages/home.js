@@ -116,6 +116,36 @@ function animateAboutOrbit() {
     });
 }
 
+function animateAboutCollage() {
+    const collage = document.querySelector(".about-collage");
+    const revealGroup = document.querySelector("#about [data-reveal-group]");
+
+    if (!collage || !revealGroup) return;
+
+    const motion = gsap.matchMedia();
+
+    motion.add({
+        desktop: "(min-width: 1024px)",
+        mobile: "(max-width: 1023px)",
+        animate: "(prefers-reduced-motion: no-preference)",
+    }, (context) => {
+        if (!context.conditions.animate) return;
+
+        gsap.from(collage.children, {
+            scale: 0.15,
+            opacity: 0,
+            duration: 1.1,
+            stagger: 0.12,
+            ease: "elastic.out(1, 0.35)",
+            scrollTrigger: {
+                trigger: context.conditions.desktop ? revealGroup : collage,
+                start: "top 85%",
+                once: true,
+            },
+        });
+    });
+}
+
 function animateHeroArrows() {
     const hero = document.querySelector(".hero-section");
     const topArrow = hero?.querySelector(".hero-arrow-top");
@@ -299,6 +329,14 @@ document.addEventListener("DOMContentLoaded", () => {
     initHomeLoader();
     initConceptMarquees();
     animateAboutOrbit();
+    const homeLoader = document.querySelector(".home-loader");
+
+    if (homeLoader && !homeLoader.hidden) {
+        window.addEventListener("home:loader-complete", animateAboutCollage, { once: true });
+    } else {
+        animateAboutCollage();
+    }
+
     animateHeroArrows();
     initCultureVideo();
     initBusinessMarquees();

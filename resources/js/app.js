@@ -4,6 +4,7 @@ function animateLetterReveal() {
     const headings = document.querySelectorAll(".letter-reveal");
 
     headings.forEach((heading) => {
+        const revealGroup = heading.closest("[data-reveal-group]");
         const walker = document.createTreeWalker(heading, NodeFilter.SHOW_TEXT);
         const textNodes = [];
 
@@ -37,15 +38,15 @@ function animateLetterReveal() {
 
         gsap.to(letters, {
             scrollTrigger: {
-                trigger: heading,
-                start: "top 80%",
+                trigger: revealGroup || heading,
+                start: revealGroup ? "top 85%" : "top 80%",
                 toggleActions: "play none none reverse",
             },
             opacity: 1,
             y: 0,
-            duration: 0.8,
-            stagger: 0.08,
-            ease: "power3.out",
+            duration: 0.5,
+            stagger: 0.06,
+            ease: "back.out(1.7)",
         });
     });
 }
@@ -57,23 +58,24 @@ function animateRevealText() {
 
     gsap.set(elements, {
         opacity: 0,
-        y: 15,
+        y: 24,
     });
 
     elements.forEach((element) => {
+        const revealGroup = element.closest("[data-reveal-group]");
         const delay = Number.parseFloat(element.dataset.revealDelay) || 0;
 
         gsap.to(element, {
             scrollTrigger: {
-                trigger: element,
-                start: "top 88%",
+                trigger: revealGroup || element,
+                start: revealGroup ? "top 85%" : "top 88%",
                 toggleActions: "play none none reverse",
             },
             opacity: 1,
             y: 0,
-            duration: 1,
+            duration: 0.7,
             delay,
-            ease: "power3.out",
+            ease: "back.out(2.5)",
         });
     });
 }
@@ -84,6 +86,7 @@ function animateStaggeredRevealText() {
     if (!containers.length) return;
 
     containers.forEach((container) => {
+        const revealGroup = container.closest("[data-reveal-group]");
         const children = Array.from(container.children);
 
         if (!children.length) return;
@@ -92,21 +95,21 @@ function animateStaggeredRevealText() {
 
         gsap.set(children, {
             opacity: 0,
-            y: 15,
+            y: 24,
         });
 
         gsap.to(children, {
             scrollTrigger: {
-                trigger: container,
-                start: "top 88%",
+                trigger: revealGroup || container,
+                start: revealGroup ? "top 85%" : "top 88%",
                 toggleActions: "play none none reverse",
             },
             opacity: 1,
             y: 0,
-            duration: 0.8,
+            duration: 0.6,
             delay,
-            stagger: 0.15,
-            ease: "power3.out",
+            stagger: 0.1,
+            ease: "back.out(2.5)",
         });
     });
 }

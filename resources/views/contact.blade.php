@@ -15,8 +15,8 @@
                 <!-- Left Panel - Contact Info -->
                 <div class="w-1/3 flex flex-col">
                     <div class="flex-[40%] px-8 py-12 bg-orange-400">
-                        <h3 class="text-2xl font-bold">株式会社ウィズウィル</h3>
-                        <p class="text-lg leading-loose mt-8">
+                        <h3 class="text-4xl font-medium leading-snug tracking-tighter border-b pb-6">株式会社<br>ウィズウィル</h3>
+                        <p class="text-lg leading-loose tracking-wider font-medium mt-6">
                             〒550-0005<br>
                             大阪市西区西本町3-1-43<br>
                             西本町ソーラービル701号B<br>
@@ -28,13 +28,13 @@
                         </a> --}}
                     </div>
 
-                    <div class="relative h-12 bg-orange-400">
+                    {{-- <div class="relative h-12 bg-orange-400">
                         <svg class="pointer-events-none absolute inset-x-0 top-0 z-0 h-full w-full" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
                             <path class="fill-amber-400" d="M0 0 Q500 200 1000 0 L1000 100 L0 100 Z" />
                         </svg>
-                    </div>
+                    </div> --}}
 
-                    <div class="flex-1 tracking-wider mt-auto bg-amber-400 px-8 py-12 space-y-6 flex flex-col justify-end">
+                    {{-- <div class="flex-1 tracking-wider mt-auto bg-amber-400 px-8 py-12 space-y-6 flex flex-col justify-end">
                         <div class="flex gap-2 items-center">
                             <x-lucide-phone class="size-8 stroke-[1.25] inline" />
                             <span class="block text-2xl font-bold font-display">06-4256-5245</span>
@@ -44,7 +44,7 @@
                             <x-lucide-mail class="size-8 stroke-[1.25] inline" />
                             <span class="block text-2xl font-bold font-display">info@wi2will.com</span>
                         </div>
-                    </div>
+                    </div> --}}
                 </div>
 
                 <!-- Right-Panel - Contact form -->

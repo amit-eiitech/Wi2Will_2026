@@ -80,9 +80,9 @@
                 <div class="flex items-center justify-between text-sm text-brand-cream/80 px-2">
                     <a href="#english" class="inline-flex items-center gap-2 py-1 hover:text-brand-yellow transition-colors">
                         <x-lucide-globe class="size-4 text-brand-yellow" />
-                        <span class="font-medium tracking-wider">English</span>
+                        <span class="font-display font-medium tracking-wider">English</span>
                     </a>
-                    <span class="text-xs tracking-widest uppercase opacity-60 font-display">wi2 will Inc.</span>
+                    <span class="font-display text-xs tracking-widest uppercase opacity-60">wi2 will Inc.</span>
                 </div>
             </div>
         </div>

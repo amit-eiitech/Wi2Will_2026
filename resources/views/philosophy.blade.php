@@ -24,15 +24,15 @@
     <section class="py-20">
         <div class="w-full max-w-7xl mx-auto flex gap-12">
             <div class="w-1/2 reveal-up-stagger" data-reveal-delay="0.2">
-                <h2 class="text-3xl font-semibold">人の可能性を信じ、挑戦を支え、未来を彩る。</h2>
+                <h2 class="h2 letter-reveal">人の可能性を信じ、挑戦を支え、未来を彩る。</h2>
                 <p class="text-lg leading-loose mt-12">
                     私たちは、人と企業、それぞれが持つ可能性を大切にしています。 人と人、人と企業をつなぎ、新しい挑戦と成長の機会を生み出す。一つひとつの出会いを大切にし、期待を超えるサービスを通じて、すべての人に感動を届けることを目指します。
                 </p>
 
-                <a class="btn-primary mt-12" href="#values">
+                {{-- <a class="btn-primary mt-12" href="#values">
                     <span class="icon"><x-lucide-chevron-right /></span>
                     詳しく見る
-                </a>
+                </a> --}}
             </div>
         </div>
     </section>
@@ -41,8 +41,8 @@
     <section class="py-20">
         <div class="w-full max-w-7xl mx-auto flex rounded-3xl overflow-hidden">
             <!-- PURPOSE -->
-            <div class="flex-1 bg-orange-400 py-16 px-12 reveal-up-stagger" data-reveal-delay="0.2">
-                <div class="text-3xl font-display text-white/40 tracking-[0.2em] mb-8" aria-hidden="true">purpose</div>
+            <div class="flex-1 bg-orange-warm py-16 px-12 reveal-up-stagger" data-reveal-delay="0.2">
+                <div class="font-display text-3xl text-gray-900/40 tracking-[0.2em] mb-8" aria-hidden="true">purpose</div>
                 <h3 class="text-3xl font-bold">
                     人の可能性を信じ挑戦を支え、未来を彩る
                 </h3>
@@ -50,8 +50,8 @@
             </div>
 
             <!-- MISSION -->
-            <div class="flex-1 bg-brand-yellow py-16 px-10 reveal-up-stagger" data-reveal-delay="0.4">
-                <div class="text-3xl font-display text-gray-900/40 tracking-[0.2em] mb-8" aria-hidden="true">mission</div>
+            <div class="flex-1 bg-yellow-bright py-16 px-10 reveal-up-stagger" data-reveal-delay="0.4">
+                <div class="font-display text-3xl text-gray-900/40 tracking-[0.2em] mb-8" aria-hidden="true">mission</div>
                 <h3 class="text-3xl font-bold">
                     人を想い、期待を超え、<br>すべての人に感動を
                 </h3>
@@ -60,7 +60,7 @@
 
             <!-- VISION -->
             <div class="flex-1 bg-brand-cream py-16 px-12 reveal-up-stagger" data-reveal-delay="0.6">
-                <div class="text-3xl font-display text-gray-900/40 tracking-[0.2em] mb-8" aria-hidden="true">vision</div>
+                <div class="font-display text-3xl text-gray-900/40 tracking-[0.2em] mb-8" aria-hidden="true">vision</div>
                 <h3 class="text-3xl font-bold">
                     挑戦する人が輝き、可能性が広がり続ける社会へ
                 </h3>

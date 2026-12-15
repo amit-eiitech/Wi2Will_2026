@@ -17,10 +17,10 @@
                     </div>
                 @endif
 
-                <time datetime="{{ $news->published_at->toIso8601String() }}" class="mt-6 block font-display text-sm">
-                    {{ $news->published_at->format('Y-m-d') }}
+                <time datetime="{{ $news->published_at->toIso8601String() }}" class="mt-6 block text-sm">
+                    {{ $news->published_at->format('Y 年 m 月 d 日') }}
                 </time>
-                <h1 class="mt-4 text-4xl md:text-5xl font-serif font-semibold leading-tight">{{ $news->title }}</h1>
+                <h1 class="mt-4 text-4xl md:text-5xl font-semibold leading-tight">{{ $news->title }}</h1>
 
                 @if ($news->excerpt)
                     <p class="mt-6 text-lg leading-relaxed text-gray-600">{{ $news->excerpt }}</p>
@@ -32,7 +32,7 @@
             @endif
 
             @if ($news->content)
-                <div class="prose prose-lg mt-10 max-w-none prose-headings:font-serif prose-a:text-brand-orange prose-img:rounded-2xl">
+                <div class="prose prose-lg mt-10 max-w-none prose-a:text-brand-orange prose-img:rounded-2xl">
                     {!! $news->content !!}
                 </div>
             @endif
