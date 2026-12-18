@@ -87,6 +87,6 @@
         </div>
     </section>
 
-    @include('partials.cta-old', ['videoUrl' => 'https://www.pexels.com/download/video/8102827/'])
+    @include('partials.cta')
 
 </x-layouts.app>
