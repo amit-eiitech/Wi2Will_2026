@@ -110,8 +110,8 @@
     <!-- ================ -->
     <!-- BUSINESS SECTION -->
     <!-- ================ -->
-    <div class="bg-white">
-        <img src="{{ asset('images/business-graphic.png') }}" alt="">
+    <div class="w-full bg-white">
+        <img class="w-full h-auto" src="{{ asset('images/business-graphic.png') }}" alt="">
     </div>
     <section id="business" class="relative bg-orange-50">
         <div class="relative w-full max-w-7xl mx-auto px-6">
@@ -252,8 +252,8 @@
     <!-- =============== -->
     <!-- CULTURE SECTION -->
     <!-- =============== -->
-    <div class="relative bg-orange-50">
-        <img src="{{ asset('images/culture-graphic.png') }}" alt="">
+    <div class="relative w-full bg-orange-50">
+        <img class="w-full" src="{{ asset('images/culture-graphic.png') }}" alt="">
         <img class="absolute right-20 top-10 w-[30vw] max-w-150 rounded-xl" src="{{ asset('images/team-1.jpg') }}" alt="">
     </div>
     <section class="culture-video-section bg-brand-orange relative pb-32">
