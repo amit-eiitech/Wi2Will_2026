@@ -48,9 +48,14 @@
             </div>
         </div>
 
-        <button type="submit" class="btn-pill mt-10 min-w-40" wire:loading.attr="disabled" wire:target="submit">
-            <span wire:loading.remove wire:target="submit">送信</span>
-            <span wire:loading wire:target="submit">送信中...</span>
-        </button>
+        <div class="mt-10 flex justify-end">
+            <button type="submit" class="btn-primary-orange" wire:loading.attr="disabled" wire:target="submit">
+                <span wire:loading.remove wire:target="submit">送信</span>
+                <span wire:loading wire:target="submit">送信中...</span>
+                <span class="icon" aria-hidden="true">
+                    <x-lucide-arrow-right />
+                </span>
+            </button>
+        </div>
     </form>
 </div>
