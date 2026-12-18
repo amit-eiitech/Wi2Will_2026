@@ -66,6 +66,8 @@
         </div>
     </section>
 
+    @include('partials.wi2will-in-figures')
+
     <!-- ============ -->
     <!-- JOB LISTINGS -->
     <!-- ============ -->
