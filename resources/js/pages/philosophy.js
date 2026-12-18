@@ -1,57 +1,68 @@
 gsap.registerPlugin(ScrollTrigger);
 
 document.addEventListener("DOMContentLoaded", () => {
-    const stage = document.querySelector(".philosophy");
-    const section = document.querySelector(".philosophy-section");
-    const rows = gsap.utils.toArray(".philosophy-row");
-    if (!stage || !section || !rows.length) return;
+    const section = document.querySelector(".card-stack-section");
+    const cards = gsap.utils.toArray(".card-stack-card");
 
-    const mm = gsap.matchMedia();
+    if (!section || cards.length !== 5) return;
 
-    mm.add("(min-width: 768px)", () => {
-        const contents = rows.map((r) =>
-            r.querySelector(".philosophy-content"),
-        );
-        const medias = rows.map((r) => r.querySelector(".philosophy-media"));
-
-        rows.forEach((_, i) => {
-            if (i === 0) return;
-            gsap.set(contents[i], { y: 80, opacity: 0 });
-            gsap.set(medias[i], { opacity: 0 });
+    gsap.matchMedia().add("(prefers-reduced-motion: no-preference)", () => {
+        cards.forEach((card, index) => {
+            if (index === 0) {
+                gsap.set(card, {
+                    y: 0,
+                    scale: 1,
+                    opacity: 1,
+                    zIndex: cards.length,
+                });
+            } else {
+                gsap.set(card, {
+                    y: 160,
+                    scale: 1,
+                    opacity: 0,
+                    zIndex: cards.length - index,
+                });
+            }
         });
 
-        const tl = gsap.timeline({
-            defaults: { ease: "none" },
+        const timeline = gsap.timeline({
+            defaults: { ease: "power2.inOut" },
             scrollTrigger: {
-                trigger: stage,
+                trigger: section,
                 start: "top top",
-                end: () => "+=" + window.innerHeight * rows.length,
-                pin: true,
-                scrub: 0.8,
-                anticipatePin: 1,
+                end: "bottom bottom",
+                scrub: 1,
                 invalidateOnRefresh: true,
             },
         });
 
-        const T = 0.5;
+        cards.slice(1).forEach((card, index) => {
+            const previousCard = cards[index];
+            const position = index + 1;
 
-        for (let i = 1; i < rows.length; i++) {
-            const at = i - 1 + 0.5;
-
-            tl.to(
-                contents[i - 1],
-                { y: -80, opacity: 0, duration: T, ease: "power2.in" },
-                at,
-            )
-                .to(medias[i - 1], { opacity: 0, duration: T }, at)
+            timeline
                 .to(
-                    contents[i],
-                    { y: 0, opacity: 1, duration: T, ease: "power2.out" },
-                    at + 0.15,
+                    previousCard,
+                    {
+                        y: -36,
+                        scale: 0.82,
+                        opacity: 0.35,
+                        zIndex: 1,
+                        duration: 1,
+                    },
+                    position - 1,
                 )
-                .to(medias[i], { opacity: 1, duration: T }, at);
-        }
-
-        tl.to({}, { duration: 0.5 });
+                .to(
+                    card,
+                    {
+                        y: 0,
+                        scale: 1,
+                        opacity: 1,
+                        zIndex: cards.length,
+                        duration: 1,
+                    },
+                    position - 1,
+                );
+        });
     });
 });

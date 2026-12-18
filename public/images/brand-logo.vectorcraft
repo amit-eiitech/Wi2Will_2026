@@ -1,0 +1,2477 @@
+{
+  "format": "vectorcraft",
+  "version": 5,
+  "generator": "VectorCraft 0.25.3",
+  "pdfCompatible": true,
+  "pdf": {
+    "mime": "application/pdf",
+    "data": "JVBERi0xLjcKJYCAgIAKCjEgMCBvYmoKPDwvVHlwZS9QYWdlcy9Db3VudCAxL0tpZHNbMyAwIFJdPj4KZW5kb2JqCjIgMCBvYmoKPDwvUHJvY1NldFsvUERGL1RleHQvSW1hZ2VDL0ltYWdlQl0+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL1BhZ2UvUmVzb3VyY2VzIDIgMCBSL01lZGlhQm94WzAgMCA2MDAgMjEwXS9CbGVlZEJveFswIDAgNjAwIDIxMF0vVHJpbUJveFswIDAgNjAwIDIxMF0vUGFyZW50IDEgMCBSL0NvbnRlbnRzIDQgMCBSPj4KZW5kb2JqCjQgMCBvYmoKPDwvTGVuZ3RoIDE0NTMvRmlsdGVyL0ZsYXRlRGVjb2RlPj4Kc3RyZWFtCnicpVdLciXHDdzPKXABI4DE/xg+AyNsL8iFfP+FA/Ue9bo11ChkcsNmsroKlUgk0L+RkpDQP/YXVOjtg4SlJLrh+xg+opMkDNVKL6X//pusuKvLQdBmjxLQByVDXc1IW7i0DVQ8VZnhpObsPZZkzmbioGoOjU56I3duqXSKZCQ0KIZVUQkyo+zHHwSjN6pgQ3uQOg8qDNS7FUJJk6NEDDRgd6gTjDMr95gpjrZSMvCEY0BjDK+qDSEShqDOJxT2Cb1R1AN8nPVAnS1UpDYScNhkfknN24///PjXj3/++O0LupWECxrZ6SRPcmtUkTdy1c51VEnL2WqU0Fzp006qw92dTRks00UFFlFveqP2B+T1gJxUgtMDpMOK7omzw4GeyLKleGJ4rmpSV7aeIeceq1RSjweiv0NvpD5sKl0E55mWsAdFMaZkye1aHaQG9kQMebJFVPlmSZ5g+ycI2UhCgxRg7Xb/kqdfMS08Mi02JGzpJbFPuvKW6vxzXaPYfbqMtJRLxppceTQqSa15anQohYE2NVL1B2N7GWPJMg/K4cgUJ3VhRwjIhFMlV7elbKNtNBzQrM3c1lGGzJAxNEWxKUs2BJKCxdK7SWe47OiguKdslkXI8t3dq5PQAHalc+jZsDlLN/Ed3F2bUmMTC90SU0nudih1cFk12XCOYAs52M2s/7bUhQfrJ7g9dcMCE38ufQMbHEfnq2Xfi/peDrOqxmQWQVeIMBCSS6x6LwIEz5Ts/9l8UwdLHjvENSPDvQnuDB9xQnCXVSz/CGWH1JAZm9mA4M0WECxdsOXt9W4IW5RvBZxDwlwpjUUzg4DikcqiSsaUJEF0LdaTplnH6mROI7lS1kjXKxU4r1R06PIPlvKK/6MA/trZ1ZRRgXhx/UEawjKx9f8Jvp96LknLh927FBZt3eveVkK2zGxXXl4fZ4ztnjU87Wq7FMMCibq972tX2LRf30+uRj3kn97n9KovwFauiD3einN/TvjBmYK8LUWymm27uoA/U/L+TZYRxh29jQPOWW25PrNy69g6XbFawPIshbYOqSYLuoYQxYVZowE3UmoVl2C4bFuU4cTyjSzu7aYLlZVWEEpYx2dTZCwtWJtCgSNPU9Vkh7nmWdoWSwd0T+zdcv3H3U7oY3hUSir3af1oVts7YFu5YR0DzQL1+vLe31Ustq9l9Fys+IOQxrbd+gWukJzdO+Ka3ldZXsEvNn3/W10cDdaop1+ebHwQOlknbblv7hrDahHzgu0TNnH2OZWgbJkWZIpHgAu1t2/mzJSnNh8KnlFHkJmzxDx59rAyMsMKfqvAOEuOaMyEO9Jw6iEizMgQrOIbeoBlSSeTYlkDzrVTk2NxW1dZitNDYkaWY1v5dMzaQjAmauvaVHgO82sGjx3ej453119jiOE4VTGbeWgdrQuy83L0ijDYtPYyNexpDULl1sI6Qu5MYjmH7pkd1jROd+iVsKmuy+gOOZuxnWTsTJhbCi8ZmBqHOOoYQ4U0ztvgKt0Z4aH2aDLp091wfAXSWiercjr0C3sjTHDBtx3/jmL2jr5m0Fxjp5H/pKnvVo/VsnJu8/J7225kfvNrmzX5tYKL2/va9fbh60r3ZvX1rhsItmMWV7v3qtXp3e59jLP1frzvF8JJzqtIfXv1T9hwjVvdzN52yxncllo5a+HuBl/w8V2zD1HOCa+b2fsM285zL6vfhbvHxelD4nNovFh96J5berX60OA8mXhZfWizmK5gLlYfEHbZ6f/l9LsyC3Yx+tghNlXvRh97YIjg4vSxms6eq9N/denvatVnPyFjvyUuTr9k1OSa08XqfZQ7l46LNs6H45boBftiz28n3JIVZ7iW4dgYQ3fufiQn6J0Cztie/ook1mJL7SbHP27169D+8vsmsljP4PAZWG+/Udtvwmdksb3I7qFZ8976ht23egb2P+MDPMUKZW5kc3RyZWFtCmVuZG9iago1IDAgb2JqCjw8L1RpdGxlKGJyYW5kLWxvZ28uc3ZnKS9DcmVhdG9yKFZlY3RvckNyYWZ0KS9Qcm9kdWNlcihWZWN0b3JDcmFmdCkvTW9kRGF0ZShEOjIwMjYxMjE2MDUyNDA3WikvQ3JlYXRpb25EYXRlKEQ6MjAyNjEyMTYwNDIxMDdaKT4+CmVuZG9iago2IDAgb2JqCjw8L0xlbmd0aCAxMTMyL1R5cGUvTWV0YWRhdGEvU3VidHlwZS9YTUw+PgpzdHJlYW0KPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz48eDp4bXBtZXRhIHhtbG5zOng9ImFkb2JlOm5zOm1ldGEvIiB4OnhtcHRrPSJ4bXAtd3JpdGVyIj48cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPjxyZGY6RGVzY3JpcHRpb24gcmRmOmFib3V0PSIiIHhtbG5zOmRjPSJodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLyIgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIiAgeG1sbnM6eG1wVFBnPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvdC9wZy8iICB4bWxuczpwZGY9Imh0dHA6Ly9ucy5hZG9iZS5jb20vcGRmLzEuMy8iID48ZGM6dGl0bGU+PHJkZjpBbHQ+PHJkZjpsaSB4bWw6bGFuZz0ieC1kZWZhdWx0Ij5icmFuZC1sb2dvLnN2ZzwvcmRmOmxpPjwvcmRmOkFsdD48L2RjOnRpdGxlPjx4bXA6Q3JlYXRvclRvb2w+VmVjdG9yQ3JhZnQ8L3htcDpDcmVhdG9yVG9vbD48cGRmOlByb2R1Y2VyPlZlY3RvckNyYWZ0PC9wZGY6UHJvZHVjZXI+PGRjOmxhbmd1YWdlPjxyZGY6QmFnPjxyZGY6bGk+ZW4tVVM8L3JkZjpsaT48L3JkZjpCYWc+PC9kYzpsYW5ndWFnZT48eG1wOk1vZGlmeURhdGU+MjAyNi0xMi0xNlQwNToyNDowNyswMDowMDwveG1wOk1vZGlmeURhdGU+PHhtcDpDcmVhdGVEYXRlPjIwMjYtMTItMTZUMDQ6MjE6MDcrMDA6MDA8L3htcDpDcmVhdGVEYXRlPjx4bXBUUGc6TlBhZ2VzPjE8L3htcFRQZzpOUGFnZXM+PGRjOmZvcm1hdD5hcHBsaWNhdGlvbi9wZGY8L2RjOmZvcm1hdD48eG1wTU06SW5zdGFuY2VJRD5OMFltbmpmaW1OKzlZQ2ZpT2Nxd3NRPT08L3htcE1NOkluc3RhbmNlSUQ+PHhtcE1NOkRvY3VtZW50SUQ+TjBZbW5qZmltTis5WUNmaU9jcXdzUT09PC94bXBNTTpEb2N1bWVudElEPjx4bXBNTTpSZW5kaXRpb25DbGFzcz5kZWZhdWx0PC94bXBNTTpSZW5kaXRpb25DbGFzcz48cGRmOlBERlZlcnNpb24+MS43PC9wZGY6UERGVmVyc2lvbj48L3JkZjpEZXNjcmlwdGlvbj48L3JkZjpSREY+PC94OnhtcG1ldGE+PD94cGFja2V0IGVuZD0iciI/PgplbmRzdHJlYW0KZW5kb2JqCjcgMCBvYmoKPDwvVmlld2VyUHJlZmVyZW5jZXM8PC9EaXNwbGF5RG9jVGl0bGUgdHJ1ZT4+L1R5cGUvQ2F0YWxvZy9QYWdlcyAxIDAgUi9NZXRhZGF0YSA2IDAgUi9MYW5nKGVuLVVTKT4+CmVuZG9iagp4cmVmCjAgOAowMDAwMDAwMDAwIDY1NTM1IGYNCjAwMDAwMDAwMTYgMDAwMDAgbg0KMDAwMDAwMDA2NyAwMDAwMCBuDQowMDAwMDAwMTIwIDAwMDAwIG4NCjAwMDAwMDAyNTkgMDAwMDAgbg0KMDAwMDAwMTc4MSAwMDAwMCBuDQowMDAwMDAxOTI1IDAwMDAwIG4NCjAwMDAwMDMxMzMgMDAwMDAgbg0KdHJhaWxlcgo8PC9TaXplIDgvUm9vdCA3IDAgUi9JbmZvIDUgMCBSL0lEWyhOMFltbmpmaW1OKzlZQ2ZpT2Nxd3NRPT0pKE4wWW1uamZpbU4rOVlDZmlPY3F3c1E9PSldPj4Kc3RhcnR4cmVmCjMyNDgKJSVFT0Y="
+  },
+  "document": {
+    "version": 3,
+    "title": "brand-logo.svg",
+    "units": "Pixels",
+    "rulers": "artboard",
+    "color_mode": "Rgb",
+    "artboards": [
+      {
+        "id": 1,
+        "name": "Artboard 1",
+        "rect": {
+          "x0": 0.0,
+          "y0": 0.0,
+          "x1": 600.0,
+          "y1": 210.0
+        },
+        "show_center_mark": false,
+        "show_cross_hairs": false
+      }
+    ],
+    "layers": [
+      {
+        "id": 22,
+        "name": "background",
+        "locked": true,
+        "kind": {
+          "type": "layer",
+          "color": {
+            "Preset": 2
+          },
+          "template": false,
+          "printable": true,
+          "children": [
+            {
+              "id": 17,
+              "name": "brand.png",
+              "visible": false,
+              "locked": true,
+              "kind": {
+                "type": "image",
+                "key": "imgce10d4600929119b",
+                "width": 300,
+                "height": 100,
+                "xf": [
+                  2.0,
+                  0.0,
+                  0.0,
+                  2.1,
+                  0.0,
+                  0.0
+                ],
+                "link": {
+                  "path": "D:\\2.1 CUSTOMER WEBSITES\\Wi2Will_2026\\public\\images\\brand.png",
+                  "relative": "brand.png",
+                  "modified": 1788503469587,
+                  "size": 15845,
+                  "hash": "imgce10d4600929119b"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": 6,
+        "name": "swirl-mark",
+        "locked": true,
+        "kind": {
+          "type": "layer",
+          "color": {
+            "Preset": 0
+          },
+          "template": false,
+          "printable": true,
+          "children": [
+            {
+              "id": 2,
+              "locked": true,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.07058824,
+                        "g": 0.05490196,
+                        "b": 0.21176471
+                      }
+                    }
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            37.87874299735706,
+                            218.45701766895985
+                          ],
+                          "in": [
+                            4.351007316239467,
+                            142.53966089137532
+                          ],
+                          "out": [
+                            6.214132953924516,
+                            180.71832526890393
+                          ]
+                        },
+                        {
+                          "p": [
+                            34.3304196371931,
+                            78.51586422486935
+                          ],
+                          "in": [
+                            7.9776654949409895,
+                            134.48935799270646
+                          ],
+                          "out": [
+                            44.80764094457414,
+                            56.26214917150891
+                          ],
+                          "kind": "Smooth"
+                        },
+                        {
+                          "p": [
+                            68.11276290485307,
+                            23.0
+                          ],
+                          "in": [
+                            59.11276290485307,
+                            33.0
+                          ],
+                          "out": [
+                            75.3284534774408,
+                            14.927532500830175
+                          ]
+                        },
+                        {
+                          "p": [
+                            92.44213872497146,
+                            23.66766028982402
+                          ],
+                          "in": [
+                            88.51251518815039,
+                            16.570032925784012
+                          ],
+                          "out": [
+                            97.5837115745025,
+                            32.95429240842086
+                          ],
+                          "kind": "Smooth"
+                        },
+                        {
+                          "p": [
+                            86.24777377647627,
+                            53.5623262119562
+                          ],
+                          "in": [
+                            93.24777377647627,
+                            44.5623262119562
+                          ],
+                          "out": [
+                            57.247773776476265,
+                            88.56232621195619
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              },
+              "attrs": {
+                "classes": [
+                  "navy"
+                ]
+              }
+            },
+            {
+              "id": 3,
+              "locked": true,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 1.0,
+                        "g": 0.72156864,
+                        "b": 0.0
+                      }
+                    }
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            37.79112649455666,
+                            218.45701766895985
+                          ],
+                          "in": [
+                            20.645515818707622,
+                            122.1884346448803
+                          ],
+                          "out": [
+                            13.442111196723754,
+                            174.37911185287967
+                          ]
+                        },
+                        {
+                          "p": [
+                            65.09870110250534,
+                            72.00148310755797
+                          ],
+                          "in": [
+                            28.764984729470633,
+                            119.88867918065067
+                          ],
+                          "out": [
+                            84.09870110250534,
+                            47.00148310755797
+                          ]
+                        },
+                        {
+                          "p": [
+                            119.6452039087288,
+                            9.12889564586694
+                          ],
+                          "in": [
+                            105.6452039087288,
+                            19.12889564586694
+                          ],
+                          "out": [
+                            129.64520390872883,
+                            2.1288956458669404
+                          ]
+                        },
+                        {
+                          "p": [
+                            145.38988582029265,
+                            14.893761002648471
+                          ],
+                          "in": [
+                            141.38988582029265,
+                            4.893761002648471
+                          ],
+                          "out": [
+                            149.3108747630486,
+                            24.998053191909914
+                          ]
+                        },
+                        {
+                          "p": [
+                            132.46258980034185,
+                            46.355774516701345
+                          ],
+                          "in": [
+                            142.5593123345115,
+                            36.84178601263055
+                          ],
+                          "out": [
+                            90.46258980034183,
+                            84.35577451670135
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              },
+              "attrs": {
+                "classes": [
+                  "yellow"
+                ]
+              }
+            },
+            {
+              "id": 4,
+              "locked": true,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.9098039,
+                        "g": 0.3647059,
+                        "b": 0.101960786
+                      }
+                    }
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            37.87874299735706,
+                            218.45701766895985
+                          ],
+                          "in": [
+                            39.690240474114944,
+                            135.43338029762842
+                          ],
+                          "out": [
+                            27.449873226794303,
+                            171.7093760781134
+                          ]
+                        },
+                        {
+                          "p": [
+                            60.228313975899866,
+                            114.12889320945702
+                          ],
+                          "in": [
+                            41.91576179180961,
+                            138.97919107620703
+                          ],
+                          "out": [
+                            93.06734156175847,
+                            69.56603769049826
+                          ],
+                          "kind": "Smooth"
+                        },
+                        {
+                          "p": [
+                            171.39182384051068,
+                            9.52167780806601
+                          ],
+                          "in": [
+                            140.4250199939037,
+                            30.6106507083295
+                          ],
+                          "out": [
+                            180.6509902550368,
+                            3.2160122133144053
+                          ],
+                          "kind": "Smooth"
+                        },
+                        {
+                          "p": [
+                            199.73983770478574,
+                            17.897394237126978
+                          ],
+                          "in": [
+                            196.3252542533656,
+                            5.036487937663351
+                          ],
+                          "out": [
+                            202.55888303850867,
+                            28.515227541470995
+                          ],
+                          "kind": "Smooth"
+                        },
+                        {
+                          "p": [
+                            185.8879841343949,
+                            43.30351337525057
+                          ],
+                          "in": [
+                            194.5109873373582,
+                            38.67194976313561
+                          ],
+                          "out": [
+                            106.8842083599624,
+                            85.73780273870672
+                          ],
+                          "kind": "Smooth"
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              },
+              "attrs": {
+                "classes": [
+                  "orange"
+                ]
+              }
+            },
+            {
+              "id": 5,
+              "locked": true,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.9254902,
+                        "g": 0.9254902,
+                        "b": 0.88235295
+                      }
+                    }
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            37.79112649455666,
+                            218.45701766895985
+                          ],
+                          "in": [
+                            76.7585149964131,
+                            132.0747600531592
+                          ],
+                          "out": [
+                            32.324284987451364,
+                            114.09440183387353
+                          ]
+                        },
+                        {
+                          "p": [
+                            215.38232435720155,
+                            26.70378341054992
+                          ],
+                          "in": [
+                            174.55829137302624,
+                            47.29667075608847
+                          ],
+                          "out": [
+                            225.99707343747954,
+                            21.349380231029286
+                          ],
+                          "kind": "Smooth"
+                        },
+                        {
+                          "p": [
+                            244.24904120564122,
+                            25.873758036575385
+                          ],
+                          "in": [
+                            236.93487104223294,
+                            18.26544778880875
+                          ],
+                          "out": [
+                            251.42079003413963,
+                            33.33391946121013
+                          ],
+                          "kind": "Smooth"
+                        },
+                        {
+                          "p": [
+                            244.24904120564122,
+                            50.35740858664245
+                          ],
+                          "in": [
+                            248.35201920442387,
+                            43.23798956281271
+                          ],
+                          "out": [
+                            236.95341850608906,
+                            63.01665147151444
+                          ],
+                          "kind": "Smooth"
+                        },
+                        {
+                          "p": [
+                            201.0544621807877,
+                            98.19379388330334
+                          ],
+                          "in": [
+                            227.9076724520628,
+                            76.29705745510697
+                          ],
+                          "out": [
+                            156.76032689202276,
+                            134.31226895331974
+                          ],
+                          "kind": "Smooth"
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              },
+              "attrs": {
+                "classes": [
+                  "cream"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": 16,
+        "name": "wordmark",
+        "locked": true,
+        "kind": {
+          "type": "layer",
+          "color": {
+            "Preset": 1
+          },
+          "template": false,
+          "printable": true,
+          "children": [
+            {
+              "id": 21,
+              "locked": true,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.07058824,
+                        "g": 0.05490196,
+                        "b": 0.21176471
+                      }
+                    }
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            131.27525439701992,
+                            114.09440183387353
+                          ]
+                        },
+                        {
+                          "p": [
+                            150.09558306787284,
+                            114.09440183387353
+                          ]
+                        },
+                        {
+                          "p": [
+                            142.70636499500506,
+                            180.74072855867774
+                          ]
+                        },
+                        {
+                          "p": [
+                            181.0168029046041,
+                            114.09440183387353
+                          ]
+                        },
+                        {
+                          "p": [
+                            200.10335587980285,
+                            114.09440183387353
+                          ]
+                        },
+                        {
+                          "p": [
+                            194.29357523768385,
+                            179.9841283820031
+                          ]
+                        },
+                        {
+                          "p": [
+                            229.02056373314485,
+                            114.09440183387353
+                          ]
+                        },
+                        {
+                          "p": [
+                            245.64243384431552,
+                            114.09440183387353
+                          ]
+                        },
+                        {
+                          "p": [
+                            196.78277507299987,
+                            199.64819632678896
+                          ]
+                        },
+                        {
+                          "p": [
+                            177.78277507299987,
+                            199.64819632678896
+                          ]
+                        },
+                        {
+                          "p": [
+                            181.75536003545756,
+                            137.66666139487057
+                          ]
+                        },
+                        {
+                          "p": [
+                            145.66026102381858,
+                            199.64819632678896
+                          ]
+                        },
+                        {
+                          "p": [
+                            126.1335344244743,
+                            199.64819632678896
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              },
+              "attrs": {
+                "classes": [
+                  "navy"
+                ]
+              }
+            },
+            {
+              "id": 18,
+              "locked": true,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.07058824,
+                        "g": 0.05490196,
+                        "b": 0.21176471
+                      }
+                    }
+                  },
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "none"
+                    },
+                    "width": 1.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            253.85874761368893,
+                            124.67835648616179
+                          ],
+                          "in": [
+                            256.23222407543483,
+                            128.02147395943456
+                          ],
+                          "out": [
+                            251.48527115194292,
+                            121.33523901288906
+                          ],
+                          "kind": "Smooth"
+                        },
+                        {
+                          "p": [
+                            257.7293084937361,
+                            112.82607609244423
+                          ],
+                          "in": [
+                            253.21818028464833,
+                            116.02879233134021
+                          ],
+                          "out": [
+                            262.24043670282356,
+                            109.6233598535483
+                          ],
+                          "kind": "Smooth"
+                        },
+                        {
+                          "p": [
+                            270.1949879696639,
+                            113.08029501559908
+                          ],
+                          "in": [
+                            267.8215115079174,
+                            109.73717754232635
+                          ],
+                          "out": [
+                            272.56846443140967,
+                            116.42341248887182
+                          ],
+                          "kind": "Smooth"
+                        },
+                        {
+                          "p": [
+                            266.3244270896165,
+                            124.9325754093166
+                          ],
+                          "in": [
+                            270.8355552987041,
+                            121.72985917042068
+                          ],
+                          "out": [
+                            261.8132988805288,
+                            128.1352916482126
+                          ],
+                          "kind": "Smooth"
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                },
+                "live": {
+                  "shape": "ellipse",
+                  "w": 18.410989017113025,
+                  "h": 15.49369904245657,
+                  "pie": [
+                    0.0,
+                    360.0
+                  ],
+                  "xf": [
+                    0.8873092228119932,
+                    -0.6299532013072349,
+                    0.5547492933951873,
+                    0.7813821143483931,
+                    249.56118831574867,
+                    118.62510682772565
+                  ]
+                }
+              },
+              "bbox_angle": 35.373191405684224
+            },
+            {
+              "id": 13,
+              "locked": true,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.07058824,
+                        "g": 0.05490196,
+                        "b": 0.21176471
+                      }
+                    }
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            247.06589090976343,
+                            138.979191076207
+                          ]
+                        },
+                        {
+                          "p": [
+                            263.37719523656824,
+                            138.979191076207
+                          ]
+                        },
+                        {
+                          "p": [
+                            244.4485403224665,
+                            199.64819632678893
+                          ]
+                        },
+                        {
+                          "p": [
+                            227.9076724520628,
+                            199.64819632678893
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              },
+              "attrs": {
+                "classes": [
+                  "navy"
+                ]
+              }
+            },
+            {
+              "id": 10,
+              "locked": true,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 1.0,
+                        "g": 0.72156864,
+                        "b": 0.0
+                      }
+                    }
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            282.15739695939783,
+                            135.42335185814852
+                          ],
+                          "in": [
+                            292.024820465578,
+                            128.7938872060022
+                          ]
+                        },
+                        {
+                          "p": [
+                            286.19639241388654,
+                            118.87932575088047
+                          ],
+                          "out": [
+                            296.19639241388654,
+                            113.87932575088047
+                          ]
+                        },
+                        {
+                          "p": [
+                            312.64819982393084,
+                            111.84848723856807
+                          ],
+                          "in": [
+                            304.49571049044783,
+                            111.36635166745478
+                          ],
+                          "out": [
+                            331.97428982103565,
+                            112.9914259235501
+                          ],
+                          "kind": "Smooth"
+                        },
+                        {
+                          "p": [
+                            332.6606159450719,
+                            133.6700747402002
+                          ],
+                          "in": [
+                            334.05975137822503,
+                            124.45373048115746
+                          ],
+                          "out": [
+                            330.85631196864176,
+                            145.55533345119198
+                          ],
+                          "kind": "Smooth"
+                        },
+                        {
+                          "p": [
+                            307.0840255402179,
+                            165.99300396423246
+                          ],
+                          "in": [
+                            325.1047298889308,
+                            152.04900984783282
+                          ]
+                        },
+                        {
+                          "p": [
+                            281.76712822863567,
+                            185.59909512151665
+                          ]
+                        },
+                        {
+                          "p": [
+                            316.48594947152156,
+                            185.2957237060467
+                          ]
+                        },
+                        {
+                          "p": [
+                            310.94853846558135,
+                            200.99300396423246
+                          ]
+                        },
+                        {
+                          "p": [
+                            257.0840255402179,
+                            200.99300396423246
+                          ]
+                        },
+                        {
+                          "p": [
+                            262.02686779167635,
+                            185.59909512151665
+                          ],
+                          "in": [
+                            259.5528012430997,
+                            190.21216980328788
+                          ],
+                          "out": [
+                            265.31731035451395,
+                            179.46382875724638
+                          ],
+                          "kind": "Smooth"
+                        },
+                        {
+                          "p": [
+                            296.9996537018132,
+                            155.9978813457221
+                          ],
+                          "in": [
+                            276.623781904322,
+                            169.31369370149798
+                          ],
+                          "out": [
+                            311.6421786917113,
+                            145.42761430538658
+                          ]
+                        },
+                        {
+                          "p": [
+                            313.5042676167131,
+                            131.75082903766386
+                          ],
+                          "in": [
+                            314.924165248529,
+                            138.97919107620703
+                          ],
+                          "out": [
+                            312.77171522394497,
+                            128.0215785702502
+                          ],
+                          "kind": "Smooth"
+                        },
+                        {
+                          "p": [
+                            304.0739468326143,
+                            126.20816735487834
+                          ],
+                          "in": [
+                            308.88231911698085,
+                            126.20816735487834
+                          ],
+                          "out": [
+                            295.7249404087974,
+                            126.20816735487834
+                          ],
+                          "kind": "Smooth"
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              },
+              "attrs": {
+                "classes": [
+                  "yellow"
+                ]
+              }
+            },
+            {
+              "id": 11,
+              "locked": true,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.07058824,
+                        "g": 0.05490196,
+                        "b": 0.21176471
+                      }
+                    }
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            379.3142744164353,
+                            114.09440183387353
+                          ]
+                        },
+                        {
+                          "p": [
+                            398.1346030872882,
+                            114.09440183387353
+                          ]
+                        },
+                        {
+                          "p": [
+                            390.74538501442044,
+                            180.74072855867774
+                          ]
+                        },
+                        {
+                          "p": [
+                            429.0558229240195,
+                            114.09440183387353
+                          ]
+                        },
+                        {
+                          "p": [
+                            448.1423758992182,
+                            114.09440183387353
+                          ]
+                        },
+                        {
+                          "p": [
+                            442.33259525709923,
+                            179.9841283820031
+                          ]
+                        },
+                        {
+                          "p": [
+                            477.05958375256023,
+                            114.09440183387353
+                          ]
+                        },
+                        {
+                          "p": [
+                            493.6814538637309,
+                            114.09440183387353
+                          ]
+                        },
+                        {
+                          "p": [
+                            444.82179509241524,
+                            199.64819632678896
+                          ]
+                        },
+                        {
+                          "p": [
+                            425.82179509241524,
+                            199.64819632678896
+                          ]
+                        },
+                        {
+                          "p": [
+                            429.79438005487293,
+                            137.66666139487057
+                          ]
+                        },
+                        {
+                          "p": [
+                            393.69928104323395,
+                            199.64819632678896
+                          ]
+                        },
+                        {
+                          "p": [
+                            374.1725544438897,
+                            199.64819632678896
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              },
+              "attrs": {
+                "classes": [
+                  "navy"
+                ]
+              }
+            },
+            {
+              "id": 20,
+              "locked": true,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.07058824,
+                        "g": 0.05490196,
+                        "b": 0.21176471
+                      }
+                    }
+                  },
+                  {
+                    "kind": "stroke",
+                    "paint": {
+                      "type": "none"
+                    },
+                    "width": 1.0
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            501.69546755369004,
+                            124.67835648616179
+                          ],
+                          "in": [
+                            504.06894401543593,
+                            128.02147395943456
+                          ],
+                          "out": [
+                            499.321991091944,
+                            121.33523901288906
+                          ],
+                          "kind": "Smooth"
+                        },
+                        {
+                          "p": [
+                            505.5660284337372,
+                            112.82607609244423
+                          ],
+                          "in": [
+                            501.05490022464943,
+                            116.02879233134021
+                          ],
+                          "out": [
+                            510.07715664282466,
+                            109.6233598535483
+                          ],
+                          "kind": "Smooth"
+                        },
+                        {
+                          "p": [
+                            518.031707909665,
+                            113.08029501559908
+                          ],
+                          "in": [
+                            515.6582314479185,
+                            109.73717754232635
+                          ],
+                          "out": [
+                            520.4051843714108,
+                            116.42341248887182
+                          ],
+                          "kind": "Smooth"
+                        },
+                        {
+                          "p": [
+                            514.1611470296176,
+                            124.9325754093166
+                          ],
+                          "in": [
+                            518.6722752387052,
+                            121.72985917042068
+                          ],
+                          "out": [
+                            509.6500188205299,
+                            128.1352916482126
+                          ],
+                          "kind": "Smooth"
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                },
+                "live": {
+                  "shape": "ellipse",
+                  "w": 18.410989017113025,
+                  "h": 15.49369904245657,
+                  "pie": [
+                    0.0,
+                    360.0
+                  ],
+                  "xf": [
+                    0.8873092228119932,
+                    -0.6299532013072349,
+                    0.5547492933951873,
+                    0.7813821143483931,
+                    497.39790825574977,
+                    118.62510682772565
+                  ]
+                }
+              },
+              "bbox_angle": 35.373191405684224
+            },
+            {
+              "id": 19,
+              "locked": true,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.07058824,
+                        "g": 0.05490196,
+                        "b": 0.21176471
+                      }
+                    }
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            494.4855329906892,
+                            138.97919107620703
+                          ]
+                        },
+                        {
+                          "p": [
+                            510.796837317494,
+                            138.97919107620703
+                          ]
+                        },
+                        {
+                          "p": [
+                            491.86818240339227,
+                            199.64819632678896
+                          ]
+                        },
+                        {
+                          "p": [
+                            475.32731453298857,
+                            199.64819632678896
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              },
+              "attrs": {
+                "classes": [
+                  "navy"
+                ]
+              }
+            },
+            {
+              "id": 14,
+              "locked": true,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.07058824,
+                        "g": 0.05490196,
+                        "b": 0.21176471
+                      }
+                    }
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            536.12196374105,
+                            109.5
+                          ]
+                        },
+                        {
+                          "p": [
+                            551.5101808968996,
+                            109.5
+                          ]
+                        },
+                        {
+                          "p": [
+                            524.2190227347921,
+                            199.64819632678896
+                          ]
+                        },
+                        {
+                          "p": [
+                            507.07136163674994,
+                            199.64819632678896
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              },
+              "attrs": {
+                "classes": [
+                  "navy"
+                ]
+              }
+            },
+            {
+              "id": 15,
+              "locked": true,
+              "appearance": {
+                "items": [
+                  {
+                    "kind": "fill",
+                    "paint": {
+                      "type": "solid",
+                      "color": {
+                        "model": "rgb",
+                        "r": 0.9098039,
+                        "g": 0.3647059,
+                        "b": 0.101960786
+                      }
+                    }
+                  }
+                ]
+              },
+              "kind": {
+                "type": "path",
+                "path": {
+                  "subpaths": [
+                    {
+                      "anchors": [
+                        {
+                          "p": [
+                            567.1292550488118,
+                            109.5
+                          ]
+                        },
+                        {
+                          "p": [
+                            583.8713214479894,
+                            109.5
+                          ]
+                        },
+                        {
+                          "p": [
+                            556.1939062723818,
+                            199.64819632678896
+                          ]
+                        },
+                        {
+                          "p": [
+                            538.7058058166101,
+                            199.64819632678896
+                          ]
+                        }
+                      ],
+                      "closed": true
+                    }
+                  ]
+                }
+              },
+              "attrs": {
+                "classes": [
+                  "orange"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "swatches": [
+      {
+        "name": "[None]",
+        "paint": {
+          "type": "none"
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "White",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Black",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.0,
+            "g": 0.0,
+            "b": 0.0
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Red",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.92941177,
+            "g": 0.10980392,
+            "b": 0.14117648
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Orange Red",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.94509804,
+            "g": 0.3529412,
+            "b": 0.14117648
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Orange",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.96862745,
+            "g": 0.5764706,
+            "b": 0.11764706
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Amber",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.9843137,
+            "g": 0.6901961,
+            "b": 0.23137255
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Yellow",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.9882353,
+            "g": 0.93333334,
+            "b": 0.12941177
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Yellow Green",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.8509804,
+            "g": 0.8784314,
+            "b": 0.12941177
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Lime",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.54901963,
+            "g": 0.7764706,
+            "b": 0.24705882
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Green",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.22352941,
+            "g": 0.70980394,
+            "b": 0.2901961
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Emerald",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.0,
+            "g": 0.57254905,
+            "b": 0.27058825
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Teal",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.0,
+            "g": 0.40784314,
+            "b": 0.21568628
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Aqua",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.13333334,
+            "g": 0.70980394,
+            "b": 0.4509804
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Cyan Green",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.0,
+            "g": 0.6627451,
+            "b": 0.6156863
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Cyan",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.16078432,
+            "g": 0.67058825,
+            "b": 0.8862745
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Azure",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.0,
+            "g": 0.44313726,
+            "b": 0.7372549
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Blue",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.18039216,
+            "g": 0.19215687,
+            "b": 0.57254905
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Indigo",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.105882354,
+            "g": 0.078431375,
+            "b": 0.39215687
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Violet",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.4,
+            "g": 0.1764706,
+            "b": 0.5686275
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Purple",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.5764706,
+            "g": 0.15294118,
+            "b": 0.56078434
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Magenta",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.61960787,
+            "g": 0.0,
+            "b": 0.3647059
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Rose",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.83137256,
+            "g": 0.078431375,
+            "b": 0.3529412
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Pink",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.92941177,
+            "g": 0.11764706,
+            "b": 0.4745098
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Brown",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.78039217,
+            "g": 0.69803923,
+            "b": 0.6
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Tan",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.6,
+            "g": 0.5254902,
+            "b": 0.45882353
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Coffee",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.4509804,
+            "g": 0.3882353,
+            "b": 0.34117648
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Chocolate",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.3254902,
+            "g": 0.2784314,
+            "b": 0.25490198
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Sand",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.7764706,
+            "g": 0.6117647,
+            "b": 0.42745098
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Copper",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.6509804,
+            "g": 0.4862745,
+            "b": 0.32156864
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Rust",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.54901963,
+            "g": 0.38431373,
+            "b": 0.22352941
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Walnut",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.45882353,
+            "g": 0.29803923,
+            "b": 0.14117648
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Espresso",
+        "paint": {
+          "type": "solid",
+          "color": {
+            "model": "rgb",
+            "r": 0.3764706,
+            "g": 0.21960784,
+            "b": 0.07450981
+          }
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "White, Black",
+        "paint": {
+          "type": "gradient",
+          "gradient": {
+            "kind": "Linear",
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              },
+              {
+                "offset": 1.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              }
+            ]
+          },
+          "angle": 0.0
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Radial White, Black",
+        "paint": {
+          "type": "gradient",
+          "gradient": {
+            "kind": "Radial",
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              },
+              {
+                "offset": 1.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              }
+            ]
+          },
+          "angle": 0.0
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Sunset",
+        "paint": {
+          "type": "gradient",
+          "gradient": {
+            "kind": "Linear",
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.9843137,
+                  "g": 0.6901961,
+                  "b": 0.23137255
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              },
+              {
+                "offset": 1.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.83137256,
+                  "g": 0.078431375,
+                  "b": 0.3529412
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              }
+            ]
+          },
+          "angle": 0.0
+        },
+        "global": false,
+        "spot": false
+      },
+      {
+        "name": "Ocean",
+        "paint": {
+          "type": "gradient",
+          "gradient": {
+            "kind": "Linear",
+            "stops": [
+              {
+                "offset": 0.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.16078432,
+                  "g": 0.67058825,
+                  "b": 0.8862745
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              },
+              {
+                "offset": 1.0,
+                "color": {
+                  "model": "rgb",
+                  "r": 0.18039216,
+                  "g": 0.19215687,
+                  "b": 0.57254905
+                },
+                "opacity": 1.0,
+                "midpoint": 0.5
+              }
+            ]
+          },
+          "angle": 0.0
+        },
+        "global": false,
+        "spot": false
+      }
+    ],
+    "swatch_groups": [
+      {
+        "name": "Grays",
+        "swatches": [
+          {
+            "name": "K=90",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.9
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=80",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.8
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=70",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.7
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=60",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.6
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=50",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.5
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=40",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.4
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=30",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.3
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=20",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.2
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "K=10",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "gray",
+                "k": 0.1
+              }
+            },
+            "global": false,
+            "spot": false
+          }
+        ]
+      },
+      {
+        "name": "Brights",
+        "swatches": [
+          {
+            "name": "Bright Red",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "rgb",
+                "r": 1.0,
+                "g": 0.11372549,
+                "b": 0.14509805
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "Bright Yellow",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "rgb",
+                "r": 1.0,
+                "g": 0.9019608,
+                "b": 0.0
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "Bright Green",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "rgb",
+                "r": 0.0,
+                "g": 0.9019608,
+                "b": 0.4627451
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "Bright Blue",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "rgb",
+                "r": 0.16078432,
+                "g": 0.4745098,
+                "b": 1.0
+              }
+            },
+            "global": false,
+            "spot": false
+          },
+          {
+            "name": "Bright Violet",
+            "paint": {
+              "type": "solid",
+              "color": {
+                "model": "rgb",
+                "r": 0.8352941,
+                "g": 0.0,
+                "b": 0.9764706
+              }
+            },
+            "global": false,
+            "spot": false
+          }
+        ]
+      }
+    ],
+    "graphic_styles": [
+      {
+        "name": "Default Graphic Style",
+        "appearance": {
+          "items": [
+            {
+              "kind": "fill",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 1.0,
+                  "g": 1.0,
+                  "b": 1.0
+                }
+              }
+            },
+            {
+              "kind": "stroke",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                }
+              },
+              "width": 1.0
+            }
+          ]
+        },
+        "id": 1,
+        "unit_box": true
+      },
+      {
+        "name": "Black Outline",
+        "appearance": {
+          "items": [
+            {
+              "kind": "fill",
+              "paint": {
+                "type": "none"
+              }
+            },
+            {
+              "kind": "stroke",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                }
+              },
+              "width": 1.0
+            }
+          ]
+        },
+        "id": 2,
+        "unit_box": true
+      },
+      {
+        "name": "Heavy Ink",
+        "appearance": {
+          "items": [
+            {
+              "kind": "fill",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.105882354,
+                  "g": 0.078431375,
+                  "b": 0.39215687
+                }
+              }
+            },
+            {
+              "kind": "stroke",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0
+                }
+              },
+              "width": 4.0
+            }
+          ]
+        },
+        "id": 3,
+        "unit_box": true
+      },
+      {
+        "name": "Sunshine",
+        "appearance": {
+          "items": [
+            {
+              "kind": "fill",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.9843137,
+                  "g": 0.6901961,
+                  "b": 0.23137255
+                }
+              }
+            },
+            {
+              "kind": "stroke",
+              "paint": {
+                "type": "solid",
+                "color": {
+                  "model": "rgb",
+                  "r": 0.94509804,
+                  "g": 0.3529412,
+                  "b": 0.14117648
+                }
+              },
+              "width": 2.0
+            }
+          ]
+        },
+        "id": 4,
+        "unit_box": true
+      }
+    ],
+    "symbols": [],
+    "guides": [],
+    "grid": {
+      "spacing": 72.0,
+      "subdivisions": 8
+    },
+    "raster_effects_ppi": 72.0,
+    "images": {},
+    "next_id": 23,
+    "metadata": {
+      "author": "",
+      "authorTitle": "",
+      "description": "",
+      "keywords": [],
+      "rating": 0,
+      "copyrightStatus": "unknown",
+      "copyrightNotice": "",
+      "copyrightUrl": "",
+      "created": 1797394867,
+      "modified": 1797398647
+    },
+    "last_view": {
+      "name": "",
+      "center": {
+        "x": 55.809416125080936,
+        "y": 122.73246469450379
+      },
+      "zoom": 2.165383905491438,
+      "rotation": 0.0
+    },
+    "layers_open": [
+      22
+    ]
+  },
+  "images": {
+    "imgce10d4600929119b": {
+      "mime": "image/png",
+      "blob": [
+        0,
+        15424
+      ],
+      "proxy": true
+    }
+  }
+}
+ VCBLOBS âPNG
+
+   IHDR      U   ¶F:ñ  <IDATxÌ¿†$Yñ∆ÒˇwÓç»ÃßrKcÆm€∂m€∂m€∂miåûñJØû23"Ó˘v∑jz¶á;k’/∏Í™´˛ø¢ÚåÌX [ò`L¿>bıó¯∑∫Î]¿&∞a\ÄAÊXﬁC∑ö´Æ˙ﬂÒÑÌ¿&2¿kc	Ï k‡Vƒü ∫[o∞õ¸+‹ıÆë·r¿+œÅ=Ã”Ä?¸-px√› UW˝/Å¯?¿ø∫“I‡-Å˜^≥	W¨œ ˝2Ω‡ø”\ö¯‹˘ÆËÅáo	º`Ï&ÿ˛¯~‡'n¯¡[ÕUW˝œGÂˇÜ¿ª<®àZÄ\æÿøvÏ…zÉKÊ∏Û]∞º¿´◊ ¡≥(¿ßÄWÆzÃ˜ó∏Í™ˇ˘ˇçémΩ,Ä¿Ä@aIÏÓ˝ˇˇ ÄgÄ˜}0‚& xÒ|ú%Õ†]Ω¡.t◊ª=P≈<‘~¿;◊ @Êú¿„ÄœA¸‹?xÎö´Æ˙üÒﬂ‡¯ˆÀbªÌ ß; #]êt^Ë1]∏Ùßº ˛’ù n>Ù¿iƒ3âÃ˛¯X–üÈv‡Ów}∆8ÖÙ∫òè6º,–ÒB»<Ä‡'ê>]¥ÎÈ\u’ˇ`T˛é!^Û†óNñtá–ü!~¯Îì«^qˇ¬•?Âπ˘Ww‹|Ó¿)ƒ3âÅÄáèD˛+`∏˚]xz¯ùÄ∑/Ñ ò˚uHèn0‹
+$ˇÇÁü
+†
+`ê'O=î´Æ˙ODÂøÿÒÌó›≤˝.HÔ#≈c%m @z)‡5Ä◊æ¯πì«^qÔ¬•?Â~˛µm7c>ÙÓà”Ä@<õxNÊ9à-‡ZLΩÎ]4ÇOΩ¯›Ä◊¬ú0à@<ÒLp8	êº Œ?†Æ<ÿˆÅßèªp˛i˜Ì‰©ár’Uˇ	®¸:æ˝≤3‡m•¯xIë"x&sYN ØÖ ¸k€<¯§˜N ‚_$ƒFÆ¢ÄmÛÓà∑ Ãy!ƒãƒ‚ªp˛©õ¿£ÄW^Ù¿i†‡^‡OÅ˛ Xs’UˇÒ®¸9±˝r^È√Bz(x$*Ê%Ä˜Ñ¯+‡˛’Ì¿z‚√ÄwNÇƒ≥àÁKÊ˘…UôùˇÖçWËUA«Ä 0œü `^ ª¿†Ò .<50õ¿#Å∑^x(pË Òl◊è ^¯åÁüˆk'O=4πÍ™ˇXT˛úÿy9˙0)^R ÊŸ Ò Ûöà◊¸ÉØ:˝É∞~(¿ª ß Ò¸0/òa:®ı‡ÔÊo–ˆÀ€Ç*<ìy~Ñx    x=|‡Áü"†ù¡º∆¿kf@¸	ÿ ^¯‡©Œ?Ì)'O=î´Æ˙DÂ?Ÿâùóì–i‡]•x}¡Ñƒ3œA8Q‘ﬁl=ƒﬂ"ﬁxw–1Ñ∞ ÅàÁ û/71^,=a÷ØûﬁΩç `û?!^0Òú¥¸çN^waˆŸﬂ∑i∏x%·7Ω:p-–Òƒ¿Ào|∞‰™´˛„P˘OtrÁÂ¿ÎÉﬁIp
+   HÄ°9} 7ûjü
+zC‡8˜/"êÉXﬂ’qÙƒûÒûì¬<ìxB¸+≈=∫ˆ¶gÙÛUè^	x‡ÂåN	*ˇ6=∫¿èO„™´˛„P˘œ†ﬁC“#Aa Ò¸âgÊ∫„Kﬁ„ı/›tÛµÌ:`‚Ÿƒ‚_“GOÌY=•£]
+ú<õ∏LÄπBº( #ÿÿ x»c∆˙&Ô˛j⁄ÿz‡e@'Ä"ûÒ"p=p-4Æ∫Í?ïˇT:º≥ƒ´ÅzàÁO<ãÅìõ#Ô˙Z{º˝kÆ bñÖÁ ^$ÜÒR·‡q3÷œË`)lÆœC àL<êjÖÎn!^ˆµ¢æÿ+=$ÆΩÂF–1£
+H<õÒoRÅé´Æ˙èEÂ?……ùW∫¿ªÇ∂œüx[≥Åwzıãº«rÕIÉ ƒƒ$.sÎ{*ﬂ3›SÒ(./Äx·õÀ‹uƒı7S^˙’(è}%8}ì‘œ∂• ÒÇà•C`è´Æ˙èEÂ?¡…ùWX‡”%]'Ñ≈Û'ûIÄ9π9NØqë}À}Æ?ï ƒe/ê √tX8|JœÍâ=> [ ^ Ò¬	 P‡ÕMt„CË^ˆµ®/˛J∞s
+Ñ ƒ3â˚	cÒo–Ä?nÂ™´˛cQ˘vrÁ_º∑§« X<‚9lœFﬁÙÂvyè7ÿÁ⁄S ûE‚ê0ÓW◊±~jka‚/å V¿∆&q”C®/˘*îGΩ,:u‘   ê @¸ùˇ∞œUW˝«¢ÚLxºV@èƒÛ%ûI îhºÓK^‚}ﬂdüá›82  @ÄxN 71û/>n∆ÍFÒ¸âÖ%ê|]˜ ‚±/K}Ï+QÆª∫9 WÒl‚Ÿƒø—˛Y‡èNûzX„™´˛cQ˘trÁ¬bíﬁxHºBÄ…À=xèèxÎK<ˆ!% ƒƒ≥ô+9´;*À'ˆå˜‘Ñy&Ò ‚Ö±  w3‚¶áR_¸âáø$q›Éa±	ó! 6Wà'|'pâ´Æ˙èGÂ?÷qIoº
+®G<‚ôLê<˙∫C>Ú≠.Òõ(aûMÄ∏L  m]X>µ„Ë	=yIê`ûI<ÄxA .s8yÜÚ≤ØI˜ØL\wÃ6AÅœ"¿ ¿ Ò‡>‡{AÚ‘CÕUW˝«£Ú‡‰Œ+ T‡ÂÄ7ù‡ÖL`r˙ê|”º∆KØ)0Äxò+Ì®p¯§éÂz|`0œèxÅ P‡≠cƒc_é˛Â_=ËQ0€WàÁ$0ÄyN‚?¿!≥¿œ KÆ∫Í?ïˇníxg‡±ÒH@¿'éxØ7∏»õæ⁄öÕÖÉƒ≥¿ Ä  a⁄+Ï˝›åı”+ÇÁ!ûI</aqô¢‡≠Ù†G—Ω¬ÎRı2∞ÿFà+‚2 `cÆ˜ˇF‡ÅÔn;yÍ°Ê™´˛sP˘è1ﬁ»ÊM$ıº œîúÿx˚Wøƒ€æÊí„õ Ê
+Ò,0W 'åÁ˚;c∏ΩB Êƒ3âÁ!qÖbÉx–£Ë^ÍU©è}ytÏà¬≥H ‚2É0Ê~‚?POæ¯´ìß⁄∏Í™ˇ<T˛C¯·†wñt‚˘œdÊu‡µ^¸Ô¯⁄á\s“à˚âgœ&Å¡ìXﬂW9¸˚é·ŒäRa@ ‚˘\{‚Ãıî{EÍÀøqÕÕP;@Ä@<ÄåπBÄˇ	Œ?¸*∞‰™´˛sQ˘w:πÛÚ=6/ûqôπÒí7^op¿CnH$ûI<ãx6qô[∞∫≥„q”ΩÅRÒ$ûK Äˆ1‚—/C˜“ØN<¯±hÎH Ä@ ‚9ÄˇAƒs1ø¸ p·‰©ár’Uˇ…®¸;+Ùé†-œC  íÎèÒ¡o±«+<z¢ûóx6	n¡Ú€ì@\&ûI<?ñ¿‡Z—•{ï7§ºÿÀ€ß°v XB‹O< !˛CàÁ'Å?æ∏ı‰©áö´Æ˙œGÂﬂË‰ŒÀc{G~íÅ$˛ß∂>ÏÕ/ÒÜØ8“w  ƒ≥âÀr
+éû“s¯◊3|»3	Û/ê0@|Ï4Âï^ó˛^ùºJ ƒ˝ ÛL‚?Ÿ¸Èàø9yÚ°…UW˝◊†Úod\AØz=P«Û#.∞—èºı+^‚≠^}…¨Kœ$.œ& ëÎ¬·S:é˛¶«G<ì0Äx q? ê∆6ÒêG”ΩÚS˝2®_ ¬ƒ≥Äy&aÆˇÅƒsõÄøæ¯ìì'ö\u’*ˇ'w^√ƒõ#›å/ÄÄ.&^Òa{º„kpÊDœó D[éû“±¸á	  ûM †vpÊFÍKæ2ıe^É∏ˆAP:Æ‚
+# ÄπB àˇƒ˝‡[Åﬂ÷\u’-*ˇFΩ‡AØ-ÿ‡˘óIÊ·◊ÚŒØsâ«>x¢ Å‚Ÿ ⁄QpÙ§é£'Ùp(Æœ$»óÕ∑à«æ,ıe_ãxËã°Õc†¿˜@6F\! ƒÒ@	<¯‡gÄ˝ì' UW˝£ÚØtrÁÂ1\zIE
+ûõ@Ä1ß6óº’+_‚µ^z`13 @\a@ .kÀ‡Ë…=À'Ùp(l a ÒL‚Å,ÅøÜxÂ◊ß{˘◊F'ØÉ“ÄÑ∏ü ∞A  ‚øÃ3ÄØ~8{Ú‰CÕUW˝◊£ÚØWÖ^ÒÍH<7ÅjLº“#ˆxÀW[rr« ûI  Ä∏,◊ÖÂSzñèÔÒ°∞ƒe‚ôÄ$ (∫ÂtØ˛fƒãΩ"ZlÉÄ%Ä∏Ã∆<õˇ)òÁf`¯j‡ÄK'O>‘\u’*ˇ
+'w^IƒõIz8 ûá0B2øÊê}ÛCv£â‡ôƒsóyﬂ≥¸˚ØÑ àg ê@€'àóy5˙W{StÕÕ`,! ƒ	 Ò_B‹oû|=ù'O>tÕUW˝˜¢ÚØ†Ωh∆sÄdª_ÛØª«À<z"¬<$ <Àßˆ˝mk@ ‚2ÒL‚
+ÅÄÆG7>î˙äØOyÈWG['∏B@BÃs0B¸0t¸	ç¿/kÆ∫ÍøïùF¿Éxn∂ô≈ƒk<˙o˘jK∫.πBÄ @Äá`ukœ—ﬂŒ`-Ä∏Ã  ûmPÛr‘W{c C^˙ . ` å ‚øî1àﬂæ¯]‡‰…ár’UˇP˘WêtìÒJÙº íy5áºÛkpÕI‚9»Ä@‡Q¨ÓË8¸áûv å∏L\fƒe ÿ<FyŸ◊†{µ7%ÆΩJ«e‚ôƒe6 ‚~‚?ç Û¸\~¯N‡OÅ£ì' UW˝AÂEtÍÿ+V‡µÖ≈sÄÄdgæ‚-^iüW|ÒëÊ9»Ä@@É·û ·ﬂ˜Låx # ,Å
+q˙z +ø!ÂÂ^ù∏Äx6ÅÒ ‚ﬂM¸Àƒ≥ÁÄoæx0ú<˘PÆ∫Í*/ÇS«^‡:‡mÄà¬Ü…´<ÚÄ∑|’%'∂ .œdh0\Ëÿˇª„Ÿ@	ñxÅπ¬îéx–#©Ø˚∂ƒ#_Õ6A¬\!`Æˇ•ÄÅ¯{‡ÎÅüv1>yÍ°\u’ˇ0T^4º*RàÁK27ú\ÒñØr»√onD àÁ ¿0ÌW˛Ægº;K<ê  ‘/(èy9ÍÎø∫˘ F à+l#û…¸«/úπﬂ‹¸¿´ìß UW˝EÂE`8&xM‡8œM`õEyïGÏÛ /6–wÊŸ⁄™p¯ÎgTîÅ≈≥	å∏B∞yåxâW¶{Ω∑ÜÎ   ¿\f@ àÁ ¿¸ÎâÁœ<∑∑¿O ?<Nûz(W]ı?ï¡©cØH‡=œÕ ô[NÚfØx¿ßœfÄ@‡1X>e∆Í…öÑF\&0¿ùºñÚ
+ØKyï7ÄS7 ƒ˝Ä s? ûE¸€àÁeÆê@Ä<wø¸'¿•ìßö\u’ø¡ŒÏÂ  ¬Ñ˜W¡s◊ª?!!ÛlÚıﬂ˜t^*ˇ≤x‡A@ÄxÛ:Ú∫/y¿+æÿD≠<ÅÄ&V∑ı=ÆÉ5H  ÅP†”7P_˝M)/ˇ⁄hÁ$ @<õ FÄ œÀ ûó0 ûE\aûó "ª†ø¿¸+¿≠¿tÚ‘C¯Ø∞3{9=®0¨Åq˝ÁÊ™ˇvf/@Ù@+`⁄[ˇœmgˆr∂Å@òg€ûøúÅp~ı#p˜{<∏NÅÁÄ |˜{<ƒ¿E`Ô˙Ô{:œÖ øÏ2¿qûá sÛ©#ﬁÏïVú<fûÉ )∆Ûï£'t‰æÑπ¬ p˙ÍkΩ%ıÂ^∂éƒs3  Ñx Ãs0Ä Él@Äê∏B<õ Û €Üï–Sç¯Y√„˚ßN=ƒ¸ÿôΩº¿s–£ÄW$¯I¿/oœ^ÓŒ˝ı_ò•¸’ a«Ïq’øŒŒÏÂl/ºp=∞˛¯%`èÿôΩ¿x#‡ í¿Êä?æ8À3›ÛíÒÉ@Ô+x0∂—
+¯f‡wÛú®º'èΩ¢º8b∆e òéë∑xÖKº‘#&B LáÖ√'ÃÔdÅxK@Çko¶√w§º‰´¬lì+ƒe,¿ ÒôÀZ3.\bµP,∞πÃPJ·ƒâmÊã à+Ã%x∫uúÚó˛ÏOˇ˛˜ø„[~˙÷?˚ì'ÌÏØNíú<6{9û©Å√KÎø0ˇÇc≥óp8`W0–Ä{˜÷1ÌÃ^N¿u¿ªÔ<òôÀéÄó>ÿ„ØÌ ñMÊ¿Ëp
+8l3`ÏÓmø∂sü‡<∞2ﬁ`èˇ(;≥óòßAWò+L¿˘ΩıüØyõΩ<@ú ÊÄx6sEŒ^Zˇ˘ö¡±ŸÀ∏ò‚ô¨Á/≠ˇºÌÃ^.Äá º-pPóÄœ⁄ôΩ‹∑Ô≠ˇb‰9ﬁx ¿ ,84<xNUr¿€#
+ a Ÿè÷Ê˘¢Ú¬u¿ã$Ó'ûÕ<ÏöﬁÍUó,Ê$@ »U∞|rœ˙÷ä&@\f qE\s3˝€ºÂQ/µƒ3	Ãø⁄Ÿs¯Êo¸q˛ˆ/üBD Å-.ìŸòœ¯Ëèg^ÊÂEH\f@ @ó¿O√¸Óî˘”Ô¸∂ürÙó˛ƒ˜Ü¯X	a@ÄÅ]Ã∑ ~y!éÕ^‡$a¿kƒ≥5‡ØÄœ€ôΩ¸%áÇ>8 ÊÊ¿∑ ˇ¿sÒØÌ®¿1¨ÄGÅ_xI‡‡„–”¿+‡“SÄﬂ~¯õ¸µùeº¡ˇA<¯4‡FûóÅ{Åœœã¶^x?‡!Ä∏BÄgÅœ˛û¡±ŸÀ‹|0Æ0 ÆÅü3|˚ŒÏÂéÄ[Äœ ﬁXúŒ o¸pœÈ!¿+ïg2óŸÊ>‡Øêx¶{ﬂÛAéØ ‹ û”à¯‡2ÊyQyN{EÄc¿cÅc  hV&ﬁeyMôÀƒ3Z0‹’≥zJá◊ Ñy&Åé◊?àÓﬁâÚËóá“qôx&Òlƒã¬¿ÓÓ!ˇ∑œ‡o˛˙Vl 	0R∞±9c'ûKbV¿›¿ﬂ˙?º∆+~»˙ÓªŒ~îwïtÛl‚~w?ÇyQT‡UÄwmœÈ#¿PÄWﬁ8àÁï@„π¯W∑æÙ“¿´Ø<
+tòÛ|,ÄòáZº™‡çÄØ~XÒÁÍ¿Õ<ˇ 0/Çc≥ópé¿€;<O z^4s‡MÅ∑éÛ O˛^∞4Ù¿õo,x˛ê<ß
+º2pó	0Ä<	¯˚É’ü7û≈∫x)`éx6Éa¯#`˜∫ÔªïÁÉ &‡Z‡—¿ ¬‹xb≈kΩÙöyoûáƒtX8zbG€âgì0¬
+∏˛¡‘◊y+Íãø"D«s òg/2√jµfµ»4sôíYú:µÉ¿ÏÅû¸¯@	‹ÜŸ7¥{Ó>ˇ≤Rºp‚˘Y#Ä‰Ö86{9◊o
+<û”¸´{Îøh;≥óﬂΩp3 »H‡ÔÄ≥<Ø-‡CÄ7≈<ÿ*/2≥çÙ*¿G˜ÊØÌ¸iº¡^ÚÔ'`ò‚yÿ5Ú¢©¿´o
+Ï ‚˘;ñ¸éÕ^^¿√Å∑v ÒúV¿œ˛Ù“˙œΩ3{π„¿+ «x˛¯S‡œix-`Œ	0K‡oÅªxÍÄGèDHÄy¿¿ÛGÂ+¿-¿√  ¶/#ØÚËuK#¬<	ßX>e∆pw $.ì0`◊›B}ù∑¢{…WÖŸ&œI\f˛’≥Z≠«Ê
+cÄ9yj€'O[n˛¯c‡ØÄßÅŒÇ◊'O=4éÕ^nxo‡≈Å‡[@Ú¬ÕÄW^ÿ `.3ËÈ¿ wqEú f<Äπ,Åß? \‚¸´€Äây‡& ÃøëÈ/º`ó?;@Â˘3p8‰Es¿ÉÒ\àÀˆÅ#˛e€¿/ûS|è·Ä+6Äì@·y%∑¿èœÈ·¿À ÄƒY‡OÄCû”Ú¿5<Ø¯k‡È@„˘£ÚÇı¿#Ä3H<êÄkvVº∆K,9π” „}À'Vh `·ì◊–Ω÷[Q_˙’a∂œ&0ˇFBÄmVÀ„0aÉ@ ÿÊ‡Ë‚ﬁÓ¡ü:}Ï¡∑Ç.Ç◊†vÚ‘C∏ﬂ±ŸÀ‡uÅ∑fº`ÅC¿º «f/'‡&‡≠Åá  .€~⁄{¿¿G¿ìÄ¿uÄ∏Ã+‡Äo~òxN=ËµÄÎÅ‡y0W/î¡⁄Bºpc˛⁄Œnº¡ˇNlÖÁœ¿‡à¡±ŸÀw¿; ØT^∞vÅ%/ƒ±ŸÀí¿[ßy.Ü≥¿˜
+wi˝Á<”E‡Ò¿Î €\ë¿¯3‡ÀÄ«Ì≠ˇ¬<”ŒÏÂ*Z¿µ‹O‹/Å'âi<”ΩÔyã◊ØÍ¿Ä 0Ï"˛sˆ∫ÔΩïÄ ÛqÍÿ+bÿ^±…sÈ¢Ò2YÒ“üËjrÖÅD€´¸Ìå<$ì ,|¸ Îº-ı^ı@<õ¯è‡4Gá+∆°`@Ä0ﬂq«≈ø¯ÍØ˙ﬁØ˙æ˘∂â‡ÿÏÂx$¡¿uºp.ÀKÎø‡ÖX o
+º>h∆sÅ?~Lpˆ“˙œy¶%ìÄÄ◊N {¿üø¸∞⁄_ˇœÂz‡AH`\ nnÓÓU-¿ã/	l¸p80ˇ>ÇÁØw^àc≥ó/¿ÀlÚàÀpyéÕ^‡‡mÅó
+œi%¯‡Áœv	¯`	º
+¿y‡wÅ_n&û”u¿=ƒ≥&õﬂÓ;Xˇ¿K/`‡È¿_#F^0*œáπÏ8P†‚~;Ûëó}¯íÎN%Wx´€*”ΩÅ,ò+l|ìx•7†{≈◊A˝ ƒ3	ÃøÉ∏_⁄,ók¶i¬ƒi«Ìﬂ˜#ﬂ6ÒüΩ¿q√[/^ sY{¿öJø=Ëœ…¿›¿Oèø¥˛Û‰ôˆ÷ŒŒÏÂÔæ¯y`8ŒÀ˝ı_òÁ‚_€ÃcAÌÉü
+¸©‡èˇ ‹ £±ÄM‡—¿ßo¬s1 ñÊ?F €@¸5‡ÓKÎ?O^Äc≥ó∏x/‡!¸Àp	hº`x9‡çÄ-ûìÅ' ?‹≥∑˛sÛL{Îø`gˆrw _\T`∏{Îø0∞3{9Ä«è‡y‡ªà5$ÕÄWv∏Ã<¿ ¸ÙÎæÁVÛÇQy˛ún‰9à¿‹tj‡•>≤ò' ¿b∫PYﬂ⁄·µ@Äx∂nNº‘´“Ω˙õõ«∏L‚YÃîiö⁄˛}˜^‘r9läx ∂ƒºp=äÇ∑2ú‚ŸÃ2œ!Å=`≈plˆÚx–À¡sZø¸2pƒsŸ[ˇπÅC‡êÕ‚%0ÁÅü˝¯ÔÄs¿o∏gû”™˝ÍŒ?~# x^0ÛÔ¿1†¸ç¿›ºp¿õ ot<õπB<ß\ œ«±ŸÀúﬁ
+x8 û”.Û¿ü#œeo˝Ä˛EöÉ_8Å0œÙ˜è€_˝ÖyN◊ ØàÁ`åvÅø .¬Qy¡ÆŒ`@<ìÈJ„—7-yƒÕçR  
+´€:∆sB‡(ƒ#^íÚZoEøœ¡ ƒøù'–Y‡œ˜ˆˇÏ˜~Áo_¸‡`ıfõ<5‡^Äc≥óì·&‡Å
+W$ph®¿ÇÁ {¿äÁ„ÿÏÂ<x`ìÁı4‡Å;.≠ˇ‹¸˚ÕÄ;_¸phzÉ=^êÚÜ{Ÿ~uÁ,œá –‹‹o∞«ÄlÉÇÁC0wÒõΩ| /ºp# Æh¿ÅaÃƒ≥4‡–x˛
+™¿=œi˛¯‡¬•ıüÛÔt-ËûW~ÿÁÓ}Ø	xY‡ ¿<õ‹¸0Ò¬Qy>n6,x.˝»ã?d≈…c	¿‡¬t±2‹YaX 	]{Â’ﬁîr√C@‚?XŒ¸<ª?¸ø~·œ˛¯	ñìÕÛ∑Ó„õØº∞¡≥≠Äß◊ûE ∞å<õ¿; Áy≠Åü˛“˙œœtlˆÚN 3Cr?a Å%p¥∑˙sÛºˆÅ_Åµﬁ‡ˇí¸’
+àœ≤\‡?∆XÄ‚˘XÁy>éÕ^‡8f¿ÀWÿÓ‹lòÛúF`h<'Åwn‰y›¸∏KÎ?OÄc≥ó®¿1CÂ20WÏG{Îø‡~;≥ób¿√Ä¬Û∫œ{Ç‰9-Ä◊6¡ ¿‹o˛x uﬂs+ˇ*œüÄ[Ä
+ ò”õ/ÛÅÆ&ó	@x÷wtLåÅÄÌìƒ+ø!Ò®óÇÆ0ˇ6L.
+¸$ËwÅ€Å’◊~≈èü»tœﬂ>pëÁ„ÿÏÂ<x‡@\a‡^‡I¿\&`\&ûÀ±ŸÀr¿€=œ…¿ﬂﬂÏÒúéüox	¿Ä vÅÔ~y^ËÄﬁ‡ˇí¸µléØòÁ$Ä˚ÄﬂV¸«X êx˛Œá<óc≥óËÄWﬁ
+8¡≥M¿„Å}‡¡<Ø#‡0œÂÿÏÂ+¿ÎÖÁ4ø	¸<pƒ≥	x)¿ÕÄ ÛLÇ€ÅØ˛0¿ŒÏÂÊ¿À!Æ·yÙ8¡ìˆWŒ˝Ó}ØÅ}#“´‚πÅ?.Ú/£Ú|*pP¿ %ø˛àá›d$ É ”˘ ˙F!Å≈eûo/˜⁄îWx¥ÿàÁCºL¿Ω¿ü ?¸&pœ…Si<”ÒŸÀˆÇmCÄx>Œª<€†˜^<€
+¯9√
+xœe\plˆÚ 7Ô	<íÁu7u¿/≠ˇ‹<ßóﬁ	8…˝ƒ˝û ‹4ûΩ¡>/™¸µÄôƒõ⁄ºä sÖxñ¯ƒ_∆Ïôˇ¿X H\v7p»Û`‡=Å«‚ŸÓ~√†ºˆÄ=¿<¿±ŸÀxA¿Iû◊ìÄo Óº¥˛s†Øº∞Ê¯U‡¢¡<õ¿7É^ÿÊôÄñ‡_6ÏÒ Ü"xu‡°‹œ\f4‡˜Æ˚û[ìïÁ√ˆLp-R Ä ®j<˙Ê'víÚ¨Ô®LóƒsàÇ¸Í+æe˚∂ @\a˛µF‡Wòü ~∏Û‰©áé<ı¿<sŸE`èÁrlˆrxU‡¿3ûÕ¿? ?z†„y≠Å}†ÒúÊ¿kØÃxNk‡ÁÅ_ø¥˛Û‰éÕ^>Ä◊éÛº$‡I{´?O˛˝*‚¿ª' Ñ sÖ‹	¸pâˇ8¿$ûø{Å#û◊x‡ıÄégÅ? ˛@Ü¬Û:é Ûú∂Ä∑^äÁu|7ó÷nû”Z¿ 0œtd¯;¡ù{Îø‡*Ë1àG¡ÛzÇëGz5`ìÁe‡˜Å€x—Py>≤M3)∂"I‹o^G^¸A•L†Ì÷wTòÑ»≠tØÙ˙ƒ∆
+./Äx!Ï¸2À¿? ÀìßjûCl ¡òÀ∏Ò<t¯=¡7ÒúÄ =ÿ* ¿∞ˆÅ‰ôéÕ^^¿-¿õ7‚Ÿ<¯	‡,œÎ*Ü‡yç¿ü Á˘w _€	‡°¿{a^Y–Ò,‚ôéÄüB¸Aº¡û˘è≥ Äx qYŒ#plˆÚ /º3pöÁt7É¿9`KÊy GÄy¶c≥ó¿€<ß˛¯I`ÕÛ∫xYûøã¿_xNõ¿K◊Òº&‡Ä[AçÁÙP‡%AÖÀÃø,y—Py>ö[x.Ñ Nnå<Í$p0ﬁYô.â˚∞Dº¯+Q_Ï†ˆ¸;4‡6‡gÄü˛∏ ¥ìß —@ºpyÄc≥óüoz]†Äy¶˝≥[@L‚
+¡
+80$¿±ŸÀÃÅ◊ ^ËyN{¿œL<¿±ŸÀx1√£x˛.øΩ∑˙Ûâáˆk;z0¯Ä∑NÚºF‡wﬂÏÛdgˆr6Ä9œﬂ‹si˝ÁÊ9mÔº<€¸<ª¿#ÄM xNÄ#¿ «f/pxS‡1@úÓæx∆•ıüÛ@«f/¿+ 7Ûºx:◊{ÎøHûigˆrÆ^ÿ‚ôÃ≥Ïú€_˝9˜ª˜ΩTÅó›òÁÚ4‡ØÆ˚û[ÕãÜ Û·tu∏√Ä $7û8sÄ ¨oÎBgn§ı7#6w0`¿<Ò |3¿y`:yÍ°º0«f/'`,Ä 0œaÓFûÈÿÏÂºN¿i `ÉnæÀpá‡&√Äx	GsÖÄá o\àgÅ?~∏xi˝Á<ê°^8≈s±m‡ÔèÁﬂ!ÌX /|÷€ÇO‚95‡è_<>ﬁ`œ¸«∞	ÃÒº÷¿›<¿±ŸÀ∫¿[sûÕ¿„ÄÔ ˆÅ`¡3âgi¿%`≈≥U‡Ä7vxNK‡Ä_û◊&∆¿úg1œ¥˛xœ©ÄzI† òÁt√üéxN'ÅWNÄAÄÑ¡¿o ˜¢£Ú|ÿí Å ú‹tfd{€ ÆLÁ*„Ö@2 Á[‘Wzc‚∆ábà@<‡Än¶ìß ãH‡–úÁoÓ&Äc≥óp-Æ¿KÖg—>„¿ÔF`.ÿÊyÿ/≠ˇúg⁄ﬁxu†ln~¯{ yÄùŸÀ‹ º0„Ãek‡◊1ª¸+ÂØ‡8ö¿«/,x^k‡/Ä/˛ ¯è¿–Û¸≠Ä;y¶c≥ó0‡ÄkyNgÅo˛∞ÃƒsòÄK¿pi˝ÁõΩúÄÎÄ∑œ÷Äø~∏0plˆÚ è ^ûg1p¯‡êÁ¥ ^|àÁ2˛xä°ÒL˜æÁÉ º8∏¿<–E‡˜Å5/:*œèdPrôaÆ?ët@@Üª*^ ®yı%_J Ò¢J‡<¿wøÏù<ıPÛØbÅ6Ä9œﬂ8¥c≥óòØº!∞¡≥M¿_ ?ú„ä9∞ÕÛJ`886{yÄGo„9-Å_~X^Zˇ9œ•/<ûÉÓ~o˝Ê_!ÌòÄ‡ÄwÇ	0œÂ¯C‡ÎÄ_è7ÿ[ÒØ €† Ûwh∏plˆÚ «Å∑^	(<€¯5‡Å®¿&0Áy5`πL=j¿Î<ßs¿œ Ló÷Œz¡´ ◊Û¸=	¯ãΩı_\NØÃy^óÄø ›w∞˙sûEÙ¿K∑ÄÊ
+a0‡0çïÁ#MäâË¢qÌI#ô˚Â2Ô´ÿ ÅÔú§{ÈWGßØ¿<Äy.‚D‡'Å'O=î=∞Ãy˛ˆ@óÄx$¿ÉqÖÅ{Äü˛hÄÄ9∞≈ÛJ`Xrô7AÔºœÎâ¿ ˜\Zˇ9œ«ä¿5Ä¿Äx¶˛Ò4˛Ú◊éu¿Õ¿k oºp#0`‡"¿wo∏∑‚?G6¡ƒÛqN∞‰äxE‡≠Ä<õÅ'?‹	`Xº&`π‚‡ÌÅÛúF‡èÅü.]Zˇ9œ«i‡’sûW~∏èÁı‚¿c ò˚Ÿ¿Çø Øy¶{ﬂÛA ßÄóéÛh ˛∏Ô∫ÔΩï*œGâ2(b` l˙2qÕÒ6»ÄhóÇ∂/0óπTÙ–«èx)‘Õ0ÒàX|õ¿πìßj˛Ì,Ä9Äyn⁄.vÄ∑^Ëy∂¯]‡Ä˝KÎ?ÁÿÏÂ,ÄMûWˆÅ’±ŸÀxE‡mÅœi|?Áó÷ﬁx.;≥ó∏x`ì0óÌø\‚E‡_;&öÜw^s–qôyÄx£¿˜ Oè7‹õ¯œ¿&®Ú¸›õΩºÄõÅw^(<€%‡ÁÅ?÷ó÷Œ±ŸÀÿ f<Ø	ÿ∆c≥ó∆¿kœÈN‡áÅß\ZˇyÚ\vf//‡—Ü
+œÎ"˚¿öÿôΩúÄ◊NÄx6L¿Å'ÔØ˛¬‹O`‡•@=œÎ,Á¿!ˇ:Tûèà≤ñ8œ÷óâ„[	òÀ¥Å#¿oÓPÒ2ƒ…k@Û|à0∞¸6ı¿ÔÎìß øìÄ`∆Û¿%`0r¿; 'yNw ?‹vi˝ÁÊŸ6Å9œkvÅ8º+pœ)Åø~XÒ¸U‡—¿#¿  ‡¿_aF^ˇ⁄1¿¯A¿[ø;Ê—¿$ 0œd‡"G¿èø
+‹o∏g˛s`®<ÁÄ%0^x`ìgk¿ﬂ ?úø¥˛sû© õ@œÛZ˚@Æﬁ8≈sÅ_~„“˙œGûør¿ıÄx^¸√ﬁ˙/x.'Ä◊ ¿<á√üÁyN=b¿C ¿Ä j¿ìÄ'bF˛u®<!≠Å{ÅBòYml.0 EªTå–µ7Q˙Ëf@ºp‚Ê'Äo˛˛‰©á¸«`ËÕ	 Å]‡P0ﬁx$<€¸
+ª¿ƒ≥	8t<Ø	ÿ„äW^ËxNÁÅÔÓº¥˛s^ÄM‡%ÅÎÅ 0H‡oÅ[Å‰ØÌ ﬁ ^Õ~¿kcŒÄÇÁ’Ä[Å~x
+∞å7‹3ˇ˘ÿ *œ´gÅ∏x'‡@<€y‡gÅøíg2T` ÒéÄ}† oº, û”m¿wÁx¡N/Ïº¯‡"∞3{9/<
+ à˚ŒL<”ΩÔy¿1‡ïÄ`Æ0 k‡ØÅ€ÛØCÂ˘#TÃÙ`˙jf=`@êÀ†Ì» ¿ã-‚Q/G\{3Êπògœ‘œ æÒ=¿˘ì'j˛„T‡ò°Áyç¿}¿º=6@«≥%ó¿◊^Zˇ˘.œI¿I†Úº`∏x/‡&û”!C¿OçÁcgˆÚn^º¡e∆<ÀE‡˜Å≥˚Îø‡˘ÒØmW‡A¿{ÔãπûìÅt/¯ÁÄÔ˛.ﬁpo‡ø÷¥û◊
+∏X ÔºPx∂¯%‡G.≠ˇ¸êÁ‘«Ä‡y ˚¿K 
+ÃxNÅØ˛‰“˙œÕÛ±3{y/ºPy^wø<ß9V¿&Ä`‡œ@O<X˝9 ‡·¿´œ"ûÈ.‡è1óÆ˚ﬁ[˘W¢Ú¸xb zB<KÌ(¿∆
+8uÂ/é˙Êπ0˜kà'ﬂ |ˇ…ìΩƒºjÿ
+œk.
+|0∞‡9›|;ûóÄc@·F` ﬁ xe†ÁŸW¿è/≠ˇú† è
+0œA‹
+¸÷öÁ√ø∂›/|(6«y4Åœ¸0+¿nº·ˇÊ¿œkú^x7†Á9=¯N‡nûWÏ `û√R0ﬁx$œi~¯ôKÎ?üx>vf/∞º$p ûìÅøûòg⁄ôΩ¿ç¿+qÖy¶%õ¿%H*¿À∑\$‡ÔÅë=*œüÅ[Å=`À@K„‰2'‰
+< G¿F◊ﬁB"^àÜ¯‡kÄü.Òü¿PÅM@<ãx¶5–Ä7^úÁ4 ø¸⁄•ıü7ûóÄc@·ƒe+`ºpœÈ,3¿ﬂçÁcgˆÚ ¿Àg @ÛL#¿m˚Î?7œ≈ø∫›a^ÒI¿Îÿlº¡¸,sà'≈Ï≠˘Ô3<qŸêÜw\œsZ?
+¸≈•ıü'œ´€@ú,X^ÿ‰9=¯a‡n^0◊ /lÒº÷¿ü ª{Îø‡
+r¿Cx˛Ó¸—˛ÍœÕôMƒÎ  ¿Ä-ÅøÓ∏Ó{oÂﬂÄ vp;p¿8Î@êê+ëì±¿˝åÚ‡«R6∑1WòÁë¿ﬂ _
+¸ppÚ‰C˘ORÅ- x^ÇÎÄW∂yNO~∏ãÁO¿q†ú¨ÅG /Ù<€¸	K¿ﬁ•ıüÛBú^Ëy^ó0úÁπ¯W∑;ƒ+c>ÛzÜœ≈pV≥¿è#˛ÎBº¡•‰ø◊ÿ ƒÛ∫ºº‡5E<ãÅø~8‚πÏÃ^†vÄ‡9MÜµ‡ÂÄá¡≥ø¸!∞Ê‡!¿ãïÁ°ª¡¨xN[¿+'@  Óg√ün„πâõÅóóô+p¯S‡à*œüÅ{Å«/tÎIx “ÄaÁı!èÖ“ÄÒ@	<¯RÃœ#Oû|(ˇâ:` àg≤`<x<€”¿ü #œ_vÄb@<K^∏Åg3p;£¿ì/≠ˇ<y¡ºb‹O\a∏¯+–äØnW‡e0z√Ã˝å‹|©≈è	Ó∆x√K¸06 ÒL‚≤Å◊Æœ·,]¿”.≠ˇ‹<s`û”Ï 7€<[˛¯)‡æKÎ?ÁÖò/‹¬ÛöÄøû L<ßá/Ãx.Ü}‡◊á<Ø◊]«s@O˛”¯∑°Ú|	>ó¿[!ù\∑é˚.Mx2Èõ∏˛!ƒô Ä@ÄûÇÙu¿/á'O>îˇ,;≥ó®¿  Å‡¿&œ6
+¸p·“˙œyz`ãÁ%‡p–Ûl+‡WÄ_^∏xu‡4‚πç¿ﬂO‹_ˇπy&ˇÍñêÜı°†◊`Óg0¯v–Wﬂ>0 R˚µƒ" ƒ\‚?√ŒÏÂ -Ä@ ‚Y&‡4p
+®<€
+¯%‡WÅÅÁO¿Xºxp(<€Y‡'Äø/¿±ŸÀc8º2∞ÕÛ: ˛tœﬁ˙œπﬂŒÏÂ:‡•ÄáÒ‹û¸È¡Í/Ã‹˚û∑lot `@ &‡œÅ;Ø˚ﬁ[˘7¢Ú|úøÙ'ú:ˆäk‡oÅß€:πnwû/`AÇÿ‡(‘áæ81[ê<Äÿ¿”ÄØ~≥wÚ‘C˘/0∂Ä‡9‡@Ä∏¬¿¿èˇpi˝Á…`ò€<Ø n ƒ˝ÑÅø√|pÓ“˙œya◊ Øk(<ãë¡p	¯c‡<œ‰_›8éy‡Õ¿[ÊŸÃeG¿ØÅˇ∏ë+H\fûM\a¿¿p0ÒüC‡M– ûS<œ÷Äø~∏˚“˙œyl<Ø∏œ∂~¯Y`Ô“˙œy!BH√ÀÇÁd√¿_	éxN«Åóù·y5‡˜ÅªxÄ{ﬁÛA è^
+∞¸∆uﬂsÎƒøï¨O˛xÒı§Ÿ]ENÅHÅ˝Ç∏˛A8ÛlÊ≤˚ÄÔ ~{˜‰©áÒ_@¿òÉx>ÇÁ¥~¯`…7∂y˛Ç2{¿˜ ˛ˆ“ÍœÕqlˆÚ^x8‚π∏¯s–¿≥‡ÄwNôg3œRÄW
+$ @\!¿<¯-‡kÅ˛shËy^ƒs:¸Á¿»&`,x^ƒs∫¯‡÷KÎ?Á_PÅW\œÛÅ«O0L<”ŒÏÂ n^Ëy&`ÄãÇ?2ÏÒ@¢∑yU¡)d.{<7¸˚PyŒ_˙SN{≈s¿ob‚Êg‹”q¥ŸÏ[à§mÉ3◊ì
+ûÀ
+¯‡;Ås'O=åˇ"6Ä9/ö'? ‹qi˝ÁÊÖõ[¸Àõ¿œ\Z˝˘öâÿ^◊∞√s1§‡œOŸ_ˇ9∞	ºì—£ ÒLÊ9ÃÅÁ~Êôåq?Ò, ˙9`‡?ç
+∞Ù¸ÀF‡OÄü.^Zˇ9/ÑÄM`¡øl~¯›KÎ?˘óù^Xº‹si˝Á<@º8Ëë@ 0œ·)¿ﬂ&@pÒö†9œk~séÇn¸ÊÔÖ⁄3ÓÌ9{ @Ä;Mlƒ˝#¯˜Aﬂ:{Ú‰√¯/∂ Õ˘ó¿è vi˝ÁçŸÿ‚_v;Ω¿Ωºhn^	û◊
+¯=`üg _›í≈#Å◊*ˇFÄyp¸˚‡ëˇ<l ˇ≤{Åü û|i˝Á…ølÃy·<¯~`üÕ#Äƒs2pÁ¿äg⁄ôΩ¿6í¿)û◊¸5pœ˛Í/Ã3›Û^í·¿#Å¬òÀŒø{›˜ﬁö¸˚ºÁ/˝)¿”ÅﬂÌﬁw–Û§€*(Ñe‚ƒ‘ı c`‡…¿◊ÉütÚ‰CÕ-Å¿úÁ"ûÉÅø~8‚E≥Ãy·V¿œL¸éÕ^ÃÀ‚πw#˛L0ÒLÇx#‡f¿¸€ Û ˇ <1ﬁ`œ¸Á	`T^∏	¯=‡WÄ5ˇÅÄM`∆w |∑·Ió÷n˛«f//‡µÅ<Øû<HûM¿ı¿+ ‚π] ˛¬∞ÀsZ Ø`tΩAÊy¸Ê¯˜#¯óXK‰üF¸…¡Pßﬂ~\œ:;ËÖ;(ßÆÉ(@∂Õ¿7 ø	L¸óìÄM`¡f‡^‡´Å€.≠ˇ‹ºhN=/ÿ¸É¿πKÎ?ÁE∞ÉxM√	ûÉy¶ﬂ≈‹∫∑˛ Ú◊v∞∏x3ã `Ä	Û≥¿!ˇπ
+∞Ãx¡<¯‡æKÎ?ÁEÇÄxk‡óÅﬂ[ˇy„_plˆÚ gÄ7:û◊ ¸>pﬂ•ıüÛ ≤¿cœ-Åß¨y¶ªﬂÛA`ﬂ º2p å1Ê≤%Ê˜Ås¸˚Q˘úﬂ˚N{≈ßb}◊‰Úÿøx“‚¡∑ﬂ3p}?—z–±X‚ôÄ√¸‚‡‰…áÒﬂ$Å{Äûø¯‡ó/≠ˇ‹ºË
+p–‚yùæ¯ªKÎ?O^4◊◊˜ò+å¿œ#œ&‡ë@‹é É˘˜3|Ë˜ÀÏÒ_`	‹ûøM¿_\Zˇπy—0p'Px6ÛlO7|p/6Å€y^ÁÄ_ø¥˛Û‰9ÕÄá¿íg3∞~xÍ¡Í/xÄ ›Ó‚ôåπ¯`‡ﬂè ã‡¸•?ùNÓº‚oa˝‹Áª˙ã'˝õ<Lxh± 	†-Ò”6˜ù<˘0Ûﬂ#Åø>®<ÄqŸ¸pÅùø> ¿<õÄ}‡/ÄC^tª¿∑€@ …F‡ˆ÷a»zÚÅzÃs3ˇzÊ
+ó¿OÊ?ﬂ
+¯‡6¿</+‡O.≠ˇ|‚E7ø
+‹
+àÁÔ^‡ØÄâçÅ˚Ä/ :ûìÅC‡I<Ø	¯5‡	Ä∏¬\Êx2∞Àsœ æÿ  Ëw@ÚÔGÂE$s¡‚ª/-ÎÀ˝¡?ÙØÚ*◊çÍÊ≥œt¯i√_ù<ı∞∆üû<Éœ¡@Ê_Ái¿3x¡‰•ıüõ›Y‡W∏BÄπü H ﬁ`œ˘k€OnÑ¿ÊﬂÀ<ß∆æ¯[‡Ôƒ≥ò+H˛u7¿ﬂÚl‚9• /≠ˇú≈•ıüslˆÚ∑wpÖ Ûúœk¸«<Ä∏ÃÄ…sJÃ3∑‚9¿@^˜Ω∑Ú ÒØprÁÂ˙†ΩÌK‹∞˛¬è{Ω£ø‘Nj˛üByâ◊âÚHü<ı‰…áq’UW˝èGØ “¸˙}{˛°øπµÓØ«¥DôÁ¡?~∆…ì„™´Æ˙_Å4Y¢ùï¨ﬂ˙    IENDÆB`Ç

@@ -4,37 +4,66 @@
 @source '../../views/business.blade.php';
 
 .business-grid-items {
-    @apply w-full max-w-7xl mx-auto space-y-36;
+    @apply space-y-24 lg:space-y-32;
 }
 
-.business-grid-item {
-    @apply grid grid-cols-1 items-center gap-8 md:grid-cols-2 md:gap-12;
+.business-grid-card {
+    @apply relative grid grid-cols-1 items-center gap-8 pb-24 last:pb-0 lg:grid-cols-[1fr_12.5rem_1fr] lg:gap-12 lg:pb-32;
 }
 
-.business-grid-content,
-.business-grid-media {
+.business-grid-card:nth-child(even) .business-grid-content {
+    @apply lg:col-start-3 lg:row-start-1;
+}
+
+.business-grid-card:nth-child(even) .business-grid-icon {
+    @apply lg:col-start-2 lg:row-start-1;
+}
+
+.business-grid-card:nth-child(even) .business-grid-media {
+    @apply lg:col-start-1 lg:row-start-1;
+}
+
+.business-grid-items::before {
+    @apply absolute top-0 bottom-0 left-1/2 hidden w-0 -translate-x-1/2 border-l-2 border-dotted border-yellow-bright lg:block;
+    content: '';
+}
+
+.business-grid-icon {
+    @apply relative z-10 size-50 justify-self-center rounded-full overflow-hidden bg-white p-9 bg-no-repeat bg-center bg-contain;
+}
+
+.business-grid-heading {
+    @apply relative inline-block text-3xl font-bold lg:text-4xl;
+}
+
+.business-grid-heading::after {
+    @apply absolute left-0 -bottom-3.5 w-full h-1 bg-orange-warm;
+    content: '';
+}
+
+.business-grid-content {
     @apply w-full;
 }
 
 .business-grid-number {
-    @apply block text-7xl font-semibold text-orange-500 mb-6;
+    @apply block font-display text-7xl font-bold text-brand-indigo mb-6;
 }
 
-.business-grid-title {
-    @apply relative ps-5 text-3xl font-bold;
+/* .business-grid-title {
+    @apply relative ps-5 text-brand-orange text-3xl font-bold;
 }
 
 .business-grid-title::before {
     @apply absolute left-0 top-0 w-1.5 h-[110%] bg-orange-500;
     content: "";
-}
+} */
 
 .business-grid-subtitle {
-    @apply mt-8 text-xl font-semibold;
+    @apply mt-8 text-2xl font-semibold;
 }
 
 .business-grid-copy {
-    @apply text-lg mt-6 leading-loose;
+    @apply mt-6 leading-loose;
 }
 
 .business-grid-media img {

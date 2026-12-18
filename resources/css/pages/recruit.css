@@ -4,11 +4,11 @@
 @source '../../views/recruit.blade.php';
 
 .job-page-title {
-    @apply text-4xl lg:text-5xl font-serif font-semibold tracking-widest leading-snug;
+    @apply text-4xl lg:text-5xl font-semibold tracking-widest leading-snug;
 }
 
 .job-description {
-    @apply text-lg;
+    @apply text-lg leading-loose;
 }
 
 .job-description>*+* {
@@ -21,4 +21,16 @@
 
 .job-description ol {
     @apply list-decimal pl-6;
+}
+
+.job-department-tab {
+    @apply bg-gray-200 hover:bg-orange-dark hover:text-white cursor-pointer;
+}
+
+.job-department-tab[aria-selected="true"] {
+    @apply bg-orange-dark text-white;
+}
+
+.job-department-tab[aria-selected="true"] span:last-child {
+    @apply text-white/80;
 }

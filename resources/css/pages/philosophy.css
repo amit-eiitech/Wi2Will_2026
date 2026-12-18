@@ -12,15 +12,15 @@
 }
 
 .philosophy-row {
-    @apply relative flex flex-col md:flex-row items-center gap-12 py-12;
+    @apply relative flex flex-col md:flex-row items-center gap-12 py-16;
 }
 
 .philosophy-content {
-    @apply relative w-full md:w-2/5 bg-white;
+    @apply relative w-full md:w-1/2;
 }
 
 .philosophy-number {
-    @apply relative pt-1.5 text-2xl font-black;
+    @apply font-display relative pt-1.5 text-2xl font-black;
 }
 
 .philosophy-number::before {
@@ -37,7 +37,7 @@
 }
 
 .philosophy-media {
-    @apply w-full md:w-3/5 aspect-3/2 p-12;
+    @apply w-full md:w-1/2 aspect-5/3;
 }
 
 .philosophy-title {
@@ -45,46 +45,38 @@
 }
 
 .philosophy-copy {
-    @apply mb-4;
+    @apply text-xl mb-4;
 }
 
 .philosophy-image {
     @apply w-full h-full object-cover rounded-2xl;
 }
 
-/* Desktop: one viewport-sized pinned stage with a persistent heading and backdrop. */
-@media (min-width: 768px) {
-    .philosophy {
-        height: 100vh;
-        height: 100svh;
-        overflow: hidden;
-        padding: clamp(7rem, 12vh, 9rem) 0 clamp(3rem, 6vh, 5rem);
-    }
+.philosophy-section {
+    @apply relative;
+}
 
-    .philosophy-inner {
-        display: flex;
-        height: 100%;
-        flex-direction: column;
-    }
+.philosophy-container {
+    @apply flex flex-col;
+}
 
-    .philosophy-inner>h2 {
-        flex: 0 0 auto;
-    }
+.philosophy-row {
+    @apply border-0;
+}
 
-    .philosophy-section {
-        min-height: 0;
-        flex: 1 1 0%;
-        overflow: hidden;
-    }
+.philosophy-row:not(:last-child) {
+    @apply mb-12;
+}
 
-    .philosophy-container {
-        position: relative;
-        height: 100%;
-    }
+#purpose,
+#mission {
+    @apply relative;
+}
 
-    .philosophy-row {
-        position: absolute;
-        inset: 0;
-        padding: 0;
-    }
+#purpose {
+    @apply z-3;
+}
+
+#mission {
+    @apply z-2;
 }

@@ -47,6 +47,41 @@ function initRecruitMarquee() {
     reducedMotion.addEventListener("change", fillTrack);
 }
 
+function initJobDepartmentTabs() {
+    const tabContainer = document.querySelector("[data-job-tabs]");
+
+    if (!tabContainer) return;
+
+    const tabs = Array.from(tabContainer.querySelectorAll("[data-job-tab]"));
+    const panels = Array.from(tabContainer.querySelectorAll("[data-job-panel]"));
+
+    const activateTab = (selectedTab) => {
+        tabs.forEach((tab) => {
+            const isSelected = tab === selectedTab;
+            tab.setAttribute("aria-selected", String(isSelected));
+            tab.tabIndex = isSelected ? 0 : -1;
+        });
+
+        panels.forEach((panel) => {
+            panel.hidden = panel.id !== selectedTab.getAttribute("aria-controls");
+        });
+    };
+
+    tabs.forEach((tab, index) => {
+        tab.addEventListener("click", () => activateTab(tab));
+
+        tab.addEventListener("keydown", (event) => {
+            if (!["ArrowRight", "ArrowDown", "ArrowLeft", "ArrowUp"].includes(event.key)) return;
+
+            event.preventDefault();
+            const direction = ["ArrowRight", "ArrowDown"].includes(event.key) ? 1 : -1;
+            const nextIndex = (index + direction + tabs.length) % tabs.length;
+            tabs[nextIndex].focus();
+            activateTab(tabs[nextIndex]);
+        });
+    });
+}
+
 function initChartReveal() {
     const charts = gsap.utils.toArray(".recruit-chart-reveal > div");
 
@@ -83,5 +118,6 @@ function initChartReveal() {
 
 document.addEventListener("DOMContentLoaded", () => {
     initRecruitMarquee();
+    initJobDepartmentTabs();
     initChartReveal();
 });

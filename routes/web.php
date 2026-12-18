@@ -6,10 +6,10 @@ use Illuminate\Support\Facades\Route;
 use Illuminate\Support\Str;
 
 Route::get('/', function () {
-    $latestNews =  News::published()
+    $latestNews = News::published()
         ->orderByDesc('published_at')
         ->orderByDesc('id')
-        ->limit(5)
+        ->limit(4)
         ->get();
 
     return view('home', compact('latestNews'));
@@ -32,8 +32,11 @@ Route::get('/recruit', function () {
         ->orderByDesc('published_at')
         ->orderByDesc('id')
         ->get();
+    $jobDepartments = $jobPosts
+        ->groupBy(fn (JobPost $jobPost) => $jobPost->department ?: 'その他')
+        ->sortKeys();
 
-    return view('recruit', compact('jobPosts'));
+    return view('recruit', compact('jobPosts', 'jobDepartments'));
 })->name('recruit');
 
 Route::get('/recruit/jobs/{slug}', function (string $slug) {

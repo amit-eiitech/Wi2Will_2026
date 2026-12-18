@@ -40,6 +40,30 @@ class RecruitmentJobsTest extends TestCase
             ->assertSee(route('recruit.jobs.show', $publishedJob->slug), false);
     }
 
+    public function test_recruitment_page_groups_jobs_by_department(): void
+    {
+        $this->createJobPost([
+            'title' => 'エンジニア求人',
+            'slug' => 'engineer-job',
+            'department' => 'エンジニア事業',
+        ]);
+        $this->createJobPost([
+            'title' => '販売求人',
+            'slug' => 'sales-job',
+            'department' => 'モバイル事業',
+        ]);
+
+        $response = $this->get(route('recruit'));
+
+        $response->assertOk()
+            ->assertSee('エンジニア事業')
+            ->assertSee('モバイル事業')
+            ->assertSee('エンジニア求人')
+            ->assertSee('販売求人')
+            ->assertSee('role="tab"', false)
+            ->assertSee('role="tabpanel"', false);
+    }
+
     public function test_published_job_page_displays_job_details_and_application_link(): void
     {
         $this->freezeTime();

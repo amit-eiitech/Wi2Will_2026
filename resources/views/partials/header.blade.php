@@ -1,9 +1,11 @@
 <header id="site-header" class="site-header py-4 md:py-5" x-data="{ open: false }" @keydown.escape.window="open = false" @resize.window="if (window.innerWidth >= 1024) open = false">
     <div class="mx-auto px-6 md:px-12 flex items-center justify-between">
         <!-- Brand Logo -->
-        <a href="{{ route('home') }}" @click="open = false" class="relative z-50 transition-transform duration-200 hover:opacity-85" aria-label="wi2 will トップへ">
-            <img class="h-12 md:h-16 w-auto object-contain" src="{{ asset('images/brand.png') }}" alt="株式会社wi2 will" />
-        </a>
+        <div class="px-12 py-4 rounded-full">
+            <a href="{{ route('home') }}" @click="open = false" class="relative z-50 transition-transform duration-200 hover:opacity-85" aria-label="wi2 will トップへ">
+                <img class="h-12 md:h-18 w-auto object-contain" src="{{ asset('images/brand-logo.png') }}" alt="株式会社wi2 will" />
+            </a>
+        </div>
 
         <!-- Desktop Navigation (lg and above) -->
         <nav aria-label="メインナビゲーション" class="hidden lg:flex items-center gap-3">
@@ -21,10 +23,18 @@
                     'nav-pill-btn',
                     'is-active' => request()->routeIs('company-profile'),
                 ])>会社概要</a></li>
+                <li><a href="{{ route('recruit') }}" @class([
+                    'nav-pill-btn',
+                    'is-active' => request()->routeIs('recruit', 'recruit.*'),
+                ])>採用情報</a></li>
             </ul>
 
-            <a href="{{ route('recruit') }}" class="btn-pill-yellow">採用情報</a>
-            <a href="{{ route('contact') }}" class="btn-pill">お問い合わせ</a>
+            <a href="{{ route('contact') }}" class="btn-primary-orange">
+                <span>お問い合わせ</span>
+                <span class="icon">
+                    <x-lucide-arrow-right />
+                </span>
+            </a>
         </nav>
 
         <!-- Mobile Menu Trigger Button (below lg) -->
@@ -60,7 +70,7 @@
                         </a>
                     </li>
                     <li class="mobile-nav-item" style="--delay: 0.19s;">
-                        <a href="#recruit" class="mobile-nav-link">
+                        <a href="{{ route('recruit') }}" class="mobile-nav-link">
                             <span class="mobile-nav-num">03</span>
                             <span class="mobile-nav-text">採用情報</span>
                             <span class="mobile-nav-sub">RECRUIT</span>

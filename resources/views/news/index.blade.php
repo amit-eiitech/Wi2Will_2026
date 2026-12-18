@@ -1,5 +1,5 @@
 <x-layouts.app title="お知らせ">
-    <section class="py-32">
+    <section class="py-32 bg-orange-50">
         <div class="w-full max-w-5xl mx-auto px-6">
             <div class="flex justify-center">
                 <div>
@@ -8,20 +8,24 @@
                 </div>
             </div>
 
-            <div class="mt-12 reveal-up-stagger space-y-4">
+            <div class="mt-12 reveal-up-stagger space-y-8">
                 @forelse ($newsItems as $news)
-                    <a href="{{ route('news.show', $news->slug) }}" class="grid grid-cols-[1fr_auto] items-center gap-4 bg-brand-cream/50 px-4 py-6 rounded-lg transition-colors duration-300 hover:bg-brand-cream group">
+                    <a href="{{ route('news.show', $news->slug) }}" class="grid grid-cols-[1fr_auto] items-center gap-4 bg-white rounded-2xl overflow-hidden shadow-lg transition-colors duration-300 hover:bg-gray-50 group">
                         <div class="min-w-0">
-                            <time datetime="{{ $news->published_at->toIso8601String() }}" class="text-sm bg-amber-300  px-2.5 p-1.5">
+                            <time datetime="{{ $news->published_at->toIso8601String() }}" class="text-sm bg-brand-yellow rounded-br px-2.5 p-1.5">
                                 {{ $news->published_at->format('Y 年 m 月 d 日') }}
                             </time>
-                            <h2 class="text-xl mt-3">{{ $news->title }}</h2>
-                            @if ($news->excerpt)
-                                <p class="mt-2 line-clamp-2 leading-relaxed">{{ $news->excerpt }}</p>
-                            @endif
+                            <div class="px-8 pt-2 pb-8">
+                                <h2 class="text-xl mt-3">{{ $news->title }}</h2>
+                                @if ($news->excerpt)
+                                    <p class="mt-2 line-clamp-2 leading-relaxed">{{ $news->excerpt }}</p>
+                                @endif
+                            </div>
                         </div>
 
-                        <x-lucide-chevrons-right class="size-5 text-olive-400 transition-all duration-300 group-hover:text-brand-orange group-hover:translate-x-0.5" />
+                        <span class="btn-icon-orange mr-6" aria-label="Next">
+                            <x-lucide-arrow-right />
+                        </span>
                     </a>
                 @empty
                     <p class="py-16 text-center text-olive-600">現在、お知らせはありません。</p>
